@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#58CC02" />
+  <title>ChemiQuest · 有机化学原题闯关</title>
+  <link rel="stylesheet" href="styles.css?v=20261235" />
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#" onclick="setView('home');return false;">
+        <span class="brand-badge">🧪</span>
+        <span class="brand-copy">
+          <strong>ChemiQuest</strong>
+          <small>有机化学原题闯关</small>
+        </span>
+      </a>
+
+      <nav class="side-nav" aria-label="主导航">
+        <button class="nav-item" data-view="home" onclick="setView('home')"><span class="nav-icon">🏠</span><span>学习</span></button>
+        <button class="nav-item" data-view="mastery" onclick="setView('mastery')"><span class="nav-icon">📊</span><span>掌握度</span></button>
+        <button class="nav-item" data-view="mistakes" onclick="setView('mistakes')"><span class="nav-icon">📕</span><span>错题本</span></button>
+        <button class="nav-item" data-view="exam" onclick="setView('exam')"><span class="nav-icon">🏆</span><span>挑战</span></button>
+      </nav>
+
+      <div class="sidebar-card">
+        <div id="sidebarGoal"></div>
+      </div>
+
+      <div class="profile" onclick="openSettings()" role="button" tabindex="0">
+        <div class="avatar">C</div>
+        <div class="profile-copy">
+          <strong id="profileName">同学</strong>
+          <small id="levelText">Lv.1 · 有机萌新</small>
+        </div>
+        <span class="gear">⚙︎</span>
+      </div>
+      <button class="sidebar-settings" onclick="openSettings()">设置 / 导出</button>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-brand-mobile">🧪 ChemiQuest</div>
+        <div class="topbar-title" id="topbarTitle">学习路径</div>
+        <div class="topbar-actions">
+          <button class="topbar-settings" aria-label="设置" onclick="openSettings()">⚙︎</button>
+          <div class="topbar-stats">
+            <span class="stat-chip stat-streak">🔥 <b id="streakVal">0</b></span>
+            <span class="stat-chip stat-xp">⚡ <b id="xpVal">0</b></span>
+            <span class="stat-chip stat-hearts" id="heartVal">❤️❤️❤️❤️❤️</span>
+          </div>
+        </div>
+      </header>
+
+      <main id="screen" class="screen"></main>
+
+      <nav class="bottom-nav" aria-label="底部导航">
+        <button class="bottom-item" data-view="home" onclick="setView('home')"><span>🏠</span><small>学习</small></button>
+        <button class="bottom-item" data-view="mastery" onclick="setView('mastery')"><span>📊</span><small>掌握度</small></button>
+        <button class="bottom-item" data-view="mistakes" onclick="setView('mistakes')"><span>📕</span><small>错题本</small></button>
+        <button class="bottom-item" data-view="exam" onclick="setView('exam')"><span>🏆</span><small>挑战</small></button>
+      </nav>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toastRoot"></div>
+    <div id="confettiRoot"></div>
+  </div>
+
+  <script src="data.js?v=20261235"></script>
+  <script src="app.js?v=20261235"></script>
+</body>
+</html>

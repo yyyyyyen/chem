@@ -1,0 +1,62 @@
+[
+  {
+    "id": "adv-math-2026-answers",
+    "title": "高等数学复习材料（带答案）",
+    "subject": "advanced-math",
+    "file": "pdf/advanced-math/65327060620206.pdf",
+    "updated": "2026-06-18",
+    "tag": "answer",
+    "tags": ["高频考点", "真题", "2026版"],
+    "description": "65327060620206 版本修正了第 34 题的题目及答案错误，同时优化了二重积分部分题目的解答过程，使其与课堂教学内容保持一致。"
+  },
+  {
+    "id": "adv-math-2026-blank",
+    "title": "高等数学复习材料（空白版）",
+    "subject": "advanced-math",
+    "file": "pdf/advanced-math/65327060620207.pdf",
+    "updated": "2026-06-14",
+    "tag": "blank",
+    "tags": ["自测", "2026版"],
+    "description": "65327060620207 版本修正了第 34 题的题目，适合用作自测练习。"
+  },
+  {
+    "id": "lin-alg-2026-answers",
+    "title": "线性代数复习材料（带答案）",
+    "subject": "linear-algebra",
+    "file": "pdf/linear-algebra/70128160620201.pdf",
+    "updated": "2026-06-15",
+    "tag": "answer",
+    "tags": ["高频考点", "必背", "2026版"],
+    "description": "围绕矩阵、行列式与线性方程组整理，附完整解答过程。"
+  },
+  {
+    "id": "lin-alg-2026-blank",
+    "title": "线性代数复习材料（空白版）",
+    "subject": "linear-algebra",
+    "file": "pdf/linear-algebra/70128160620202.pdf",
+    "updated": "2026-06-15",
+    "tag": "blank",
+    "tags": ["自测", "2026版"],
+    "description": "空白版本，适合用作自测练习。"
+  },
+  {
+    "id": "marxism-2026-answers",
+    "title": "马克思主义基本原理复习材料（带答案）",
+    "subject": "marxism",
+    "file": "pdf/marxism/52325160620201.pdf",
+    "updated": "2026-06-16",
+    "tag": "answer",
+    "tags": ["必背", "考前速记", "2026版"],
+    "description": "依据课堂讲授重点与笔记整理，附参考答案。"
+  },
+  {
+    "id": "marxism-2026-blank",
+    "title": "马克思主义基本原理复习材料（空白版）",
+    "subject": "marxism",
+    "file": "pdf/marxism/52325160620202.pdf",
+    "updated": "2026-06-16",
+    "tag": "blank",
+    "tags": ["自测", "考前速记", "2026版"],
+    "description": "空白版本，适合用作背诵自测。"
+  }
+]

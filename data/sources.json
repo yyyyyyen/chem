@@ -1,0 +1,14 @@
+{
+  "$comment": "资料源清单（单一事实来源）。新增资料推荐直接用交互脚本：bash tools/add-material.sh（它会校验文件、复制到 pdf/<课程>/、追加到本文件并重建索引）；也可以手写一条，然后运行 node tools/build-data.mjs 或 python3 tools/build_data.py。",
+  "owner": "个人学习档案",
+  "categories": [
+    "全部资料",
+    "有机化学",
+    "生物化学",
+    "大学物理",
+    "工程制图",
+    "中国近代史纲要",
+    "其他"
+  ],
+  "files": []
+}
