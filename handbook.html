@@ -1,0 +1,1839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25级生物化学期末冲刺手册 · 生化航线</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root { --ink:#18362d; --muted:#5f7368; --coral:#ff6b4a; --sun:#f4c64e; --paper:#fbf7ed; --line:#d4c5ae; --soft:#eee3d1; }
+  * { box-sizing: border-box; }
+  @page { size: A4; margin: 16mm 15mm 17mm; }
+  html { background: #fff; }
+  body { margin: 0; color: var(--ink); font-family: "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; font-size: 9.8pt; line-height: 1.65; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2, h3, h4 { font-family: "Songti SC","STSong","Noto Serif CJK SC",serif; }
+  p { margin: 0 0 8px; }
+  strong { color: var(--ink); }
+  .cover { min-height: 252mm; display: flex; flex-direction: column; justify-content: space-between; break-after: page; position: relative; overflow: hidden; padding: 4mm 0; }
+  .cover:before { content:""; position:absolute; right:-40mm; top:-40mm; width:130mm; height:130mm; border-radius:50%; background: radial-gradient(circle, rgba(244,198,74,.48), transparent 68%); z-index:-1; }
+  .cover .top { display:flex; align-items:center; gap:10px; }
+  .mark { width: 18mm; height: 18mm; }
+  .brand { font-family:"Songti SC",serif; font-size: 21pt; font-weight:900; letter-spacing:.04em; }
+  .brand small { display:block; font-family:monospace; font-size:6.5pt; font-weight:400; letter-spacing:.16em; color:var(--muted); }
+  .cover .middle { margin-top: 6mm; }
+  .cover .eyebrow { font-family:monospace; font-size:8pt; letter-spacing:.14em; color:var(--coral); text-transform:uppercase; }
+  .cover h1 { font-size: 46pt; line-height:1.08; margin: 7mm 0 5mm; letter-spacing:-.03em; }
+  .cover h1 em { font-style:normal; color:var(--coral); }
+  .cover .subtitle { font-family:"Songti SC",serif; font-size:18pt; margin-bottom: 7mm; }
+  .cover .desc { max-width: 125mm; color:var(--muted); font-size:11pt; line-height:1.8; }
+  .cover .stats { display:grid; grid-template-columns: repeat(4,1fr); gap:3mm; margin-top: 12mm; }
+  .cover .stat { border:1px solid var(--line); border-radius:4mm; padding:4mm; background:rgba(251,247,237,.7); }
+  .cover .stat strong { display:block; font-family:"Songti SC",serif; font-size:24pt; line-height:1; }
+  .cover .stat span { display:block; color:var(--muted); font-size:8pt; margin-top:1.5mm; }
+  .cover .bottom { display:flex; justify-content:space-between; align-items:flex-end; gap:8mm; border-top:1px solid var(--line); padding-top:4mm; color:var(--muted); font-size:8.5pt; }
+  .cover .bottom strong { display:block; color:var(--ink); font-size:10pt; margin-bottom:1mm; }
+  .toc { break-after: page; padding-top: 2mm; }
+  .toc h2, .part-title { font-size: 28pt; margin: 0 0 7mm; line-height:1.15; }
+  .toc ol { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+  .toc li { display:grid; grid-template-columns: 12mm 1fr; gap:4mm; padding:4mm 0; border-bottom:1px solid var(--line); font-size:11pt; }
+  .toc li span { color:var(--coral); font-family:monospace; font-size:8.5pt; }
+  .toc.li { color:var(--muted); }
+  .toc .toc-note { margin-top: 10mm; padding:5mm; border:1px dashed var(--line); border-radius:3mm; color:var(--muted); font-size:9pt; }
+  .eyebrow { color:var(--coral); font-family:monospace; font-size:7.5pt; letter-spacing:.12em; text-transform:uppercase; }
+  .page-break { break-before: page; }
+  .part-head { break-before: page; margin-bottom: 10mm; padding-bottom: 6mm; border-bottom: 2px solid var(--ink); }
+  .part-head .page-break { display:none; }
+  .part-head h2 { font-size: 32pt; margin:4mm 0 3mm; line-height:1.1; }
+  .part-head p { color:var(--muted); font-size:10pt; margin:0; }
+  .overview { padding: 6mm; border:1px solid var(--line); border-radius:4mm; background:var(--paper); margin-bottom:8mm; }
+  .overview h3 { margin:0 0 3mm; font-size:16pt; }
+  .overview table { width:100%; border-collapse:collapse; font-size:9pt; }
+  .overview th, .overview td { padding:2.6mm 2mm; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  .overview th { color:var(--muted); font-weight:600; width:28%; }
+  .twocol { display:grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .kp-group { border:1px solid var(--line); border-radius:3mm; padding:4mm; background:#fff; break-inside:avoid; }
+  .kp-group h3 { margin:0; font-size:14pt; }
+  .kp-sub { color:var(--muted); font-size:8pt; margin:1mm 0 3mm; }
+  .kp-group ol { margin:0; padding:0; list-style:none; }
+  .kp-group li { display:grid; grid-template-columns: 9mm 1fr; gap:2mm; border-top:1px dashed var(--line); padding:2.2mm 0; font-size:8.7pt; line-height:1.55; }
+  .kp-group .num { color:var(--coral); font-family:monospace; font-size:7.5pt; }
+  .section-title { display:flex; align-items:baseline; justify-content:space-between; gap:5mm; margin:10mm 0 5mm; border-bottom:1.5px solid var(--ink); padding-bottom:2mm; break-after:avoid; }
+  .section-title h2 { margin:0; font-size:22pt; }
+  .section-title span { color:var(--muted); font-size:8pt; }
+  .topic-grid { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+  .topic { border:1px solid var(--line); border-radius:3mm; padding:4mm; break-inside:avoid; }
+  .topic-meta { display:flex; justify-content:space-between; color:var(--coral); font-family:monospace; font-size:7pt; }
+  .topic h3 { margin:2mm 0 2mm; font-size:14pt; }
+  .topic-summary { color:var(--ink); border-left:2px solid var(--coral); padding-left:3mm; margin:0 0 2mm; font-size:8.5pt; }
+  .topic ul { margin:0; padding-left:5mm; color:var(--muted); font-size:8pt; line-height:1.55; }
+  .topic li { margin:1.2mm 0; }
+  .number-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2.5mm; }
+  .number { display:grid; grid-template-columns: auto 1fr; align-items:baseline; column-gap:2mm; border:1px solid var(--line); border-radius:2.5mm; padding:2.8mm; break-inside:avoid; }
+  .number strong { font-family:"Songti SC",serif; font-size:17pt; }
+  .number span { color:var(--muted); font-size:7pt; }
+  .number small { grid-column:1 / -1; color:var(--muted); font-size:7pt; margin-top:1mm; }
+  .confusion-grid { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+  .confusion { border:1px solid var(--line); border-radius:3mm; padding:4mm; break-inside:avoid; }
+  .confusion h3 { margin:0 0 2mm; font-size:14pt; }
+  .confusion table { width:100%; border-collapse:collapse; font-size:8pt; }
+  .confusion th, .confusion td { padding:1.8mm 0; border-top:1px dashed var(--line); text-align:left; vertical-align:top; }
+  .confusion th { width:38%; color:var(--muted); font-weight:500; }
+  .priority-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; }
+  .priority { border:1px solid var(--line); border-radius:3mm; padding:4mm; break-inside:avoid; }
+  .priority h3 { margin:0; font-size:12pt; }
+  .priority > span { color:var(--coral); font-family:monospace; font-size:7pt; }
+  .priority ul { margin:2mm 0 0; padding-left:4mm; color:var(--muted); font-size:8pt; }
+  .priority li { margin:1.2mm 0; }
+  .essay { margin-bottom: 10mm; padding-bottom: 7mm; border-bottom: 1px solid var(--line); break-inside: auto; }
+  .essay + .essay { break-before: page; }
+  .essay > .eyebrow, .essay > h2, .essay > .prompt, .essay > .memory { break-inside: avoid; }
+  .essay > .eyebrow { break-after: avoid; }
+  .essay > h2 { break-after: avoid; }
+  .essay > .prompt { break-after: avoid; }
+  .essay > .memory { break-after: avoid; }
+  .essay h2 { font-size: 22pt; margin: 3mm 0; }
+  .essay .prompt { font-size: 9pt; color:var(--ink); }
+  .memory { margin: 4mm 0; padding: 3mm 4mm; border: 1px dashed var(--line); border-radius: 3mm; font-size: 8.5pt; }
+  .essay-part { margin-top: 5mm; }
+  .essay-part h3 { font-size: 13pt; margin: 0 0 1mm; break-after: avoid; }
+  .part-question { color: var(--muted); font-size: 8.5pt; margin: 0 0 2mm; }
+  .answer { font-size: 9pt; }
+  .answer p { margin: 0 0 3mm; }
+  .answer ul { margin: 1mm 0 3mm; padding-left: 5mm; }
+  .answer li { margin: 1mm 0; }
+  .answer strong { color: var(--ink); }
+  .example { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; margin-bottom: 4mm; break-inside: avoid; }
+  .example-head { display:flex; align-items:center; gap:3mm; }
+  .example-head h3 { margin:0; font-size:13pt; flex:1; }
+  .example-no { color:var(--coral); font-family:monospace; font-size:7.5pt; }
+  .example-tag { color:var(--muted); font-size:7.5pt; margin:1mm 0 2mm; }
+  .badge { display:inline-block; padding:0.5mm 2mm; border-radius:99px; background:var(--soft); color:var(--muted); font-size:7pt; margin-left:1.5mm; }
+  .badge.hot { background:#f6e4b8; color:#805c00; }
+  .badge.filled { background:#e2f0e5; color:#2c755c; }
+  .chapter-section { break-before: page; }
+  .chapter-section:first-child { break-before: auto; }
+  .chapter-head { border-left: 2.5mm solid var(--accent); padding: 0 0 0 4mm; margin-bottom: 6mm; break-after: avoid; }
+  .chapter-kicker { color: var(--accent); font-family: monospace; font-size: 7pt; letter-spacing:.1em; }
+  .chapter-head h2 { font-size: 24pt; margin: 1mm 0 0; }
+  .chapter-head p { color: var(--muted); font-size: 8.5pt; margin: 0; }
+  .q-block { break-inside: avoid; padding: 0 0 4mm; margin: 0 0 4mm; border-bottom: .3pt solid #e1d5c4; }
+  .q-head { display:flex; justify-content:space-between; gap:5mm; margin-bottom:1.5mm; }
+  .q-id { color:var(--muted); font-family:monospace; font-size:7pt; }
+  .q-stem { font-family:"Songti SC",serif; font-size:11pt; font-weight:700; margin: 0 0 2mm; line-height:1.45; }
+  .options { display:grid; grid-template-columns:1fr 1fr; gap:1mm 4mm; margin: 0 0 2mm; }
+  .option { display:grid; grid-template-columns:4mm 1fr; gap:1mm; font-size:8.5pt; line-height:1.5; }
+  .letter { color:var(--muted); font-family:monospace; font-size:7pt; }
+  .q-answer { font-size:8.5pt; margin-bottom:1mm; }
+  .answer-label { color:var(--coral); font-family:monospace; font-size:6.5pt; margin-right:2mm; }
+  .q-exp { color:var(--muted); font-size:8.2pt; line-height:1.55; }
+  .exp-label { color:var(--ink); font-family:monospace; font-size:6.5pt; margin-right:2mm; }
+  .q-flag { margin-top:2mm; padding:2mm 3mm; border:1px solid #e3ce93; border-radius:2mm; background:#fbf3d9; color:#6e530d; font-size:7.8pt; }
+  .erratum { border-left:1mm solid var(--coral); padding:2mm 0 2mm 4mm; margin-bottom:4mm; break-inside:avoid; }
+  .erratum strong { display:block; font-family:"Songti SC",serif; font-size:11pt; }
+  .erratum p { color:var(--muted); font-size:8.5pt; margin:1mm 0 0; }
+  .method-list { color:var(--muted); font-size:8.5pt; padding-left:5mm; }
+  .method-list li { margin:1.5mm 0; }
+  .final-note { margin-top:8mm; padding:4mm; border:1px solid var(--line); border-radius:3mm; background:var(--paper); color:var(--muted); font-size:8.5pt; }
+  .avoid-break { break-inside: avoid; }
+  @media screen {
+    body { max-width: 210mm; margin: 12mm auto; background:#fff; box-shadow: 0 0 30px rgba(0,0,0,.12); padding: 16mm 15mm; }
+    @page { margin: 0; }
+  }
+  @media print {
+    body { max-width:none; margin:0; box-shadow:none; padding:0; }
+    .cover .bottom { page-break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+  <section class="cover">
+    <div class="top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4.5 40.4 14v20L24 43.5 7.6 34V14Z" fill="#f4c64e" stroke="#18362d" stroke-width="1.1"/><path d="M15.2 30.2c4.4-9 8.9-12.4 17.2-16.4" fill="none" stroke="#18362d" stroke-width="1.7" stroke-linecap="round"/><circle cx="15.2" cy="30.2" r="3.2" fill="#ff6b4a"/><circle cx="24" cy="21.8" r="2.3" fill="#18362d"/><circle cx="32.4" cy="13.8" r="2.7" fill="#fffdf6"/></svg><div class="brand">生化航线<small>BIOCHEM PATH · STUDY HANDBOOK</small></div></div>
+    <div class="middle">
+      <div class="eyebrow">2025级 · 生物化学 · 期末复习</div>
+      <h1>把考点读薄，<br><em>把答案写准。</em></h1>
+      <div class="subtitle">25级生物化学期末冲刺手册</div>
+      <p class="desc">学习通 120 道单选原题整理版，含 40 道补全答案与逐题解析；另附 10 个高分多选专题、10 道易考判断、2 道综合论述和 12 道基础例题。</p>
+      <div class="stats">
+        <div class="stat"><strong>120</strong><span>单选原题</span></div>
+        <div class="stat"><strong>40</strong><span>答案补全</span></div>
+        <div class="stat"><strong>10</strong><span>高分多选</span></div>
+        <div class="stat"><strong>10</strong><span>易考判断</span></div>
+      </div>
+    </div>
+    <div class="bottom">
+      <div><strong>整理自</strong>生物化学学习通题库.rtf<br>25级生物复习提纲.doc</div>
+      <div><strong>使用建议</strong>先做题，再回到章节；最后用大题和数字表收口。</div>
+      <div><strong>答案说明</strong>争议题已标记，考试以任课教师口径为准。</div>
+    </div>
+  </section>
+
+  <section class="toc">
+    <div class="eyebrow">CONTENTS / 目录</div>
+    <h2>复习路线</h2>
+    <ol>
+      <li><span>00</span><strong>考试结构与使用说明</strong></li>
+      <li><span>01</span><strong>25 条应会知识点 · 10 个高分专题 · 必背数字 · 易混辨析</strong></li>
+      <li><span>02</span><strong>两道综合论述与 12 道基础例题</strong></li>
+      <li><span>03</span><strong>学习通原题库：120 道单选（含答案与解析）</strong></li>
+      <li><span>04</span><strong>提纲改编：10 道高分多选 + 10 道易考判断</strong></li>
+      <li><span>05</span><strong>题库勘误与整理说明</strong></li>
+    </ol>
+    <div class="toc-note"><strong>阅读顺序：</strong>时间紧时，先看第一部分的高频易混和数字表；想刷题时直接进入第三部分；考前最后一天把第二部分两道综合论述的因果链默写一遍。题目解析里的“补全”标记，对应原题库中没有正确答案记录的 40 道题。</div>
+  </section>
+
+  <section class="part-head">
+    <div class="eyebrow">PART 00 / ORIENTATION</div>
+    <h2>考试结构与使用说明</h2>
+    <p>先把“考什么”看清楚，再决定今天刷哪一块。</p>
+  </section>
+  <section class="overview">
+    <h3>从提纲整理的考试结构</h3>
+    <table>
+      <tr><th>基础篇 · 75 分</th><td>单选 20 题（20 分） · 填空 10 空（10 分） · 判断 10 题（10 分） · 综合分析（35 分）</td></tr>
+      <tr><th>高分篇 · 25 分</th><td>多选 5 题 × 2 分（10 分，从 10 个专题中抽） · 论述 2 选 1（15 分）</td></tr>
+      <tr><th>复习抓手</th><td>原题库 120 道单选来自学习通作业；多选和判断用提纲覆盖题型；综合论述按“现象—机制—结果”搭因果链。</td></tr>
+      <tr><th>使用方式</th><td>先在自己不熟的模式里刷题，做错的题进入错题本；每个专题能独立口述后，再背两道综合论述。</td></tr>
+    </table>
+    <p class="exam-note">说明：题型与分值依据复习提纲整理；如果授课教师另有通知，以课堂口径为准。原笔记中“必考/必定考”等字样仅代表个人判断，复习时仍以全面掌握为主。</p>
+  </section>
+  <section class="overview">
+    <h3>三步复习法</h3>
+    <table>
+      <tr><th>01 / 基础过关</th><td>逐条口述 25 条应会知识点，遮住答案重做 12 道基础例题。重点记“四步反应、关键酶、发生部位、产物”。</td></tr>
+      <tr><th>02 / 高分突破</th><td>10 个多选专题按“概念—机制—易混点”过一遍；每个专题最后用“多选易考”自测。</td></tr>
+      <tr><th>03 / 考前冲刺</th><td>只看高频易混表、数字表、背诵优先级；论述题默写两条因果链，再补细节。</td></tr>
+    </table>
+  </section>
+
+  <section class="part-head">
+    <div class="eyebrow">PART 01 / HIGH-YIELD NOTES</div>
+    <h2>高频考点速查</h2>
+    <p>25 条应会 · 10 个专题 · 18 个数字 · 27 条易混辨析。</p>
+  </section>
+  <section class="section-title"><h2>25 条应会知识点</h2><span>按主题重新归类</span></section>
+  <div class="twocol">
+  <section class="kp-group avoid-break">
+    <h3>酶与蛋白质</h3>
+    <p class="kp-sub">结构、Km与酶活性调节</p>
+    <ol><li><span class="num">06</span><span>米氏常数 Km 是酶的特征性常数，与酶的浓度无关，只取决于酶的结构、底物种类及温度、pH 等反应条件。</span></li><li><span class="num">07</span><span>竞争性抑制中，表观 Km 增大（酶对底物的表观亲和力下降），Vmax 不变；增加底物浓度可减轻抑制。</span></li><li><span class="num">09</span><span>维持蛋白质二级结构稳定的主要化学键是氢键。</span></li><li><span class="num">12</span><span>变性后的蛋白质在适宜条件下部分可复性；若变性程度较轻、一级结构未破坏，可能恢复天然构象与活性，但多数蛋白质变性不可逆。</span></li><li><span class="num">13</span><span>结合酶（全酶）= 酶蛋白 + 辅助因子（辅酶或辅基）；辅酶/辅基常参与活性中心组成并直接参与催化，酶蛋白主要决定反应特异性。</span></li><li><span class="num">14</span><span>酶活性中心内的必需基团按功能分为结合基团和催化基团。</span></li><li><span class="num">22</span><span>酶的共价修饰调节（最常见如磷酸化与去磷酸化）一般是可逆的，通过修饰基团的加入或去除来切换酶活性。</span></li></ol>
+  </section>
+  <section class="kp-group avoid-break">
+    <h3>糖代谢与能量</h3>
+    <p class="kp-sub">糖原、穿梭系统与氧化磷酸化</p>
+    <ol><li><span class="num">10</span><span>糖原为多聚葡萄糖，是体内糖的储存形式，主要储存于肝和肌肉。</span></li><li><span class="num">11</span><span>胞质中生成的 NADH 不能直接透过线粒体内膜，需经苹果酸-天冬氨酸穿梭或甘油-3-磷酸穿梭将还原当量转入线粒体，再经呼吸链氧化。</span></li><li><span class="num">19</span><span>三羧酸循环提供的 ATP 主要通过氧化磷酸化方式形成。</span></li><li><span class="num">21</span><span>葡萄糖不能直接作为多糖合成的前体，需先活化为糖核苷酸（如 UDP-葡萄糖）后才能作为糖基供体参与糖原合成。</span></li></ol>
+  </section>
+  <section class="kp-group avoid-break">
+    <h3>脂质代谢</h3>
+    <p class="kp-sub">β-氧化、磷脂、脂蛋白与酮体</p>
+    <ol><li><span class="num">01</span><span>每一轮脂肪酸 β-氧化包括四步连续反应：脱氢、加水、再脱氢、硫解。</span></li><li><span class="num">05</span><span>体内含量最丰富的磷脂是磷脂酰胆碱（卵磷脂）。</span></li><li><span class="num">08</span><span>高密度脂蛋白（HDL）具有清除胆固醇的作用（逆向转运胆固醇回肝代谢排泄）；低密度脂蛋白（LDL）主要负责把肝内源性胆固醇运送到外周组织，LDL 升高易致动脉粥样硬化。</span></li><li><span class="num">15</span><span>酮体是一类物质的总称，包括乙酰乙酸、β-羟丁酸和丙酮。</span></li><li><span class="num">20</span><span>脂肪酸的 β-氧化需要先活化形成脂酰 CoA。</span></li></ol>
+  </section>
+  <section class="kp-group avoid-break">
+    <h3>氨基酸与核苷酸</h3>
+    <p class="kp-sub">脱氧核苷酸、辅酶与氨的运输</p>
+    <ol><li><span class="num">02</span><span>脱氧核苷酸由核糖核苷酸还原酶催化，在二磷酸核苷水平直接还原而成，但 dTMP 除外。</span></li><li><span class="num">03</span><span>B族维生素构成的辅酶中，辅酶A、NAD⁺、NADP⁺和FAD均含有AMP结构。</span></li><li><span class="num">16</span><span>氨在体内以丙氨酸和谷氨酰胺两种形式进行运输。</span></li><li><span class="num">25</span><span>体内核苷酸主要来源于自身从头合成（以氨基酸、磷酸核糖、CO₂、一碳单位等小分子为原料）；食物中的嘌呤、嘧啶经消化吸收后主要通过补救途径再利用，属次要来源。</span></li></ol>
+  </section>
+  <section class="kp-group avoid-break">
+    <h3>分子生物学基础</h3>
+    <p class="kp-sub">基因表达、密码子与模板链</p>
+    <ol><li><span class="num">04</span><span>基因表达就是基因转录和翻译的过程。</span></li><li><span class="num">17</span><span>肽链延长每轮包括进位、成肽、转位三个步骤；成肽即形成肽键。</span></li><li><span class="num">18</span><span>自然界中DNA通常为双链，RNA通常为单链；但存在例外：某些病毒含单链DNA，某些病毒含双链RNA；tRNA、rRNA等RNA分子内部也存在局部双链（茎环）结构。</span></li><li><span class="num">23</span><span>对某一特定基因而言，双链DNA中只有一条链作为转录模板（模板链/反义链），另一条为编码链；但基因组中不同基因可分别以不同的链作为模板。</span></li><li><span class="num">24</span><span>密码子（位于mRNA上）由A、U、C、G四种碱基构成；反密码子（位于tRNA上）通常也由A、U、C、G构成，但常含次黄嘌呤（I）等修饰碱基，因此并非绝对只由这四种碱基组成。</span></li></ol>
+  </section></div>
+
+  <section class="section-title"><h2>十大高分专题</h2><span>多选与专题论述的骨架</span></section>
+  <div class="topic-grid">
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 01</span><span>结构参数</span></div>
+    <h3>蛋白质 α-螺旋</h3>
+    <p class="topic-summary">右手螺旋；3.6残基/圈；螺距0.54 nm；n与n+4氢键；侧链朝外。</p>
+    <ul><li>蛋白质二级结构的常见类型，通常为右手螺旋。</li><li>每圈3.6个残基，螺距0.54 nm，每个残基沿轴上升0.15 nm。</li><li>氢键在n与n+4之间形成，基本平行于螺旋轴。</li><li>脯氨酸、甘氨酸、同种电荷侧链和过大侧链会降低稳定性。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 02</span><span>结构—功能</span></div>
+    <h3>tRNA 的结构与功能</h3>
+    <p class="topic-summary">三叶草二级、倒L三级；3′端CCA；反密码子认密码子；氨基酰-tRNA合成酶有底物特异性。</p>
+    <ul><li>稀有碱基多；二级结构三叶草形，三级结构倒L形。</li><li>3′端CCA-OH结合氨基酸；反密码子环识别mRNA密码子。</li><li>D环、TΨC环和可变环参与识别、构象稳定或核糖体结合。</li><li>氨基酰-tRNA合成酶催化氨基酸活化，消耗ATP，具有底物特异性。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 03</span><span>代谢枢纽</span></div>
+    <h3>三羧酸循环</h3>
+    <p class="topic-summary">线粒体基质；3 NADH + 1 FADH₂ + 1 GTP + 2 CO₂；不直接耗氧。</p>
+    <ul><li>乙酰CoA与草酰乙酸缩合成柠檬酸，经循环重新生成草酰乙酸。</li><li>3次生成NADH、1次生成FADH₂（琥珀酸脱氢酶位于内膜）、1次底物水平磷酸化生成GTP、2次脱羧。</li><li>关键酶：柠檬酸合酶、异柠檬酸脱氢酶、α-酮戊二酸脱氢酶复合体。</li><li>循环本身不直接耗氧，但需呼吸链再生NAD⁺和FAD。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 04</span><span>反应顺序</span></div>
+    <h3>脂肪酸 β-氧化</h3>
+    <p class="topic-summary">肉碱穿梭；脱氢—加水—再脱氢—硫解；每轮缩短2碳；软脂酸7轮、106 ATP。</p>
+    <ul><li>主要在线粒体基质；长链脂酰CoA需肉碱穿梭。</li><li>丙二酰CoA抑制CPT-Ⅰ，是脂肪酸合成的“交叉刹车”。</li><li>四步：FAD脱氢、加水、NAD⁺再脱氢、硫解。</li><li>16碳软脂酸：β-氧化7轮，生成8乙酰CoA、7NADH、7FADH₂，净106 ATP（现代算法）。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 05</span><span>RNA加工</span></div>
+    <h3>真核 mRNA 加工</h3>
+    <p class="topic-summary">加5′帽、加3′ Poly(A)尾、剪接；可变剪接；原核通常无此加工。</p>
+    <ul><li>5′端加7-甲基鸟苷帽，保护mRNA并促进翻译起始。</li><li>3′端加Poly(A)尾，提高稳定性并促进运输。</li><li>剪接去除内含子、连接外显子；剪接体参与剪接。</li><li>可变剪接可产生不同的mRNA和蛋白质产物。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 06</span><span>概念辨析</span></div>
+    <h3>蛋白质变性</h3>
+    <p class="topic-summary">空间结构破坏、一级结构通常保留；活性丧失；可复性；不一定沉淀。</p>
+    <ul><li>高温、强酸强碱、重金属、有机溶剂、变性剂等可致变性。</li><li>主要破坏二级、三级结构，四级结构可解离；肽键通常不破坏。</li><li>生物活性丧失、溶解度下降、黏度增加、易被蛋白酶水解。</li><li>变性不一定沉淀；去除变性因素后部分蛋白质可复性。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 07</span><span>结构参数</span></div>
+    <h3>DNA 双螺旋结构</h3>
+    <p class="topic-summary">反向平行右手双螺旋；A-T 2氢键、G-C 3氢键；10 / 3.4 / 0.34 / 2。</p>
+    <ul><li>两条链反向平行，磷酸-脱氧核糖骨架在外侧，碱基在内侧。</li><li>每圈约10对碱基，螺距3.4 nm，相邻碱基对上升0.34 nm，直径2 nm。</li><li>A-T之间2个氢键，G-C之间3个氢键。</li><li>稳定因素：氢键、碱基堆积、疏水作用等。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 08</span><span>关键酶</span></div>
+    <h3>糖酵解</h3>
+    <p class="topic-summary">细胞质；净2 ATP + 2 NADH + 2丙酮酸；PFK-1限速；无氧生成乳酸。</p>
+    <ul><li>细胞质中葡萄糖→丙酮酸；投资阶段消耗2 ATP，产能阶段产生4 ATP和2 NADH。</li><li>三个关键酶：己糖激酶/葡萄糖激酶、PFK-1、丙酮酸激酶。</li><li>PFK-1是重要限速酶；AMP、ADP、果糖-2,6-二磷酸激活，ATP、柠檬酸抑制。</li><li>无氧时乳酸脱氢酶使丙酮酸生成乳酸，同时再生NAD⁺。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 09</span><span>器官分工</span></div>
+    <h3>酮体</h3>
+    <p class="topic-summary">肝线粒体合成、肝外利用；肝缺琥珀酰CoA转硫酶；红细胞不能利用。</p>
+    <ul><li>酮体包括乙酰乙酸、β-羟丁酸和丙酮。</li><li>肝细胞线粒体以乙酰CoA为原料合成酮体。</li><li>心肌、骨骼肌、长期饥饿的脑可利用；肝缺乏琥珀酰CoA转硫酶，不能大量利用；红细胞无线粒体。</li><li>长期饥饿、糖尿病控制不佳等情况酮体生成增加，过多可致酮症。</li></ul>
+  </article>
+  <article class="topic avoid-break">
+    <div class="topic-meta"><span>专题 10</span><span>起始与终止</span></div>
+    <h3>原核生物转录</h3>
+    <p class="topic-summary">σ因子识别启动子；-10/-35区；RNA 5′→3′；ρ依赖/非依赖终止；转录翻译偶联。</p>
+    <ul><li>RNA聚合酶全酶=核心酶（α₂ββ′ω）+ σ因子。</li><li>σ因子参与启动子识别和转录起始，起始后与核心酶分离。</li><li>RNA按5′→3′合成，模板链按3′→5′读取；RNA序列与编码链基本相同（T→U）。</li><li>终止分ρ依赖和非ρ依赖；原核mRNA常为多顺反子，转录与翻译可偶联。</li></ul>
+  </article></div>
+
+  <section class="section-title"><h2>数字必背</h2><span>填空与选择题的快速判断</span></section>
+  <div class="number-grid"><div class="number"><strong>3.6</strong><span>个</span><small>α-螺旋每圈残基</small></div><div class="number"><strong>0.54</strong><span>nm</span><small>α-螺旋螺距</small></div><div class="number"><strong>0.15</strong><span>nm</span><small>α-螺旋每残基上升</small></div><div class="number"><strong>10</strong><span>对</span><small>DNA每圈碱基对</small></div><div class="number"><strong>3.4</strong><span>nm</span><small>DNA螺距</small></div><div class="number"><strong>0.34</strong><span>nm</span><small>相邻碱基对距离</small></div><div class="number"><strong>2</strong><span>nm</span><small>DNA直径</small></div><div class="number"><strong>2</strong><span>个</span><small>A-T氢键</small></div><div class="number"><strong>3</strong><span>个</span><small>G-C氢键</small></div><div class="number"><strong>3</strong><span>个</span><small>TCA每轮NADH</small></div><div class="number"><strong>1</strong><span>个</span><small>TCA每轮FADH₂</small></div><div class="number"><strong>1</strong><span>个</span><small>TCA每轮GTP</small></div><div class="number"><strong>2</strong><span>个</span><small>TCA每轮CO₂</small></div><div class="number"><strong>2</strong><span>个</span><small>糖酵解净ATP</small></div><div class="number"><strong>2</strong><span>个</span><small>糖酵解净NADH</small></div><div class="number"><strong>7</strong><span>次</span><small>软脂酸β-氧化次数</small></div><div class="number"><strong>8</strong><span>个</span><small>软脂酸生成乙酰CoA</small></div><div class="number"><strong>106</strong><span>ATP</span><small>软脂酸净ATP</small></div></div>
+
+  <section class="section-title"><h2>高频易混辨析</h2><span>看到绝对化表述先停一下</span></section>
+  <div class="confusion-grid">
+  <section class="confusion avoid-break">
+    <h3>结构与分子生物学</h3>
+    <table><tr><th>α-螺旋</th><td>通常为右手螺旋</td></tr><tr><th>α-螺旋氢键</th><td>n与n+4之间</td></tr><tr><th>tRNA</th><td>3′端具有CCA</td></tr><tr><th>tRNA三级结构</th><td>倒L形</td></tr><tr><th>DNA双螺旋</th><td>两条链反向平行</td></tr><tr><th>A-T配对</th><td>2个氢键</td></tr><tr><th>G-C配对</th><td>3个氢键</td></tr><tr><th>蛋白质变性</th><td>通常不破坏一级结构</td></tr><tr><th>真核mRNA加工</th><td>加帽、加尾、剪接</td></tr><tr><th>mRNA剪接</th><td>去除内含子，连接外显子</td></tr><tr><th>原核转录</th><td>σ因子识别启动子</td></tr><tr><th>原核转录方向</th><td>RNA按5′→3′合成</td></tr></table>
+  </section>
+  <section class="confusion avoid-break">
+    <h3>物质代谢与临床生化</h3>
+    <table><tr><th>三羧酸循环</th><td>主要在线粒体基质</td></tr><tr><th>琥珀酸脱氢酶</th><td>在线粒体内膜</td></tr><tr><th>三羧酸循环</th><td>本身不直接消耗氧气</td></tr><tr><th>β-氧化</th><td>每轮缩短两个碳</td></tr><tr><th>β-氧化第一步</th><td>FAD接受氢</td></tr><tr><th>β-氧化第三步</th><td>NAD⁺接受氢</td></tr><tr><th>丙二酰CoA</th><td>抑制CPT-Ⅰ</td></tr><tr><th>糖酵解</th><td>发生在细胞质</td></tr><tr><th>糖酵解净产物</th><td>2 ATP、2 NADH、2丙酮酸</td></tr><tr><th>糖酵解限速酶</th><td>PFK-1</td></tr><tr><th>酮体生成</th><td>肝脏线粒体</td></tr><tr><th>酮体利用</th><td>主要由肝外组织完成</td></tr><tr><th>HGPRT</th><td>参与嘌呤补救合成</td></tr><tr><th>HGPRT缺失</th><td>尿酸生成增加</td></tr><tr><th>果糖代谢</th><td>ATP消耗增加，促进尿酸生成</td></tr></table>
+  </section></div>
+
+  <section class="section-title"><h2>背诵优先级</h2><span>时间不够时的取舍</span></section>
+  <div class="priority-grid"><section class="priority avoid-break"><h3>第一优先级 · 重点背诵</h3><span>能默写/复述</span><ul><li>三羧酸循环的反应过程及产物</li><li>脂肪酸β-氧化的四个步骤</li><li>糖酵解的产物及关键调节酶</li><li>酮体的生成与利用</li><li>HGPRT缺失的代谢机制</li><li>饥饿与再喂养综合征</li></ul></section><section class="priority avoid-break"><h3>第二优先级 · 结构与功能</h3><span>能辨析</span><ul><li>α-螺旋结构参数</li><li>tRNA五个结构区域</li><li>DNA双螺旋结构参数</li><li>真核mRNA加工过程</li><li>蛋白质变性特点</li><li>原核生物转录过程</li></ul></section><section class="priority avoid-break"><h3>第三优先级 · 论述题</h3><span>能写因果链</span><ul><li>短期饥饿与长期饥饿的区别</li><li>酮症形成机制</li><li>再喂养综合征</li><li>HGPRT缺失与尿酸代谢</li><li>痛风的饮食管理依据</li><li>科学思维与长征精神</li></ul></section></div>
+
+  <section class="part-head">
+    <div class="eyebrow">PART 02 / ESSAYS & WORKED EXAMPLES</div>
+    <h2>大题与例题</h2>
+    <p>两道综合论述，加上 12 道基础例题。先遮住答案口述，再看解析。</p>
+  </section>
+  
+  <article class="essay">
+    <div class="eyebrow">论述题一 · 15分 · 二选一 · 代谢调节 + 临床生化</div>
+    <h2>饥饿代谢、酮症与再喂养综合征</h2>
+    <p class="prompt">请简述人体在短期饥饿和长期饥饿状态下，代谢有什么变化？请解释为什么较长时间的饥饿会引发酮症。若长期饥饿的人突然大量进食高热量的碳水化合物，临床上易发生“再喂养综合征”，请从生化角度解释其发生机制。攀登科研的高峰从来都不是一帆风顺的，需要付出很多耐心和坚持，请结合本专业或本课程谈一谈伟大的长征精神给你的启发。</p>
+    <div class="memory"><strong>先背这条链：</strong>长期饥饿 → 胰岛素↓、胰高血糖素↑ → 脂肪分解↑ → β-氧化↑ → 乙酰CoA↑ + 草酰乙酸用于糖异生 → 酮体↑；再喂养 → 胰岛素↑ → 磷/钾/镁内流 → 低磷、低钾、低镁 + 硫胺素缺乏。</div>
+    <section class="essay-part avoid-break"><h3>第1问 · 短期饥饿与长期饥饿的代谢变化</h3><p class="part-question">短期和长期饥饿时，机体的燃料选择有什么不同？</p><div class="answer"><p>人体饥饿时，为维持血糖稳定和组织能量供应，会发生一系列代谢适应。</p><p><strong>短期饥饿</strong></p><ul><li>肝糖原分解增加，释放葡萄糖入血；随后肝糖异生逐渐增强。</li><li>胰岛素分泌减少，胰高血糖素分泌增加。</li><li>脂肪组织脂肪分解增强，释放游离脂肪酸和甘油。</li><li>肝脏利用乳酸、甘油和生糖氨基酸进行糖异生。</li><li>外周组织逐渐增加脂肪酸氧化供能。</li></ul><p><strong>长期饥饿</strong></p><ul><li>肝糖原基本耗尽，机体主要依靠糖异生和脂肪酸氧化供能。</li><li>脂肪组织大量分解甘油三酯，释放脂肪酸。</li><li>肝脏β-氧化增强，产生大量乙酰CoA，酮体生成增加。</li><li>脑组织逐渐利用酮体供能，减少对葡萄糖的依赖。</li><li>骨骼肌减少蛋白质分解，以节约肌肉蛋白质。</li><li>红细胞仍主要依靠葡萄糖进行无氧糖酵解。</li></ul><p><strong>一句话对比</strong></p><p>短期靠肝糖原，长期靠糖异生+脂肪/酮体；红细胞始终主要靠糖酵解。</p></div></section><section class="essay-part avoid-break"><h3>第2问 · 为什么较长时间饥饿会引发酮症</h3><p class="part-question">从脂肪动员到酮体生成，写出完整因果链。</p><div class="answer"><p>长期饥饿时，胰岛素降低、胰高血糖素升高，促进脂肪组织甘油三酯分解，大量游离脂肪酸进入肝脏。肝脏β-氧化增强，产生大量乙酰CoA；同时糖异生增强，草酰乙酸大量用于合成葡萄糖，三羧酸循环利用乙酰CoA的能力下降。过剩的乙酰CoA进入酮体生成途径，形成乙酰乙酸、β-羟丁酸和丙酮。当酮体生成速度超过外周组织利用速度时，血中酮体升高，形成酮症；大量积累可导致代谢性酸中毒。</p><p><strong>核心因果链</strong></p><ul><li>长期饥饿 → 胰岛素↓ / 胰高血糖素↑</li><li>→ 脂肪分解↑ → 脂肪酸β-氧化↑</li><li>→ 乙酰CoA大量生成；草酰乙酸用于糖异生</li><li>→ 三羧酸循环利用乙酰CoA减少</li><li>→ 酮体生成增加 → 酮症（严重时酮症酸中毒）</li></ul></div></section><section class="essay-part avoid-break"><h3>第3问 · 再喂养综合征的生化机制</h3><p class="part-question">为什么突然大量进食高热量碳水化合物会出问题？</p><div class="answer"><p>长期饥饿时，机体处于低胰岛素、高胰高血糖素状态，主要依靠脂肪酸氧化和酮体供能，同时磷、钾、镁等电解质储备可能已经明显不足。突然大量摄入碳水化合物后，血糖迅速升高，刺激胰岛素大量分泌，使机体转向以糖代谢为主的状态。</p><ul><li>胰岛素促进葡萄糖进入细胞，增强糖酵解、糖原合成和脂肪合成。</li><li>磷酸化反应增强，大量消耗磷酸盐，使血磷下降。</li><li>胰岛素促进钾、镁进入细胞，引起低钾血症和低镁血症。</li><li>磷、钾、镁缺乏影响ATP合成、神经肌肉功能和心肌活动。</li><li>硫胺素需求增加，缺乏时可能影响丙酮酸脱氢酶等酶的功能。</li></ul><p>因此，再喂养综合征主要表现为低磷血症，还可伴低钾血症、低镁血症、维生素B₁缺乏及液体潴留；严重时可致心律失常、心力衰竭和神经系统损害。</p><p><strong>核心考点</strong></p><p>低磷血症、低钾血症、低镁血症、硫胺素缺乏、胰岛素升高。</p></div></section><section class="essay-part avoid-break"><h3>第4问 · 长征精神对科研学习的启发</h3><p class="part-question">结合本专业或本课程，谈一谈长征精神给你的启发。</p><div class="answer"><p>长征精神体现了坚定的理想信念、艰苦奋斗的精神和坚持不懈的意志品质。作为生物工程专业的学生，科研工作与长征精神有相通之处：生物化学涉及大量复杂的代谢途径和生物分子反应，需要不断学习理论知识，并通过实验验证科学假设；实验中可能遇到结果不理想、操作失误和研究进展缓慢等问题。</p><p>这要求我们保持耐心，坚持科学求实的态度，认真分析实验数据，寻找问题产生的原因；同时具备团队合作精神，在交流与协作中共同解决科研难题。长征精神启发我在今后的专业学习和科研实践中坚定目标、脚踏实地、勇于探索，以严谨的科学态度面对困难，为未来从事生物工程及相关科研工作打下基础。</p></div></section>
+  </article>
+  <article class="essay">
+    <div class="eyebrow">论述题二 · 15分 · 二选一 · 核苷酸代谢 + 临床生化</div>
+    <h2>HGPRT 缺失、痛风及科学审慎思维</h2>
+    <p class="prompt">请介绍次黄嘌呤—鸟嘌呤磷酸核糖转移酶（HGPRT）缺失时体内代谢过程的变化并解释其生化机制。请从生化角度解释临床对痛风或高尿酸血症患者建议“碱化尿液、限酒、限制高果糖饮食”的依据。请从生化专业角度谈一谈，当遇到某些新型保健品时，一般应从哪些角度去考察其可靠性；以及当我们对待新鲜事物时，如何科学审慎地进行思考。</p>
+    <div class="memory"><strong>先背这条链：</strong>HGPRT缺失 → 补救合成↓ → PRPP↑ → 嘌呤从头合成↑ → 尿酸↑；痛风管理：碱化尿液、限酒、限高果糖；保健品：成分、机制、证据、安全、宣传。</div>
+    <section class="essay-part avoid-break"><h3>第1问 · HGPRT 缺失的代谢变化与生化机制</h3><p class="part-question">HGPRT 缺失为什么会造成高尿酸血症？</p><div class="answer"><p><strong>HGPRT 的基本作用</strong></p><p>HGPRT即次黄嘌呤—鸟嘌呤磷酸核糖转移酶，参与嘌呤核苷酸补救合成途径，催化：</p><ul><li>次黄嘌呤 + PRPP → IMP</li><li>鸟嘌呤 + PRPP → GMP</li></ul><p>PRPP为磷酸核糖焦磷酸。</p><p><strong>HGPRT 缺失后的代谢变化</strong></p><ul><li>次黄嘌呤和鸟嘌呤不能正常通过补救途径合成IMP和GMP。</li><li>PRPP消耗减少，导致PRPP水平升高。</li><li>IMP、GMP生成减少，对嘌呤从头合成的负反馈抑制作用减弱。</li><li>嘌呤从头合成途径增强。</li><li>嘌呤核苷酸分解增加，最终形成更多尿酸。</li><li>血尿酸水平升高，容易出现高尿酸血症和痛风。</li></ul><p><strong>临床意义</strong></p><p>HGPRT严重缺乏可导致莱施—尼汉综合征（Lesch-Nyhan综合征），表现为高尿酸血症、神经系统异常及自伤行为等。</p><p><strong>核心因果链</strong></p><p>HGPRT缺失 → 嘌呤补救合成障碍 → PRPP增加 → 嘌呤从头合成增强 → 嘌呤分解增加 → 尿酸生成增加 → 高尿酸血症。</p></div></section><section class="essay-part avoid-break"><h3>第2问 · 碱化尿液、限酒、限高果糖的生化依据</h3><p class="part-question">痛风的三个饮食/生活建议，分别对应哪条生化机制？</p><div class="answer"><p><strong>1. 碱化尿液</strong></p><p>尿酸在酸性环境中的溶解度较低，容易形成尿酸结晶；碱化尿液可以提高尿酸盐的溶解度，促进尿酸排泄，减少尿酸结石形成的风险。</p><p><strong>2. 限酒</strong></p><ul><li>酒精代谢过程中，NADH/NAD⁺比值升高，影响肝脏代谢。</li><li>酒精代谢可促进ATP消耗和AMP分解，增加尿酸生成。</li><li>部分酒类还含有较多嘌呤，可能进一步增加尿酸负担。</li><li>酒精还可能影响肾脏尿酸排泄，导致血尿酸升高。</li></ul><p><strong>3. 限制高果糖饮食</strong></p><p>果糖在肝脏中快速磷酸化，消耗ATP，导致AMP增加；AMP进一步分解，产生次黄嘌呤、黄嘌呤，最终生成尿酸。因此，长期大量摄入高果糖饮料或食物可能促进尿酸生成，增加高尿酸血症和痛风风险。</p><p><strong>一句话对应</strong></p><p>碱化尿液——提高尿酸盐溶解度；限酒——减少嘌呤负担、影响尿酸生成与排泄；限高果糖——ATP消耗↑、AMP分解↑、尿酸生成↑。</p><p>补充：尿液碱化需要根据尿液pH和结石风险进行指导，不能自行大量服用碱性药物。</p></div></section><section class="essay-part avoid-break"><h3>第3问 · 如何考察新型保健品的可靠性</h3><p class="part-question">从生化专业角度，看成分、机制、证据还是宣传？</p><div class="answer"><p>面对新型保健品，应当从科学证据和生化机制两个方面进行分析。</p><ul><li><strong>成分分析</strong>：了解产品中具体含有哪些物质，是否存在成分不明、虚假标注或非法添加。</li><li><strong>作用机制</strong>：分析其有效成分是否具有合理的生化作用机制，是否有相关科学研究支持。</li><li><strong>实验依据</strong>：查看是否具有可靠的细胞实验、动物实验和人体临床研究数据。</li><li><strong>安全性评价</strong>：考察是否存在毒副作用、过敏反应及与药物之间的相互作用。</li><li><strong>科学证据</strong>：关注研究是否经过同行评议，样本量是否合理，实验结果能否重复。</li><li><strong>宣传真实性</strong>：警惕夸大功效、宣称包治百病或利用虚假专家背书的宣传方式。</li></ul></div></section><section class="essay-part avoid-break"><h3>第4问 · 面对新鲜事物，如何科学审慎地思考</h3><p class="part-question">开放态度和批判性思维如何同时成立？</p><div class="answer"><p>面对新鲜事物，应当保持开放的学习态度，同时具备独立思考和科学判断能力。首先，主动了解新事物的基本原理，通过教材、文献和权威资料获取可靠信息；其次，运用所学专业知识分析其作用机制，通过实验数据和客观证据判断其科学性；同时认识到任何科学结论都需要经过实践检验，不能仅凭个人经验或网络宣传作出判断。</p><p>作为生物工程专业的学生，应该坚持实事求是的科学态度，尊重客观规律，培养批判性思维和创新意识，在学习和科研过程中不断提高发现问题、分析问题和解决问题的能力。</p></div></section>
+  </article>
+  <section class="section-title"><h2>基础篇例题 12 道</h2><span>例 11、12 为重点案例</span></section>
+  
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 01</span><h3>人体 DNA 的总长度</h3></div>
+    <p class="example-tag">计算题</p>
+    <p class="prompt">如果人体有10¹⁴个细胞，每个细胞的DNA含有6.4×10⁹对核苷酸，试计算人体DNA的总长度为多少米？这个长度相当于地球与太阳之间距离（2.2×10⁹ m）的多少倍？碱基对彼此之间的距离为0.34 nm。</p>
+    <div class="answer"><p>按线性DNA的间隔数计算：0.34 × (6.4×10⁹ − 1) × 10¹⁴ = 2.176×10²³ nm = 2.176×10¹⁴ m ≈ 2.18×10¹⁴ m。</p><p>相当于地球到太阳距离的倍数：2.176×10¹⁴ ÷ 2.2×10⁹ ≈ 9.9×10⁴ ≈ 1.0×10⁵倍，即约10万倍。</p><p><strong>数量级检查</strong></p><p>10²³ nm = 10¹⁴ m；再除以10⁹ m，结果应为10⁵量级。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 02</span><h3>胰岛素的两条链是亚基吗</h3></div>
+    <p class="example-tag">概念题</p>
+    <p class="prompt">胰岛素分子中包含A链和B链，是否代表有两个亚基？为什么？</p>
+    <div class="answer"><p>不代表。亚基最重要的特征是本身具有特定的空间构象；胰岛素单独的A链或B链都不具有完整的特定空间构象。A、B两链通过二硫键连接，共同构成一个具有生物活性的胰岛素分子。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 03</span><h3>α-螺旋与β-折叠的比例</h3></div>
+    <p class="example-tag">计算题</p>
+    <p class="prompt">某蛋白质多肽链有α-螺旋和β-折叠两种构象，该蛋白质相对分子量为280000，多肽外形总长为5.9×10⁻⁵ cm，试述该蛋白质分子中α-螺旋和β-折叠两种构象各占多少，并说明原因。（氨基酸平均分子量以100计）</p>
+    <div class="answer"><p>在α-螺旋和β-折叠中，相邻氨基酸残基沿链轴的距离分别为0.15 nm和0.35 nm。</p><p>氨基酸总数：280000 ÷ 100 = 2800个。设X个残基形成了α-螺旋，则：</p><p>0.15X + (2800 − X) × 0.35 = 5.9×10⁻⁵ × 10⁷ nm = 590 nm，解得X = 1950。</p><p>因此，α-螺旋含1950个残基，β-折叠含2800 − 1950 = 850个残基。</p><p>α-螺旋占：1950 × 0.15 ÷ 590 ≈ 49.6%；β-折叠占：850 × 0.35 ÷ 590 ≈ 50.4%。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 04</span><h3>蛋白质末端 pK 值的变化</h3></div>
+    <p class="example-tag">结构题</p>
+    <p class="prompt">蛋白质C端的pK值约为3.8，而其N端的pK值约为7.8，试分析这些pK值为什么会与游离氨基酸的α-氨基和α-羧基不同。</p>
+    <div class="answer"><p>游离氨基酸中，α-羧基和α-氨基直接相邻，彼此可通过静电作用和诱导效应相互影响：α-NH₃⁺的正电荷可稳定α-COO⁻，使羧基更易解离、pK降低；α-COO⁻也可稳定质子化的氨基。</p><p>形成肽后，N端残基的α-氨基仍是游离的，但其相邻的α-羧基已参与肽键；C端残基的α-羧基仍是游离的，但其相邻的α-氨基已参与肽键。末端基团不再与另一个游离的可电离基团直接相邻，原有的相互影响减弱。</p><p>同时，相邻肽键的羰基具有吸电子作用，会使N端氨基的pK降低；C端羧基则因缺少邻近正电荷的稳定作用，pK升高。因此蛋白质N端pK约为7.8、C端pK约为3.8，与游离氨基酸的相应基团不同。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 05</span><h3>DNA 稳定而 RNA 不稳定</h3></div>
+    <p class="example-tag">概念题</p>
+    <p class="prompt">一般来说DNA稳定，而RNA不稳定，请解释其生物学意义。</p>
+    <div class="answer"><p>DNA是遗传信息的长期储存者，需要稳定保留并从亲代传给子代；RNA（尤其是mRNA）主要是信息载体和调控分子，只在需要时合成，完成任务后可迅速降解。</p><p>mRNA寿命短（很多为分钟级），使细胞能根据环境变化快速调整蛋白质合成，避免不需要的蛋白质持续产生，从而节约物质和能量，也可减少异常表达带来的风险；需要更多蛋白质时，再合成更多mRNA即可。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 06</span><h3>癌细胞为什么偏爱糖酵解</h3></div>
+    <p class="example-tag">代谢题</p>
+    <p class="prompt">癌细胞往往缺乏广泛的微血管网络，因此缺乏充足的氧气供应。试述为什么癌细胞需要消耗大量的葡萄糖并含有大量的糖酵解酶类？</p>
+    <div class="answer"><p>由于微血管网络不完善、氧供不足，癌细胞更依赖糖酵解获取ATP。糖酵解在细胞质中进行，无氧和有氧条件下都能运行；在缺氧时，葡萄糖经糖酵解生成丙酮酸，再还原为乳酸，同时将NADH重新氧化为NAD⁺，使糖酵解能持续进行。</p><p>此外，肿瘤细胞即使有氧也倾向于增强糖酵解（Warburg效应），糖酵解的中间产物还可分流进入磷酸戊糖途径、脂类和氨基酸合成，为快速增殖提供原料。因此癌细胞上调糖酵解相关酶，葡萄糖消耗量增加。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 07</span><h3>高糖膳食为什么会导致发胖</h3></div>
+    <p class="example-tag">糖脂联系</p>
+    <p class="prompt">请从糖与脂肪代谢角度说明，为什么摄取不含脂肪的高糖膳食容易导致人发胖？</p>
+    <div class="answer"><p>糖类在体内水解成葡萄糖后，除供能、合成糖原外，过剩部分可经糖酵解和有氧氧化生成乙酰CoA；乙酰CoA是脂肪酸合成的原料。糖代谢产生的磷酸二羟丙酮还可转化为3-磷酸甘油，为脂肪合成提供甘油骨架。</p><p>当脂肪酸合成速度超过β-氧化速度时，脂肪在体内积累，体重增加。因此，即使膳食不含脂肪，高糖膳食也可通过“糖→乙酰CoA→脂肪酸”和“糖→磷酸甘油”两条途径合成脂肪。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 08</span><h3>奇数碳与偶数碳脂肪酸</h3></div>
+    <p class="example-tag">代谢题</p>
+    <p class="prompt">一只老鼠只吃奇数碳脂肪酸，非常茁壮，体重增加；另外一只只吃偶数碳脂肪酸，却奄奄一息，请解释为什么。</p>
+    <div class="answer"><p>偶数碳脂肪酸β-氧化最终生成乙酰CoA；乙酰CoA不能净生成葡萄糖（不能作为糖异生的净前体），进入三羧酸循环后最终氧化为CO₂。若只吃偶数碳脂肪酸，不能依靠脂肪酸净合成葡萄糖。</p><p>奇数碳脂肪酸β-氧化最后生成丙酰CoA（3碳）。丙酰CoA经羧化、变位后生成琥珀酰CoA，进入三羧酸循环，可作为糖异生前体生成葡萄糖；生成的糖又可转化为脂肪储存。因此，只吃奇数碳脂肪酸的老鼠能维持血糖并增重，而只吃偶数碳脂肪酸的老鼠容易出现能量和糖供应不足。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 09</span><h3>B族维生素在糖代谢中的作用</h3></div>
+    <p class="example-tag">总结题</p>
+    <p class="prompt">概述B族维生素在糖代谢中的重要作用。</p>
+    <div class="answer"><p>B族维生素主要以辅酶或辅基的形式参与糖代谢的酶促反应；缺乏时会导致相应代谢环节受阻。</p><ul><li><strong>糖酵解</strong>：甘油醛-3-磷酸脱氢酶需要维生素PP（NAD⁺）参与。</li><li><strong>糖有氧氧化</strong>：丙酮酸脱氢酶复合体和α-酮戊二酸脱氢酶复合体需要维生素B₁（TPP）、维生素B₂（FAD）、维生素PP（NAD⁺）、泛酸（CoA）和硫辛酸；琥珀酸脱氢酶需要维生素B₂（FAD）。</li><li><strong>磷酸戊糖途径</strong>：葡萄糖-6-磷酸脱氢酶和6-磷酸葡萄糖酸脱氢酶需要维生素PP（NADP⁺）参与。</li><li><strong>糖异生</strong>：需要维生素PP（NADH）和生物素（CO₂羧化）参与。</li></ul><p>注意：硫辛酸不属于B族维生素，但它是上述脱氢酶复合体必需的辅因子。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 10</span><h3>乳酸循环（Cori 循环）</h3></div>
+    <p class="example-tag">生理意义</p>
+    <p class="prompt">简述乳酸循环形成的原因及其生理意义。</p>
+    <div class="answer"><p>乳酸循环（Cori循环）是指肌肉中生成的乳酸经血液运至肝脏，在肝内异生为葡萄糖，葡萄糖再经血液运回肌肉利用。</p><p><strong>形成原因</strong></p><p>肝内糖异生活跃，且富含葡萄糖-6-磷酸酶，可水解6-磷酸葡萄糖释放葡萄糖；肌肉组织糖异生能力很低，也缺乏葡萄糖-6-磷酸酶，不能将糖异生中间产物转化为游离葡萄糖。因此肌肉产生的乳酸必须经肝转化。</p><p><strong>生理意义</strong></p><p>回收乳酸中的碳骨架，避免乳酸损失；防止乳酸大量堆积引起酸中毒；在肌肉与肝脏之间形成代谢协作。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 11</span><h3>素食者为什么会得脂肪肝</h3><span class="badge hot">重点</span></div>
+    <p class="example-tag">临床案例分析</p>
+    <p class="prompt">39岁的张女士身材清瘦，身高153 cm，体重42 kg，是坚持十多年的素食主义者，不抽烟也不喝酒，但最近体检发现脂肪肝。她平时早餐多是馒头、白粥，中晚餐是米饭或面条配蔬菜，每餐主食约2两，爱吃青菜，且以叶菜类为主，一天可吃到一斤多蔬菜。试从糖、脂代谢角度，探讨张女士脂肪肝的成因。</p>
+    <div class="answer"><p><strong>糖代谢方面</strong></p><p>主食以精制碳水化合物为主，消化吸收快，餐后血糖升高明显；过剩葡萄糖除氧化供能和合成糖原外，还可转变为脂肪。血糖快速升高刺激胰岛素大量分泌，胰岛素促进脂肪酸合成和脂肪储存、抑制脂肪分解，进一步促进肝脏脂肪沉积。</p><p><strong>脂代谢方面</strong></p><p>长期素食、尤其肉蛋奶摄入不足，可能导致优质蛋白质、胆碱等不足。载脂蛋白的合成需要氨基酸；胆碱等是合成磷脂的原料，而磷脂是血浆脂蛋白的重要组成，能稳定脂蛋白结构并帮助甘油三酯运出肝脏。载脂蛋白或磷脂合成不足时，甘油三酯不能顺利组装成VLDL输出，便在肝内堆积，形成脂肪肝。</p><p><strong>结论</strong></p><p>因此，张女士的脂肪肝并非“吃油太多”，而是高糖主食、蛋白质和磷脂原料不足、胰岛素促进脂肪合成等多因素共同作用的结果。</p></div>
+  </article>
+  <article class="example avoid-break">
+    <div class="example-head"><span class="example-no">例 12</span><h3>肝性脑病的发生机制</h3><span class="badge hot">重点</span></div>
+    <p class="example-tag">临床案例分析</p>
+    <p class="prompt">患者A，女性，47岁，农民。发作性昏迷半年，今发病7小时后入院。患者来自血吸虫病疫区，3年前因脾脏肿大行脾切除；每次发病前均有进食高蛋白食物。肝功能检查：血氨150 μmol/L，GPT升高。诊断为血吸虫性肝纤维化并发肝性脑病。请分析该患者发生肝性脑病的机制。</p>
+    <div class="answer"><p>肝功能严重损伤时，尿素循环障碍，氨不能有效转化为尿素，血氨升高（高氨血症）。氨进入脑组织后，与α-酮戊二酸经还原氨基化生成谷氨酸，并可进一步与谷氨酸结合生成谷氨酰胺；这两步消耗NADH + H⁺和ATP。α-酮戊二酸被消耗、三羧酸循环和氧化磷酸化减弱，脑组织ATP生成减少，导致大脑功能障碍，严重时昏迷。</p><p>另一方面，酪氨酸脱羧生成酪胺，苯丙氨酸脱羧生成苯乙胺；它们若不能在肝内分解而进入脑组织，可分别经β-羟化生成β-羟酪胺和苯乙醇胺。这些物质的化学结构与儿茶酚胺类似，称为假神经递质，可取代正常神经递质儿茶酚胺，使神经冲动传递受阻，大脑出现异常抑制。</p><p>高蛋白饮食会增加氨的生成，因此成为该患者每次发病的诱因。</p></div>
+  </article>
+
+  <section class="part-head">
+    <div class="eyebrow">PART 03 / ORIGINAL QUESTION BANK</div>
+    <h2>学习通原题库</h2>
+    <p>120 道单选。第 10—13 章原记录未显示正确答案，已按教材与提纲补全；答案中的“补全”标记即指这些题。</p>
+  </section>
+  <section class="chapter-section ">
+    <div class="chapter-head" style="--accent:#E76F51">
+      <div class="chapter-kicker">CHAPTER 02</div>
+      <h2>酶</h2>
+      <p>诱导契合、Km、抑制类型 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">酶的诱导契合学说是指（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>酶改变抑制剂构象</span></div><div class="option"><span class="letter">B</span><span>酶原被其他酶激活</span></div><div class="option"><span class="letter">C</span><span>酶改变底物构象</span></div><div class="option"><span class="letter">D</span><span>底物改变酶构象</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>诱导契合：底物先与酶结合，诱导酶构象改变，使活性中心更契合底物；不是酶去改变底物。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q2</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">某酶有4种底物(S)，其Km值如下，该酶的最适底物为（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>S1：Km = 5×10⁻⁵ M</span></div><div class="option"><span class="letter">B</span><span>S4：Km = 0.1×10⁻⁵ M</span></div><div class="option"><span class="letter">C</span><span>S3：Km = 10×10⁻⁵ M</span></div><div class="option"><span class="letter">D</span><span>S2：Km = 1×10⁻⁵ M</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>Km越低，酶对底物的亲和力越高。S4的Km最小（0.1×10⁻⁵ mol/L），故为最适底物。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q3</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">L-氨基酸氧化酶只能催化L-氨基酸氧化，此种专一性属于（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>键专一性</span></div><div class="option"><span class="letter">B</span><span>绝对专一性</span></div><div class="option"><span class="letter">C</span><span>几何异构专一性</span></div><div class="option"><span class="letter">D</span><span>旋光异构专一性</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>同一分子的L型与D型互为旋光异构体；只催化L-型体现旋光异构专一性。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">酶和一般化学催化剂相比，不具有下列哪项特点（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>酶不稳定，容易失去它的催化活性</span></div><div class="option"><span class="letter">B</span><span>酶的催化活性与辅酶、辅基和金属离子有关</span></div><div class="option"><span class="letter">C</span><span>高度的专一性</span></div><div class="option"><span class="letter">D</span><span>酶的催化活性在体内无法调节</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>酶的活性可在体内通过别构调节、共价修饰、酶量调节等改变，D项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列有关酶的描述，哪一个是正确的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>酶的最适温度与酶的作用时间有关，作用时间长，则最适温度高，作用时间短，则最适温度低。</span></div><div class="option"><span class="letter">B</span><span>组成酶活性中心的各个基团可能来自同一条多肽链，也可能来自不同多肽链。</span></div><div class="option"><span class="letter">C</span><span>酶活性中心一般由在一级结构中相邻的若干氨基酸残基组成。</span></div><div class="option"><span class="letter">D</span><span>酶活力随反应温度升高而不断地加大。</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>活性中心残基可来自不同肽段甚至不同亚基；A、C、D均错误。A项最适温度随作用时间延长而降低。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">有关Km单位的表示，哪一项是错误的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>mol/min</span></div><div class="option"><span class="letter">B</span><span>mol/L</span></div><div class="option"><span class="letter">C</span><span>mmol/L</span></div><div class="option"><span class="letter">D</span><span>nmol/L</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>Km的单位与浓度相同（mol/L等）；mol/min是酶活力的单位。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q7</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">下列有关Km的描述正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>Km是酶的特征常数，只与酶的性质有关，与酶的底物无关。</span></div><div class="option"><span class="letter">B</span><span>Km是酶的特征常数，在任何条件下，Km是常数。</span></div><div class="option"><span class="letter">C</span><span>Km是酶的特征常数，只与酶的性质有关，与酶浓度无关。</span></div><div class="option"><span class="letter">D</span><span>Km值高表示酶与底物的亲和力强，Km值低时表示亲和力弱。</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>题库选C。Km与酶浓度无关；严格地说，它只对特定酶—底物对及固定条件成立，可受底物、温度、pH等影响。</div>
+    <div class="q-flag"><strong>注意</strong> 表述不严谨：严格说Km只对特定酶—底物对及固定条件成立，会受底物、温度、pH等影响；题库选C。</div>
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q8</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">酶的非竞争性抑制剂对酶促反应的影响是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>Vmax不变，Km增大</span></div><div class="option"><span class="letter">B</span><span>Vmax不变，Km减小</span></div><div class="option"><span class="letter">C</span><span>Vmax增大，Km不变</span></div><div class="option"><span class="letter">D</span><span>Vmax减小，Km不变</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>非竞争性抑制降低Vmax、Km不变；抑制剂结合活性中心外位点，增加底物不能解除。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q9</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">底物浓度达到饱和后，再增加底物浓度时，下列描述正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>反应速度随底物浓度增加而增加</span></div><div class="option"><span class="letter">B</span><span>酶的结合部位全部被底物占据，反应速度继续增加</span></div><div class="option"><span class="letter">C</span><span>酶的结合部位全部被底物占据，反应速度不再增加</span></div><div class="option"><span class="letter">D</span><span>随底物浓度的增加酶逐渐失活</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>底物达到饱和时酶活性中心被占满，反应速率达到Vmax，不再随底物浓度升高而增加。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第二章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">哪一种情况可用增加［S］的方法减轻抑制程度（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>不可逆抑制作用</span></div><div class="option"><span class="letter">B</span><span>非竞争性可逆抑制作用</span></div><div class="option"><span class="letter">C</span><span>竞争性可逆抑制作用</span></div><div class="option"><span class="letter">D</span><span>反竞争性可逆抑制作用</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>竞争性抑制剂与底物争夺同一活性中心；增加[S]可竞争性逆转抑制。Km表观增大、Vmax不变。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#D9A441">
+      <div class="chapter-kicker">CHAPTER 03</div>
+      <h2>维生素与辅酶</h2>
+      <p>B族辅酶、脂溶性维生素、缺乏症 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">儿童缺乏维生素D易患（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>骨软病</span></div><div class="option"><span class="letter">B</span><span>巨幼红细胞性贫血</span></div><div class="option"><span class="letter">C</span><span>佝偻病</span></div><div class="option"><span class="letter">D</span><span>癞皮病</span></div><div class="option"><span class="letter">E</span><span>坏血病</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素D促进钙磷吸收；儿童缺乏引起佝偻病，成人缺乏引起骨软化症。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q2</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列哪个是脂溶性维生素（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>烟酰胺</span></div><div class="option"><span class="letter">B</span><span>维生素A</span></div><div class="option"><span class="letter">C</span><span>泛酸</span></div><div class="option"><span class="letter">D</span><span>叶酸</span></div><div class="option"><span class="letter">E</span><span>生物素</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素A、D、E、K为脂溶性；B族和维生素C为水溶性。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q3</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">肝脏合成凝血因子是依赖下列成分中的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>维生素K</span></div><div class="option"><span class="letter">B</span><span>维生素E</span></div><div class="option"><span class="letter">C</span><span>维生素A</span></div><div class="option"><span class="letter">D</span><span>维生素D</span></div><div class="option"><span class="letter">E</span><span>维生素C</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素K是γ-谷氨酰羧化酶辅酶，参与凝血因子Ⅱ、Ⅶ、Ⅸ、Ⅹ的羧化成熟。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q4</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">维生素B1的活性形式是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>FAD</span></div><div class="option"><span class="letter">B</span><span>FMN</span></div><div class="option"><span class="letter">C</span><span>TPP</span></div><div class="option"><span class="letter">D</span><span>CoA</span></div><div class="option"><span class="letter">E</span><span>NAD⁺</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素B₁的活性形式是焦磷酸硫胺素（TPP），是α-酮酸脱氢酶复合体等的辅酶。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">发生巨幼细胞性贫血的原因是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>缺铁</span></div><div class="option"><span class="letter">B</span><span>缺乏维生素B12和叶酸</span></div><div class="option"><span class="letter">C</span><span>缺必需氨基酸</span></div><div class="option"><span class="letter">D</span><span>蛋白质摄入不足</span></div><div class="option"><span class="letter">E</span><span>促红细胞生成素合成不足</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>叶酸和维生素B₁₂参与一碳单位代谢及dTMP合成；缺乏影响DNA合成，导致巨幼细胞性贫血。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">辅酶A中所含的维生素是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>硫氨酸</span></div><div class="option"><span class="letter">B</span><span>谷氨酸</span></div><div class="option"><span class="letter">C</span><span>泛酸</span></div><div class="option"><span class="letter">D</span><span>核黄素</span></div><div class="option"><span class="letter">E</span><span>吡哆酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>辅酶A由泛酸、巯基乙胺和3′-磷酸腺苷二磷酸组成，所含维生素为泛酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">缺乏维生素C可导致（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>脚气病</span></div><div class="option"><span class="letter">B</span><span>坏血病</span></div><div class="option"><span class="letter">C</span><span>夜盲病</span></div><div class="option"><span class="letter">D</span><span>癞皮病</span></div><div class="option"><span class="letter">E</span><span>贫血</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素C参与羟化反应和抗氧化；缺乏导致坏血病，表现为牙龈出血、毛细血管脆性增加等。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q8</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">下列辅助因子中含维生素PP的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>FAD</span></div><div class="option"><span class="letter">B</span><span>NADP⁺</span></div><div class="option"><span class="letter">C</span><span>辅酶Q</span></div><div class="option"><span class="letter">D</span><span>FH4</span></div><div class="option"><span class="letter">E</span><span>FMN</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素PP（烟酸/烟酰胺）构成NAD⁺和NADP⁺；NADP⁺是含维生素PP的辅酶。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q9</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">关于维生素C的叙述，错误的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>维持谷胱甘肽为氧化性</span></div><div class="option"><span class="letter">B</span><span>参与羟化反应</span></div><div class="option"><span class="letter">C</span><span>保护巯基</span></div><div class="option"><span class="letter">D</span><span>在物质代谢中参与氧化还原反应</span></div><div class="option"><span class="letter">E</span><span>预防和治疗坏血病</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>维生素C使谷胱甘肽保持还原型（GSH），而不是氧化型；A项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第三章 · Q10</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">参与构成视紫红质的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>维生素E</span></div><div class="option"><span class="letter">B</span><span>维生素B2</span></div><div class="option"><span class="letter">C</span><span>硫辛酸</span></div><div class="option"><span class="letter">D</span><span>维生素A</span></div><div class="option"><span class="letter">E</span><span>维生素K</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>视紫红质的辅基是11-顺视黄醛，来源于维生素A；缺乏可致夜盲症。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#8D7AA8">
+      <div class="chapter-kicker">CHAPTER 04</div>
+      <h2>激素</h2>
+      <p>信息传递、第二信使、内分泌 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">脂溶性激素发挥作用不依赖于以下哪项组分（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>血浆蛋白</span></div><div class="option"><span class="letter">B</span><span>膜受体</span></div><div class="option"><span class="letter">C</span><span>激素应答原件</span></div><div class="option"><span class="letter">D</span><span>细胞内受体</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脂溶性激素进入细胞后与胞内/核受体结合，不依赖膜受体；血浆蛋白运输和HRE参与其作用。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q2</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">以下哪项物质不是细胞内信息物质（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>受体</span></div><div class="option"><span class="letter">B</span><span>信号酶</span></div><div class="option"><span class="letter">C</span><span>第二信使</span></div><div class="option"><span class="letter">D</span><span>信号蛋白</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>受体是信号识别分子；细胞内信息物质包括第二信使、信号蛋白和信号酶等。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q3</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">以下哪项不是激素的作用方式（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>外分泌</span></div><div class="option"><span class="letter">B</span><span>旁分泌</span></div><div class="option"><span class="letter">C</span><span>自分泌</span></div><div class="option"><span class="letter">D</span><span>内分泌</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>激素作用方式包括内分泌、旁分泌和自分泌；外分泌腺分泌物经导管排出，不属于激素作用方式。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">内分泌系统的作用必须借助哪个系统才能发挥出来（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>神经系统</span></div><div class="option"><span class="letter">B</span><span>循环系统</span></div><div class="option"><span class="letter">C</span><span>消化系统</span></div><div class="option"><span class="letter">D</span><span>运动系统</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>内分泌细胞分泌的激素需经血液运输到靶细胞，因此依赖循环系统。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列关于甲状腺激素作用的叙述中，不正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>促进生长和发育</span></div><div class="option"><span class="letter">B</span><span>促进人体的新陈代谢</span></div><div class="option"><span class="letter">C</span><span>提高神经系统的兴奋性</span></div><div class="option"><span class="letter">D</span><span>调节糖类的代谢</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>题库按给定答案选D；严格说甲状腺激素也参与糖代谢调节。本题表述有争议，考试先按课堂口径。</div>
+    <div class="q-flag"><strong>注意</strong> 题库按课堂口径选D。严格地说，甲状腺激素也参与糖代谢调节，本题表述有争议。</div>
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">以下哪项不是第一信使（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>神经递质</span></div><div class="option"><span class="letter">B</span><span>细胞因子</span></div><div class="option"><span class="letter">C</span><span>激素</span></div><div class="option"><span class="letter">D</span><span>维生素</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>第一信使包括激素、神经递质和细胞因子等；维生素不是第一信使。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">以下哪项不是激素的功能（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>控制和调节组织器官生理功能</span></div><div class="option"><span class="letter">B</span><span>维持免疫系统功能</span></div><div class="option"><span class="letter">C</span><span>促进细胞和组织的生长</span></div><div class="option"><span class="letter">D</span><span>调节代谢途径</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>激素主要调节代谢、生长和器官功能；“维持免疫系统功能”不是内分泌激素的经典基本功能。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q8</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">以下哪项物质不是第二信使（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>cAMP</span></div><div class="option"><span class="letter">B</span><span>NO</span></div><div class="option"><span class="letter">C</span><span>PKA</span></div><div class="option"><span class="letter">D</span><span>DAG</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>题库标B（NO）。按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶而非第二信使；此题有争议，建议向老师确认。</div>
+    <div class="q-flag"><strong>注意</strong> 题库标B（NO）。按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶不是第二信使；建议向老师确认。</div>
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q9</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">分泌生长素的器官是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>甲状腺</span></div><div class="option"><span class="letter">B</span><span>肾上腺</span></div><div class="option"><span class="letter">C</span><span>性腺</span></div><div class="option"><span class="letter">D</span><span>垂体</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>生长素由腺垂体（垂体前叶）分泌；甲状腺、肾上腺、性腺分泌其他激素。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第四章 · Q10</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列哪项腺体既有外分泌部分，又有内分泌部分（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>性腺</span></div><div class="option"><span class="letter">B</span><span>垂体</span></div><div class="option"><span class="letter">C</span><span>唾液腺</span></div><div class="option"><span class="letter">D</span><span>胰腺</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>胰腺既有外分泌部（分泌胰液）又有内分泌部（胰岛分泌胰岛素、胰高血糖素等）。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#3D8B87">
+      <div class="chapter-kicker">CHAPTER 05</div>
+      <h2>核酸的化学</h2>
+      <p>DNA/RNA结构、Tm、稀有碱基 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q1</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">RNA中含稀有碱基最多的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>tRNA</span></div><div class="option"><span class="letter">B</span><span>mRNA</span></div><div class="option"><span class="letter">C</span><span>rRNA</span></div><div class="option"><span class="letter">D</span><span>hnRNA</span></div><div class="option"><span class="letter">E</span><span>SnRNA</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>tRNA含较多稀有碱基（如DHU、Ψ、I等），是RNA中含稀有碱基最多的一类。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q2</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">DNA的解链温度是指（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>50%核酸双链解开的温度</span></div><div class="option"><span class="letter">B</span><span>退火的最佳温度</span></div><div class="option"><span class="letter">C</span><span>50%核酸复性温度</span></div><div class="option"><span class="letter">D</span><span>100%核酸双链解开的温度</span></div><div class="option"><span class="letter">E</span><span>100%核酸复性温度</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>解链温度（Tm）是DNA双链解链50%时的温度；与GC含量、长度和离子强度有关。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q3</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列关于双链DNA碱基含量关系的描述错误的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>A+T=G+C</span></div><div class="option"><span class="letter">B</span><span>A=T,G=C</span></div><div class="option"><span class="letter">C</span><span>A+C=G+T</span></div><div class="option"><span class="letter">D</span><span>A+G=C+T</span></div><div class="option"><span class="letter">E</span><span>G=C</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>双链DNA中A=T、G=C，因此A+G=C+T、A+C=G+T；但(A+T)/(G+C)不一定相等，A+T=G+C错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">细胞内含量最丰富的RNA是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>mRNA</span></div><div class="option"><span class="letter">B</span><span>hnRNA</span></div><div class="option"><span class="letter">C</span><span>tRNA</span></div><div class="option"><span class="letter">D</span><span>rRNA</span></div><div class="option"><span class="letter">E</span><span>miRNA</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>rRNA约占细胞总RNA的80%，含量最丰富；mRNA约占1%—5%。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">自然界游离核苷酸中的磷酸最常连于戊糖的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>C-2’上及C-3′上</span></div><div class="option"><span class="letter">B</span><span>C-2’上</span></div><div class="option"><span class="letter">C</span><span>C-2’上及C-5′上</span></div><div class="option"><span class="letter">D</span><span>C-5′上</span></div><div class="option"><span class="letter">E</span><span>C-3′上</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>游离核苷酸的磷酸基团最常连接在戊糖的C-5′位，形成5′-核苷酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">可承载生物遗传信息分子结构是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>脂蛋白的脂质组成</span></div><div class="option"><span class="letter">B</span><span>胆固醇的侧链碳原子</span></div><div class="option"><span class="letter">C</span><span>氨基酸的侧链基团</span></div><div class="option"><span class="letter">D</span><span>核酸的核苷酸序列</span></div><div class="option"><span class="letter">E</span><span>多不饱和脂肪酸的双键位置</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>核酸的核苷酸序列即碱基排列顺序，可承载遗传信息。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">关于真核生物mRNA结构的描述，错误的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>3′-端有特殊的”尾”结构</span></div><div class="option"><span class="letter">B</span><span>5′-端留有特殊的内含子</span></div><div class="option"><span class="letter">C</span><span>含有开放阅读框架区</span></div><div class="option"><span class="letter">D</span><span>3′-端存在非翻译序列</span></div><div class="option"><span class="letter">E</span><span>5′-端有特殊”帽子”结构</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>真核mRNA的5′端加帽、3′端加Poly(A)尾，成熟mRNA中内含子已切除；不是5′端保留内含子。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q8</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">DNA变性后，下列哪一项变化是正确的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>核苷键断裂</span></div><div class="option"><span class="letter">B</span><span>对260nm紫外吸收减少</span></div><div class="option"><span class="letter">C</span><span>溶液黏度下降</span></div><div class="option"><span class="letter">D</span><span>嘌呤环断裂</span></div><div class="option"><span class="letter">E</span><span>磷酸二酯键断裂</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>DNA变性是双链解开，不破坏磷酸二酯键和嘌呤环；260 nm吸光度升高（增色效应），黏度下降。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q9</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">维系DNA双链间碱基配对的化学键是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>疏水键</span></div><div class="option"><span class="letter">B</span><span>氢键</span></div><div class="option"><span class="letter">C</span><span>肽键</span></div><div class="option"><span class="letter">D</span><span>糖苷键</span></div><div class="option"><span class="letter">E</span><span>磷酸二酯键</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>两条DNA链之间靠碱基互补配对的氢键连接；磷酸二酯键连接同一链的核苷酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第五章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">决定tRNA携带氨基酸特异性的关键部位是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>反密码子环</span></div><div class="option"><span class="letter">B</span><span>3′末端</span></div><div class="option"><span class="letter">C</span><span>TΨC环</span></div><div class="option"><span class="letter">D</span><span>额外环</span></div><div class="option"><span class="letter">E</span><span>二氢尿嘧啶环</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>反密码子环上的反密码子识别mRNA密码子，是决定tRNA识别密码子特异性的关键部位。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#E28A4C">
+      <div class="chapter-kicker">CHAPTER 06</div>
+      <h2>生物氧化</h2>
+      <p>呼吸链、氧化磷酸化、解偶联 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">体内有多种高能磷酸化合物，参与各种供能反应最多的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>磷酸肌酸</span></div><div class="option"><span class="letter">B</span><span>ATP</span></div><div class="option"><span class="letter">C</span><span>GTP</span></div><div class="option"><span class="letter">D</span><span>PEP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>ATP是体内最常用的直接供能物质，参与各种供能反应最多。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q2</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列物质中不含高能磷酸键的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>磷酸烯醇式丙酮酸</span></div><div class="option"><span class="letter">B</span><span>1,3-二磷酸甘油酸</span></div><div class="option"><span class="letter">C</span><span>磷酸肌酸</span></div><div class="option"><span class="letter">D</span><span>6-磷酸葡萄糖</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>6-磷酸葡萄糖是磷酸酯，不是高能磷酸化合物；PEP、1,3-BPG和磷酸肌酸含高能磷酸键/高能键。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q3</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">下列关于化学渗透学说的叙述不正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>H+返回膜内时可以驱动ATP的合成</span></div><div class="option"><span class="letter">B</span><span>呼吸链复合体可将H+从线粒体内泵到内膜外侧</span></div><div class="option"><span class="letter">C</span><span>线粒体内膜外侧pH比内膜内侧高</span></div><div class="option"><span class="letter">D</span><span>H+在线粒体内膜两侧形成跨膜梯度</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>呼吸链将H⁺泵到内膜外侧，外侧H⁺浓度高、pH比内侧低；C项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列哪项不是生物氧化的特点（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>能量以ATP形式利用转换，损失少</span></div><div class="option"><span class="letter">B</span><span>脱氢生水其主要方式</span></div><div class="option"><span class="letter">C</span><span>碳原子和O₂直接化合成CO₂呼出</span></div><div class="option"><span class="letter">D</span><span>在中性、体温、液相条件进行</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>生物氧化中碳原子经有机酸脱羧生成CO₂，不是碳与O₂直接化合；A、B、D都是特点。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q5</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">在呼吸链中，将复合物I、复合物II与细胞色素系统连接起来的物质是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>Fe·S</span></div><div class="option"><span class="letter">B</span><span>CoQ</span></div><div class="option"><span class="letter">C</span><span>FMN</span></div><div class="option"><span class="letter">D</span><span>Cytc</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>泛醌（CoQ）是脂溶性递氢体，连接复合体Ⅰ、Ⅱ与细胞色素系统。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列哪种物质是呼吸链的解偶联剂（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>抗霉素A</span></div><div class="option"><span class="letter">B</span><span>氰化钾(KCN)</span></div><div class="option"><span class="letter">C</span><span>2,4-二硝基苯酚</span></div><div class="option"><span class="letter">D</span><span>鱼藤酮</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>2,4-二硝基苯酚（DNP）是解偶联剂，破坏质子梯度而不抑制电子传递；抗霉素A、KCN、鱼藤酮抑制呼吸链。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q7</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">呼吸链中不是具有质子泵功能的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>复合体Ⅲ</span></div><div class="option"><span class="letter">B</span><span>复合体Ⅳ</span></div><div class="option"><span class="letter">C</span><span>复合体Ⅰ</span></div><div class="option"><span class="letter">D</span><span>复合体ⅠI</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>复合体Ⅱ（琥珀酸脱氢酶）不泵质子；复合体Ⅰ、Ⅲ、Ⅳ具有质子泵功能。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q8</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列关于氧化链的叙述，错误的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>CO可使整个呼吸链的功能丧失</span></div><div class="option"><span class="letter">B</span><span>在传递氢和电子过程中，可偶联ADP磷酸化</span></div><div class="option"><span class="letter">C</span><span>解偶联后，呼吸链就不能传电子了</span></div><div class="option"><span class="letter">D</span><span>递氢体同时也是递电子体</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>解偶联后呼吸链仍能传递电子，只是质子梯度不能被ATP合酶利用；C项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q9</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">下列有关氧化磷酸化的叙述，错误的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>氧化磷酸化过程存在于线粒体内</span></div><div class="option"><span class="letter">B</span><span>氧化磷酸化是机体生物氧化的唯一方式</span></div><div class="option"><span class="letter">C</span><span>氧化磷酸化过程涉及两条呼吸链</span></div><div class="option"><span class="letter">D</span><span>是物质在氧化时伴有ADP磷酸化生成ATP的过程</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>氧化磷酸化是产生ATP的重要方式，但并非唯一方式（底物水平磷酸化也能生成ATP）；B项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第六章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">NADH氧化呼吸链中与磷酸化相偶联的部位有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>4个</span></div><div class="option"><span class="letter">B</span><span>2个</span></div><div class="option"><span class="letter">C</span><span>1个</span></div><div class="option"><span class="letter">D</span><span>3个</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>NADH氧化呼吸链的质子泵出/偶联部位为复合体Ⅰ、Ⅲ、Ⅳ，共3个。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#C89B1A">
+      <div class="chapter-kicker">CHAPTER 07</div>
+      <h2>糖代谢</h2>
+      <p>糖酵解、TCA、糖异生、PPP · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q1</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">肌糖原不能直接补充血糖是因为肌肉组织中缺乏（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>磷酸化酶</span></div><div class="option"><span class="letter">B</span><span>己糖激酶</span></div><div class="option"><span class="letter">C</span><span>乳酸脱氢酶</span></div><div class="option"><span class="letter">D</span><span>葡萄糖-6-磷酸酶</span></div><div class="option"><span class="letter">E</span><span>6-磷酸葡萄糖脱氢酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>肌肉组织缺乏葡萄糖-6-磷酸酶，不能将6-磷酸葡萄糖水解为游离葡萄糖，故肌糖原不能直接补充血糖。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q2</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">一摩尔丙酮酸在线粒体内彻底氧化生成CO₂和H₂O可产生多少摩尔ATP（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>15</span></div><div class="option"><span class="letter">B</span><span>4</span></div><div class="option"><span class="letter">C</span><span>10</span></div><div class="option"><span class="letter">D</span><span>8.5</span></div><div class="option"><span class="letter">E</span><span>12.5</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>E</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>丙酮酸→乙酰CoA：NADH 2.5 ATP；乙酰CoA经TCA：10 ATP；共12.5 ATP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q3</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">关于三羧酸循环，下列的叙述哪一项不正确（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>有GTP生成</span></div><div class="option"><span class="letter">B</span><span>提供草酰乙酸的合成</span></div><div class="option"><span class="letter">C</span><span>在无氧条件下它不能运转</span></div><div class="option"><span class="letter">D</span><span>产生NADH + H⁺和FADH₂</span></div><div class="option"><span class="letter">E</span><span>把一个乙酰基氧化为CO₂和H₂O</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>TCA循环本身不净生成草酰乙酸，草酰乙酸只起催化性循环载体的作用；B项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">一分子乳酸完全氧化分解获得多少ATP（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>4</span></div><div class="option"><span class="letter">B</span><span>15</span></div><div class="option"><span class="letter">C</span><span>8.5</span></div><div class="option"><span class="letter">D</span><span>12.5</span></div><div class="option"><span class="letter">E</span><span>10</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>乳酸→丙酮酸产生NADH（2.5 ATP），丙酮酸彻底氧化产生12.5 ATP，共15 ATP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">位于糖酵解、糖异生、磷酸戊糖途径、糖原合成和糖原分解各条代谢途经交汇点的化合物是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>3-磷酸甘油醛</span></div><div class="option"><span class="letter">B</span><span>6-磷酸葡萄糖</span></div><div class="option"><span class="letter">C</span><span>6-磷酸果糖</span></div><div class="option"><span class="letter">D</span><span>1-磷酸葡萄糖</span></div><div class="option"><span class="letter">E</span><span>1,6-二磷酸果糖</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>6-磷酸葡萄糖处于糖酵解、糖异生、磷酸戊糖途径、糖原合成与分解的交汇点。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">不能升高血糖的激素是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>胰高血糖素</span></div><div class="option"><span class="letter">B</span><span>糖皮质激素</span></div><div class="option"><span class="letter">C</span><span>胰岛素</span></div><div class="option"><span class="letter">D</span><span>生长激素</span></div><div class="option"><span class="letter">E</span><span>肾上腺素</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>胰岛素是唯一降低血糖的激素；肾上腺素、胰高血糖素、糖皮质激素、生长激素均升高血糖。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">丙酮酸脱氢酶系是个复杂的结构，包括多种酶和辅助因子。下列化合物中那个不是丙酮酸脱氢酶组分？（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>硫辛酸</span></div><div class="option"><span class="letter">B</span><span>TPP</span></div><div class="option"><span class="letter">C</span><span>FMN</span></div><div class="option"><span class="letter">D</span><span>FAD</span></div><div class="option"><span class="letter">E</span><span>NAD⁺</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>丙酮酸脱氢酶复合体的辅因子包括TPP、硫辛酸、CoA、FAD、NAD⁺；FMN不是其组分。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q8</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">无氧条件下生成乳酸的生理意义主要是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>防止丙酮酸堆积</span></div><div class="option"><span class="letter">B</span><span>为糖异生提供原料</span></div><div class="option"><span class="letter">C</span><span>防治碱中毒</span></div><div class="option"><span class="letter">D</span><span>使糖酵解产生的NADH再氧化，以维持酵解速度</span></div><div class="option"><span class="letter">E</span><span>在肌肉等组织内氧化供能</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>无氧时乳酸脱氢酶将丙酮酸还原为乳酸，同时NADH再氧化为NAD⁺，使糖酵解持续进行。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q9</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">糖原的1个葡萄糖残基无氧分解时净生成几个ATP（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>1</span></div><div class="option"><span class="letter">B</span><span>3</span></div><div class="option"><span class="letter">C</span><span>5</span></div><div class="option"><span class="letter">D</span><span>2</span></div><div class="option"><span class="letter">E</span><span>4</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>糖原1个葡萄糖残基从1-磷酸葡萄糖进入糖酵解，少消耗1个ATP；无氧分解净生成3 ATP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第七章 · Q10</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">磷酸戊糖途径主要是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>生成NADPH+H+</span></div><div class="option"><span class="letter">B</span><span>葡萄糖氧化供能的途径</span></div><div class="option"><span class="letter">C</span><span>提供磷酸核糖和还原当量NADPH+H+</span></div><div class="option"><span class="letter">D</span><span>释放葡萄糖补充血糖</span></div><div class="option"><span class="letter">E</span><span>以上都不是</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>磷酸戊糖途径的主要功能是提供NADPH + H⁺和5-磷酸核糖，前者用于还原合成，后者用于核苷酸合成。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#D96C73">
+      <div class="chapter-kicker">CHAPTER 08</div>
+      <h2>脂代谢</h2>
+      <p>β-氧化、脂肪酸合成、酮体 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">在脂肪酸合成中，将乙酰CoA从线粒体内转移到细胞质中的化合物是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>柠檬酸</span></div><div class="option"><span class="letter">B</span><span>乙酰CoA</span></div><div class="option"><span class="letter">C</span><span>琥珀酸</span></div><div class="option"><span class="letter">D</span><span>草酰乙酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>乙酰CoA不能直接通过线粒体内膜，需与草酰乙酸缩合成柠檬酸，经柠檬酸穿梭进入胞质后再裂解。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q2</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">胞浆中合成脂肪酸的限速酶是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>水化酶</span></div><div class="option"><span class="letter">B</span><span>β-酮酯酰CoA合成酶</span></div><div class="option"><span class="letter">C</span><span>酯酰转移酶</span></div><div class="option"><span class="letter">D</span><span>乙酰CoA羧化酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>乙酰CoA羧化酶催化乙酰CoA生成丙二酰CoA，是脂肪酸合成的限速酶；柠檬酸可激活，胰高血糖素可抑制。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q3</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">葡萄糖和脂肪酸代谢的共同代谢中间物是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>乳酸</span></div><div class="option"><span class="letter">B</span><span>乙醇</span></div><div class="option"><span class="letter">C</span><span>乙酰CoA</span></div><div class="option"><span class="letter">D</span><span>草酰乙酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>葡萄糖有氧氧化和脂肪酸β-氧化均可生成乙酰CoA，它是糖脂代谢的共同中间物。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">在脂肪酸的合成中，每次碳链的延长都需要什么直接参加？（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>甲硫氨酸</span></div><div class="option"><span class="letter">B</span><span>丙二酸单酰CoA</span></div><div class="option"><span class="letter">C</span><span>草酰乙酸</span></div><div class="option"><span class="letter">D</span><span>乙酰CoA</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脂肪酸合成每延长2个碳，需1分子丙二酰CoA提供二碳单位；乙酰CoA用于起始/部分延伸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q5</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">合成脂肪酸所需要的氢由下列哪一种递氢体提供？</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>NADP⁺</span></div><div class="option"><span class="letter">B</span><span>FADH₂</span></div><div class="option"><span class="letter">C</span><span>NADH + H⁺</span></div><div class="option"><span class="letter">D</span><span>NADPH+H+</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脂肪酸合成所需还原当量由NADPH + H⁺提供，主要来自磷酸戊糖途径和苹果酸酶等。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q6</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">脂肪大量动员肝内生成的乙酰CoA主要转变为：（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>胆固醇</span></div><div class="option"><span class="letter">B</span><span>葡萄糖</span></div><div class="option"><span class="letter">C</span><span>草酰乙酸</span></div><div class="option"><span class="letter">D</span><span>酮体</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脂肪动员时肝内β-氧化产生大量乙酰CoA，超过TCA处理能力则转向酮体生成。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">﻿酮体生成过多主要见于（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>糖供不足或利用障碍</span></div><div class="option"><span class="letter">B</span><span>摄入脂肪过多</span></div><div class="option"><span class="letter">C</span><span>脂肪运转障碍</span></div><div class="option"><span class="letter">D</span><span>肝内脂肪代谢紊乱</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>糖供应不足或糖利用障碍时，脂肪分解增强、β-氧化增强，酮体生成过多。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q8</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">哺乳动物不能从脂肪酸净合成葡萄糖是因为缺乏转换（ ）的能力</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>乙酰CoA到丙二酰CoA</span></div><div class="option"><span class="letter">B</span><span>草酰乙酸到丙酮酸</span></div><div class="option"><span class="letter">C</span><span>乙酰CoA到丙酮酸</span></div><div class="option"><span class="letter">D</span><span>乙酰CoA到乙酰乙酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>哺乳动物缺乏从乙酰CoA净合成丙酮酸/葡萄糖的途径；乙酰CoA不能净转化为葡萄糖。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q9</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">生成甘油的前体是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>丙酮酸</span></div><div class="option"><span class="letter">B</span><span>磷酸二羟丙酮</span></div><div class="option"><span class="letter">C</span><span>乙酰CoA</span></div><div class="option"><span class="letter">D</span><span>乙醛</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>糖代谢产生的磷酸二羟丙酮可还原为3-磷酸甘油，是甘油合成的直接前体。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第八章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">β-氧化的酶促反应顺序：（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>加水、脱氢、硫解、再脱氢</span></div><div class="option"><span class="letter">B</span><span>脱氢、脱水、再脱氢、硫解</span></div><div class="option"><span class="letter">C</span><span>脱氢、加水、再脱氢、硫解</span></div><div class="option"><span class="letter">D</span><span>脱氢、再脱氢、加水、硫解</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>β-氧化顺序：脱氢（FAD）、加水、再脱氢（NAD⁺）、硫解；每轮缩短2个碳。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#3B9B7B">
+      <div class="chapter-kicker">CHAPTER 09</div>
+      <h2>氨基酸代谢</h2>
+      <p>脱氨基、血氨、一碳单位 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q1</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">从氨基酸生成糖的途径是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>糖无氧分解途径</span></div><div class="option"><span class="letter">B</span><span>糖原分解途径</span></div><div class="option"><span class="letter">C</span><span>糖原合成途径</span></div><div class="option"><span class="letter">D</span><span>糖异生途径</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>氨基酸脱氨基后生成的生糖α-酮酸经糖异生途径生成葡萄糖；生酮氨基酸则不能。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q2</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">含AST最多的组织是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>心肌</span></div><div class="option"><span class="letter">B</span><span>肾</span></div><div class="option"><span class="letter">C</span><span>肝</span></div><div class="option"><span class="letter">D</span><span>脑</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>AST（天冬氨酸氨基转移酶/GOT）在心肌中活性最高，其次为肝；ALT在肝中最高。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q3</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">脑中氨的主要去路是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>合成谷氨酰胺</span></div><div class="option"><span class="letter">B</span><span>合成尿素</span></div><div class="option"><span class="letter">C</span><span>合成核苷酸</span></div><div class="option"><span class="letter">D</span><span>合成激素</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脑组织中氨的主要去路是合成谷氨酰胺：谷氨酸 + NH₃ → 谷氨酰胺，由谷氨酰胺合成酶催化。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q4</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">生成γ-氨基丁酸的物质是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>草酰乙酸</span></div><div class="option"><span class="letter">B</span><span>天冬氨酸</span></div><div class="option"><span class="letter">C</span><span>谷氨酸</span></div><div class="option"><span class="letter">D</span><span>α-酮戊二酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>谷氨酸经谷氨酸脱羧酶脱羧生成γ-氨基丁酸（GABA），是抑制性神经递质。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q5</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">哪一种不属于一碳单位（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>-CH₃</span></div><div class="option"><span class="letter">B</span><span>=CH₂</span></div><div class="option"><span class="letter">C</span><span>-CHO</span></div><div class="option"><span class="letter">D</span><span>—COOH</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>一碳单位包括-CH₃、-CH₂-、-CHO、-CH=NH等；-COOH不是一碳单位。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q6</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">不是人体营养必需氨基酸是( )</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>苯丙氨酸</span></div><div class="option"><span class="letter">B</span><span>亮氨酸</span></div><div class="option"><span class="letter">C</span><span>甘氨酸</span></div><div class="option"><span class="letter">D</span><span>甲硫氨酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>人体必需氨基酸有8种；甘氨酸为非必需氨基酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q7</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">影响一碳单位代谢的维生素（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>维生素B12和叶酸</span></div><div class="option"><span class="letter">B</span><span>维生素B12和四氢叶酸</span></div><div class="option"><span class="letter">C</span><span>叶酸和泛酸</span></div><div class="option"><span class="letter">D</span><span>维生素B6和四氢叶酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>叶酸和维生素B₁₂参与一碳单位代谢；叶酸缺乏影响一碳单位转移，B₁₂缺乏使叶酸不能再生，二者均可致巨幼贫。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q8</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">以下不能生产一碳单位的氨基酸（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>色氨酸</span></div><div class="option"><span class="letter">B</span><span>甘氨酸</span></div><div class="option"><span class="letter">C</span><span>谷氨酸</span></div><div class="option"><span class="letter">D</span><span>丝氨酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>谷氨酸不能直接提供一碳单位；一碳单位主要来自丝氨酸、甘氨酸、组氨酸和色氨酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q9</span>
+      <span class="q-tags"><span class="badge hot">高频</span></span>
+    </div>
+    <div class="q-stem">血氨的主要来源是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>氨基酸脱氨基作用</span></div><div class="option"><span class="letter">B</span><span>肾脏中谷氨酰胺分解</span></div><div class="option"><span class="letter">C</span><span>蛋白质腐败作用</span></div><div class="option"><span class="letter">D</span><span>体内胺类代谢</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>血氨的主要来源是氨基酸脱氨基作用，其次是肠道吸收的氨等。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第九章 · Q10</span>
+      <span class="q-tags"></span>
+    </div>
+    <div class="q-stem">心肌中氨基酸主要脱氨的主要方式（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>鸟氨酸循环</span></div><div class="option"><span class="letter">B</span><span>嘌呤核苷酸循环</span></div><div class="option"><span class="letter">C</span><span>氧化脱氨作用</span></div><div class="option"><span class="letter">D</span><span>转氨基作用</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>心肌中谷氨酸脱氢酶活性低，主要通过嘌呤核苷酸循环脱去氨基。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#4B7399">
+      <div class="chapter-kicker">CHAPTER 10</div>
+      <h2>核苷酸代谢</h2>
+      <p>嘌呤/嘧啶合成、尿酸 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q1</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">生成脱氧核苷酸时，核糖转变为脱氧核糖发生在（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>1-焦磷酸-5-磷酸核糖水平</span></div><div class="option"><span class="letter">B</span><span>三磷酸核苷水平</span></div><div class="option"><span class="letter">C</span><span>一磷酸核苷水平</span></div><div class="option"><span class="letter">D</span><span>二磷酸核苷水平</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>核糖核苷酸还原酶在二磷酸核苷（NDP）水平将核糖的2′-OH还原为脱氧核糖，生成dNDP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q2</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">合成嘌呤和嘧啶核苷酸所需要的5-磷酸核糖来自（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>糖的有氧氧化</span></div><div class="option"><span class="letter">B</span><span>糖酵解</span></div><div class="option"><span class="letter">C</span><span>磷酸戊糖途径</span></div><div class="option"><span class="letter">D</span><span>从头合成途径</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>5-磷酸核糖由磷酸戊糖途径提供，是嘌呤、嘧啶合成的共同原料。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q3</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">合成嘧啶和嘌呤环的共同原料是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>一碳单位</span></div><div class="option"><span class="letter">B</span><span>甘氨酸</span></div><div class="option"><span class="letter">C</span><span>天冬氨酸</span></div><div class="option"><span class="letter">D</span><span>谷氨酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>嘌呤环和嘧啶环的合成都需要天冬氨酸提供氮原子；嘌呤还需要甘氨酸、谷氨酰胺、CO₂、一碳单位。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q4</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">临床常用别嘌呤醇治疗痛风症，主要通过抑制下列酶活性而减少尿酸的生成（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>磷酸酶</span></div><div class="option"><span class="letter">B</span><span>转氨酶</span></div><div class="option"><span class="letter">C</span><span>黄嘌呤氧化酶</span></div><div class="option"><span class="letter">D</span><span>合成酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>别嘌呤醇是黄嘌呤氧化酶抑制剂，减少次黄嘌呤、黄嘌呤向尿酸转化，用于治疗痛风。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q5</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">嘌呤分解代谢的最终产物是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>β-丙氨酸</span></div><div class="option"><span class="letter">B</span><span>尿酸</span></div><div class="option"><span class="letter">C</span><span>肌酸</span></div><div class="option"><span class="letter">D</span><span>尿素</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>嘌呤核苷酸分解的最终产物是尿酸；嘧啶分解产物为β-丙氨酸/β-氨基异丁酸、CO₂和NH₃。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q6</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">嘧啶核苷酸从头合成途径先合成（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>UMP</span></div><div class="option"><span class="letter">B</span><span>UDP</span></div><div class="option"><span class="letter">C</span><span>TMP</span></div><div class="option"><span class="letter">D</span><span>CMP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>嘧啶核苷酸从头合成先合成尿苷酸（UMP），再转化为UDP、UTP、CTP和dTMP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q7</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">﻿体内生成dTMP的直接前体是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>dUDP</span></div><div class="option"><span class="letter">B</span><span>TMP</span></div><div class="option"><span class="letter">C</span><span>dCMP</span></div><div class="option"><span class="letter">D</span><span>dUMP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>dTMP的直接前体是dUMP，由胸苷酸合酶催化dUMP甲基化生成dTMP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q8</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">嘌呤核苷酸补救合成的主要器官是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>肾脏</span></div><div class="option"><span class="letter">B</span><span>小肠粘膜</span></div><div class="option"><span class="letter">C</span><span>脑</span></div><div class="option"><span class="letter">D</span><span>肝脏</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>脑、骨髓等组织从头合成嘌呤能力低，主要依赖补救合成；本题选项中以脑最符合。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q9</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">在体内能分解为β-氨基异丁酸的核苷酸是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>AMP</span></div><div class="option"><span class="letter">B</span><span>TMP</span></div><div class="option"><span class="letter">C</span><span>CMP</span></div><div class="option"><span class="letter">D</span><span>UMP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>胸腺嘧啶（来自dTMP）分解生成β-氨基异丁酸；尿嘧啶/胞嘧啶分解生成β-丙氨酸。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">合成嘌呤环的氨基酸为（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>蛋氨酸、天冬酰胺、谷氨酸</span></div><div class="option"><span class="letter">B</span><span>甘氨酸、天冬氨酸、谷氨酰胺</span></div><div class="option"><span class="letter">C</span><span>甘氨酸、天冬氨酸、谷氨酸</span></div><div class="option"><span class="letter">D</span><span>甘氨酸、天冬酰胺、谷氨酰胺</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>嘌呤环的氨基酸前体是甘氨酸、天冬氨酸和谷氨酰胺，另外还需CO₂和一碳单位。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#8B5CB8">
+      <div class="chapter-kicker">CHAPTER 11</div>
+      <h2>DNA的生物合成</h2>
+      <p>复制、冈崎片段、修复 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q1</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">冈崎片段是指（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>DNA模板上的DNA片段</span></div><div class="option"><span class="letter">B</span><span>引物酶催化合成的RNA片段</span></div><div class="option"><span class="letter">C</span><span>前导链上合成的DNA片段</span></div><div class="option"><span class="letter">D</span><span>随从链上合成的DNA片段</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>冈崎片段是随从链（滞后链）上不连续合成的DNA片段，之后由DNA连接酶连接。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q2</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">如果子代DNA分子中新合成的链为5′ACGTACG3′,其模板链序列是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>3′-TGCATGC-5′</span></div><div class="option"><span class="letter">B</span><span>3′-ACGTACG-5′</span></div><div class="option"><span class="letter">C</span><span>5′-CGTACGT-3′</span></div><div class="option"><span class="letter">D</span><span>5′-UGCAUGC-3′</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>子链5′-ACGTACG-3′与模板链反向平行互补，模板为3′-TGCATGC-5′。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q3</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">紫外下对DNA的损伤主要是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>形成嘧啶二聚体</span></div><div class="option"><span class="letter">B</span><span>引起碱基置换</span></div><div class="option"><span class="letter">C</span><span>发生碱基插入</span></div><div class="option"><span class="letter">D</span><span>导致碱基缺失</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>紫外线主要引起相邻嘧啶形成嘧啶二聚体（如T-T），造成复制障碍。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q4</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">下列有关大肠杆菌DNA聚合酶Ⅰ的描述不正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>具有5′→3′核酸外切酶活力</span></div><div class="option"><span class="letter">B</span><span>能够切掉RNA引物，并填补其留下的空隙</span></div><div class="option"><span class="letter">C</span><span>具有3′→5′核酸外切酶活力</span></div><div class="option"><span class="letter">D</span><span>是唯一参与大肠杆菌DNA复制的聚合酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>大肠杆菌DNA聚合酶Ⅰ参与引物切除和缺口填补，但复制的主要聚合酶是DNA聚合酶Ⅲ；D项错误。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q5</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">DNA复制时，子链的合成方向是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>方向随机</span></div><div class="option"><span class="letter">B</span><span>两条均为5′→3′</span></div><div class="option"><span class="letter">C</span><span>一条链5′→3′，另一条3′→5′</span></div><div class="option"><span class="letter">D</span><span>两条均为3′→5′</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>DNA复制的两条子链均按5′→3′方向合成，一条连续，一条不连续。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q6</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">DNA拓扑异构酶的作用是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>消除DNA解链过程中产生的正超螺旋</span></div><div class="option"><span class="letter">B</span><span>解开DNA双螺旋，便于复制</span></div><div class="option"><span class="letter">C</span><span>辨认复制起始点</span></div><div class="option"><span class="letter">D</span><span>把DNA异构为RNA作为引物</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>DNA拓扑异构酶消除复制解链产生的正超螺旋/超螺旋张力，保证复制叉前进。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q7</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">DNA连接酶的作用是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>合成RNA引物</span></div><div class="option"><span class="letter">B</span><span>将双螺旋解链</span></div><div class="option"><span class="letter">C</span><span>连接DNA双链中的单链切口</span></div><div class="option"><span class="letter">D</span><span>催化DNA合成</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>DNA连接酶催化相邻DNA片段的3′-OH与5′-磷酸形成磷酸二酯键，连接单链切口。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q8</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">冈崎片段产生的原因是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>复制中DNA有缠绕打结现象</span></div><div class="option"><span class="letter">B</span><span>复制延长与解链方向不同</span></div><div class="option"><span class="letter">C</span><span>复制速度太快</span></div><div class="option"><span class="letter">D</span><span>复制速度太慢</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>随从链合成方向与解链方向相反，只能分段合成，产生冈崎片段。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q9</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">基因表达是指（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>复制+转录</span></div><div class="option"><span class="letter">B</span><span>转录+转录后加工</span></div><div class="option"><span class="letter">C</span><span>转录+翻译</span></div><div class="option"><span class="letter">D</span><span>复制+转录+翻译</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>基因表达是基因转录生成RNA并翻译为蛋白质的过程（部分RNA基因只转录不翻译）。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十一章 · Q10</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">与DNA修复过程缺陷有关的疾病是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>着色性干皮病</span></div><div class="option"><span class="letter">B</span><span>黄疸</span></div><div class="option"><span class="letter">C</span><span>痛风</span></div><div class="option"><span class="letter">D</span><span>黄嘌呤尿症</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>着色性干皮病由核苷酸切除修复缺陷引起，紫外线损伤不能修复，易发生皮肤癌。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#C05A91">
+      <div class="chapter-kicker">CHAPTER 12</div>
+      <h2>RNA的生物合成</h2>
+      <p>转录、启动子、RNA加工 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q1</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">mRNA转录后的加工不包括（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>3′端加CCA-OH</span></div><div class="option"><span class="letter">B</span><span>3′端加Poly(A)尾</span></div><div class="option"><span class="letter">C</span><span>核苷甲基化反应</span></div><div class="option"><span class="letter">D</span><span>5′端加7-甲基鸟嘌吟核苷三磷酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>mRNA加工包括5′加帽、3′加Poly(A)尾、剪接和碱基修饰；3′加CCA-OH是tRNA的加工，不属于mRNA加工。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q2</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">真核生物RNA聚合酶Ⅱ在核内转录的产物是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>U6 snRNA前体、5S rRNA前体</span></div><div class="option"><span class="letter">B</span><span>hnRNA</span></div><div class="option"><span class="letter">C</span><span>5.8S、28S rRNA前体</span></div><div class="option"><span class="letter">D</span><span>线粒体RNA</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>真核RNA聚合酶Ⅱ在核内转录生成hnRNA（mRNA前体），再加工为成熟mRNA。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q3</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">催化真核生物mRNA生物合成的RNA聚合酶II对α-鹅膏蕈碱的反应为（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>低度敏感</span></div><div class="option"><span class="letter">B</span><span>不敏感</span></div><div class="option"><span class="letter">C</span><span>高度敏感</span></div><div class="option"><span class="letter">D</span><span>敏感</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>真核RNA聚合酶Ⅱ对α-鹅膏蕈碱高度敏感；RNA聚合酶Ⅰ不敏感。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q4</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">原核生物中的RNA聚合酶在整个RNA合成过程中核心酶与σ因子的关系是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>始终分离</span></div><div class="option"><span class="letter">B</span><span>先结合后分离</span></div><div class="option"><span class="letter">C</span><span>先分离后结合</span></div><div class="option"><span class="letter">D</span><span>始终结合</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>σ因子参与启动子识别；转录起始完成后与核心酶分离，核心酶继续延长。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q5</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">一转录产物为5′-GGAACGU-3′，其模板是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>5′-ACGUUCC-3′</span></div><div class="option"><span class="letter">B</span><span>5′-CCUUGCA-3′</span></div><div class="option"><span class="letter">C</span><span>5′-ACGTTCC-3′</span></div><div class="option"><span class="letter">D</span><span>5′-CCTTGCA-3′</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>产物5′-GGAACGU-3′与模板反向平行互补；模板3′-CCTTGCA-5′，写成5′→3′为5′-ACGTTCC-3′，选C。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q6</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">ρ因子的功能是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>参与转录的启动过程</span></div><div class="option"><span class="letter">B</span><span>参与转录的延伸过程</span></div><div class="option"><span class="letter">C</span><span>参与转录的终止过程</span></div><div class="option"><span class="letter">D</span><span>对错配的核苷酸有效读作用</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>ρ因子参与依赖ρ因子的转录终止；σ因子参与起始。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q7</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">下列关于σ因子的叙述正确的是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>催化RNA链的双向聚合反应</span></div><div class="option"><span class="letter">B</span><span>参与识别DNA模板上的终止信号</span></div><div class="option"><span class="letter">C</span><span>参与识别DNA模板上转录RNA的特殊起始点</span></div><div class="option"><span class="letter">D</span><span>是一种小分子的有机化合物</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>σ因子识别启动子，帮助RNA聚合酶定位转录起始位点。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q8</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">转录需要的原料是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>四种dNTP</span></div><div class="option"><span class="letter">B</span><span>四种NMP</span></div><div class="option"><span class="letter">C</span><span>四种NTP</span></div><div class="option"><span class="letter">D</span><span>四种NDP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>RNA合成以四种NTP（ATP、UTP、CTP、GTP）为原料；dNTP用于DNA合成。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q9</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">下列关于启动子的描绘哪一项是正确的？（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>调节基因结合的部位</span></div><div class="option"><span class="letter">B</span><span>RNA聚合酶最初与DNA结合的那段DNA顺序</span></div><div class="option"><span class="letter">C</span><span>mRNA开始被翻译的那段DNA顺序</span></div><div class="option"><span class="letter">D</span><span>开始转录生成mRNA的那段DNA顺序</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>启动子是RNA聚合酶识别并结合的DNA序列，决定转录起始位点。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十二章 · Q10</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">原核生物mRNA转录常是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>多顺反子</span></div><div class="option"><span class="letter">B</span><span>多顺反子和单顺反子</span></div><div class="option"><span class="letter">C</span><span>单顺反子</span></div><div class="option"><span class="letter">D</span><span>单顺反子或多顺反子</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>原核生物mRNA常为多顺反子，可同时编码多种蛋白质；真核mRNA多为单顺反子。</div>
+    
+  </article>
+  </section><section class="chapter-section page-break">
+    <div class="chapter-head" style="--accent:#3285A6">
+      <div class="chapter-kicker">CHAPTER 13</div>
+      <h2>蛋白质的生物合成</h2>
+      <p>密码子、核糖体、翻译抑制剂 · 共 10 道</p>
+    </div>
+    <article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q1</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">肽链延长所需的转肽酶位于（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>细胞浆</span></div><div class="option"><span class="letter">B</span><span>线粒体</span></div><div class="option"><span class="letter">C</span><span>核糖体小亚基</span></div><div class="option"><span class="letter">D</span><span>核糖体大亚基</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>肽酰转移酶位于核糖体大亚基的肽酰转移酶中心，催化肽键形成。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q2</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">蛋白质生物合成部位可以在（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>细胞核内</span></div><div class="option"><span class="letter">B</span><span>线粒体膜</span></div><div class="option"><span class="letter">C</span><span>滑面内质网</span></div><div class="option"><span class="letter">D</span><span>粗面内质网</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>粗面内质网膜上有核糖体，可进行分泌蛋白/膜蛋白的翻译；滑面内质网无核糖体，不合成蛋白质。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q3</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">下列关于氨基酸密码的描述哪一项是错误的（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>密码阅读有方向性，5′端起始，3′端终止</span></div><div class="option"><span class="letter">B</span><span>密码有种属特异性</span></div><div class="option"><span class="letter">C</span><span>一种氨基酸可有一组以上的密码</span></div><div class="option"><span class="letter">D</span><span>一组密码只代表一种氨基酸</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>遗传密码具有通用性，基本无种属特异性；密码子简并性、连续性和方向性等。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q4</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">蛋白质合成时能使多肽链从核糖体上释出的物质为（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>核糖体解聚</span></div><div class="option"><span class="letter">B</span><span>终止密码子</span></div><div class="option"><span class="letter">C</span><span>释放因子</span></div><div class="option"><span class="letter">D</span><span>转肽酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>释放因子识别终止密码子，促使肽链释放、核糖体解聚。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q5</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">原核生物蛋白质翻译过程中，翻译起始复合物的组成是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>翻译起始因子+核糖体</span></div><div class="option"><span class="letter">B</span><span>核糖体+蛋氨酰-tRNA+mRNA</span></div><div class="option"><span class="letter">C</span><span>DNA模板+RNA+RNA聚合酶</span></div><div class="option"><span class="letter">D</span><span>核糖体+起始-tRNA</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>B</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>原核翻译起始复合物含核糖体、mRNA和甲酰甲硫氨酰-tRNA（起始tRNA）等；B项是最接近的组成描述。</div>
+    <div class="q-flag"><strong>注意</strong> 严格表述应为“甲酰甲硫氨酰-tRNA（fMet-tRNA）”。</div>
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q6</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">在蛋白质合成中不消耗高能磷酸键的步骤是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>移位</span></div><div class="option"><span class="letter">B</span><span>氨基酸-tRNA进位</span></div><div class="option"><span class="letter">C</span><span>转肽</span></div><div class="option"><span class="letter">D</span><span>氨基酸活化</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>转肽反应形成肽键，所需能量来自氨基酰-tRNA的活化，不直接消耗ATP/GTP；移位和进位均消耗GTP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q7</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">翻译过程中的“进位”（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>也称为转位</span></div><div class="option"><span class="letter">B</span><span>需要EF-G的协助，是消耗能量的步骤</span></div><div class="option"><span class="letter">C</span><span>是指相应氨基酰-tRNA进入氨酰位</span></div><div class="option"><span class="letter">D</span><span>是指翻译起始复合物的生成</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>进位是氨基酰-tRNA进入核糖体的A位（氨酰位），由EF-Tu/GTP协助；转位是核糖体沿mRNA移动。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q8</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">蛋白质生物合成的方向是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>从N端、C端同时进行</span></div><div class="option"><span class="letter">B</span><span>从C→N端</span></div><div class="option"><span class="letter">C</span><span>从N→C端</span></div><div class="option"><span class="letter">D</span><span>定点双向进行</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>C</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>肽链从N端向C端合成，核糖体沿mRNA按5′→3′方向移动。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q9</span>
+      <span class="q-tags"><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">蛋白质合成所需能量来自（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>ATP、GTP</span></div><div class="option"><span class="letter">B</span><span>GTP</span></div><div class="option"><span class="letter">C</span><span>ATP</span></div><div class="option"><span class="letter">D</span><span>CTP、ATP</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>蛋白质合成中，氨基酸活化消耗ATP，进位、转位等消耗GTP，故能量来自ATP和GTP。</div>
+    
+  </article><article class="q-block">
+    <div class="q-head">
+      <span class="q-id">第十三章 · Q10</span>
+      <span class="q-tags"><span class="badge hot">高频</span><span class="badge filled">补全</span></span>
+    </div>
+    <div class="q-stem">氯霉素可抑制原核生物的蛋白质合成，其原因是（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>与核糖体大亚基结合，抑制转肽酶活性</span></div><div class="option"><span class="letter">B</span><span>阻碍氨基酰tRNA与核糖体小亚基的结合</span></div><div class="option"><span class="letter">C</span><span>活化核酸内切酸，降解tRNA</span></div><div class="option"><span class="letter">D</span><span>特异性抑制肽链延长因子的活性</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>氯霉素与细菌核糖体大亚基结合，抑制肽酰转移酶活性/转肽反应；对人体核糖体影响较小。</div>
+    
+  </article>
+  </section>
+
+  <section class="part-head">
+    <div class="eyebrow">PART 04 / ADAPTED QUESTIONS</div>
+    <h2>提纲改编题</h2>
+    <p>10 道高分多选与 10 道易考判断。用于覆盖考试题型，不是学习通原题。</p>
+  </section>
+  <section class="section-title"><h2>10 道高分多选</h2><span>考试通常抽 5 道</span></section>
+  <article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q1 · 蛋白质 α-螺旋</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">下列关于蛋白质 α-螺旋结构的叙述，正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>通常为右手螺旋</span></div><div class="option"><span class="letter">B</span><span>每圈含3.6个氨基酸残基</span></div><div class="option"><span class="letter">C</span><span>螺距为0.54 nm</span></div><div class="option"><span class="letter">D</span><span>氢键形成于第n个残基的C=O与第n+4个残基的N-H之间</span></div><div class="option"><span class="letter">E</span><span>氨基酸侧链伸向螺旋内侧</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>α-螺旋通常为右手螺旋，每圈3.6个残基、螺距0.54 nm；氢键在n与n+4之间形成，基本平行于螺旋轴。侧链伸向螺旋外侧，故E错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q2 · tRNA 的结构与功能</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于 tRNA 的结构与功能，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>二级结构呈三叶草形</span></div><div class="option"><span class="letter">B</span><span>三级结构呈倒L形</span></div><div class="option"><span class="letter">C</span><span>3′端CCA是氨基酸结合部位</span></div><div class="option"><span class="letter">D</span><span>反密码子环用于识别mRNA上的密码子</span></div><div class="option"><span class="letter">E</span><span>只含A、U、C、G四种碱基</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>tRNA二级结构为三叶草形，三级结构为倒L形；3′端CCA结合氨基酸，反密码子环识别密码子。tRNA含较多稀有/修饰碱基，E错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q3 · 三羧酸循环</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">下列关于三羧酸循环的叙述，正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>真核细胞主要在线粒体基质进行</span></div><div class="option"><span class="letter">B</span><span>琥珀酸脱氢酶位于线粒体内膜</span></div><div class="option"><span class="letter">C</span><span>每轮产生3 NADH、1 FADH₂、1 GTP和2 CO₂</span></div><div class="option"><span class="letter">D</span><span>循环本身直接消耗O₂</span></div><div class="option"><span class="letter">E</span><span>柠檬酸合酶、异柠檬酸脱氢酶和α-酮戊二酸脱氢酶复合体是关键酶</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C E</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>TCA循环本身不直接消耗O₂，O₂是在呼吸链末端接受电子并生成水；NADH/FADH₂经氧化磷酸化再生NAD⁺/FAD。故D错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q4 · 脂肪酸 β-氧化</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">下列关于脂肪酸 β-氧化的叙述，正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>主要在线粒体基质中进行</span></div><div class="option"><span class="letter">B</span><span>长链脂酰CoA需经肉碱穿梭进入线粒体</span></div><div class="option"><span class="letter">C</span><span>每轮循环使脂肪酸链缩短2个碳</span></div><div class="option"><span class="letter">D</span><span>第一步脱氢由FAD接受氢</span></div><div class="option"><span class="letter">E</span><span>丙二酰CoA激活CPT-Ⅰ，促进β-氧化</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>丙二酰CoA抑制CPT-Ⅰ，阻止脂酰CoA进入线粒体，从而抑制β-氧化，E错。β-氧化四步为脱氢、加水、再脱氢、硫解。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q5 · 真核生物 mRNA 加工</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于真核生物mRNA转录后加工，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>5′端加上7-甲基鸟苷帽</span></div><div class="option"><span class="letter">B</span><span>3′端加上Poly(A)尾</span></div><div class="option"><span class="letter">C</span><span>剪接去除内含子、连接外显子</span></div><div class="option"><span class="letter">D</span><span>可变剪接可产生不同的mRNA和蛋白质</span></div><div class="option"><span class="letter">E</span><span>原核mRNA也进行典型的加帽、加尾和剪接</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>加帽、加尾和剪接是真核mRNA加工的典型事件；原核mRNA通常不进行这类加工，E错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q6 · 蛋白质变性</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于蛋白质变性，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>空间结构改变，生物学活性降低或丧失</span></div><div class="option"><span class="letter">B</span><span>通常不破坏一级结构</span></div><div class="option"><span class="letter">C</span><span>变性一定伴随沉淀</span></div><div class="option"><span class="letter">D</span><span>变性因素去除后，部分蛋白质可以复性</span></div><div class="option"><span class="letter">E</span><span>变性后更容易被蛋白酶水解</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B D E</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>变性主要破坏空间结构而保留一级结构；活性丧失、易被蛋白酶水解，部分可复性。变性与沉淀不是同一概念，变性不一定沉淀，C错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q7 · DNA 双螺旋结构</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于B型DNA双螺旋结构，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>两条链反向平行</span></div><div class="option"><span class="letter">B</span><span>通常为右手双螺旋</span></div><div class="option"><span class="letter">C</span><span>每圈约10对碱基，螺距3.4 nm</span></div><div class="option"><span class="letter">D</span><span>A-T之间2个氢键，G-C之间3个氢键</span></div><div class="option"><span class="letter">E</span><span>磷酸和脱氧核糖骨架位于双螺旋内侧</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>DNA两条链反向平行，形成右手双螺旋；碱基配对A-T（2氢键）、G-C（3氢键）。磷酸-脱氧核糖骨架在外侧，碱基在内侧，E错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q8 · 糖酵解</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于糖酵解，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>在细胞质中进行</span></div><div class="option"><span class="letter">B</span><span>净生成2 ATP、2 NADH和2丙酮酸</span></div><div class="option"><span class="letter">C</span><span>PFK-1是重要的限速酶</span></div><div class="option"><span class="letter">D</span><span>糖酵解直接消耗O₂</span></div><div class="option"><span class="letter">E</span><span>无氧时丙酮酸可生成乳酸，使NADH再氧化</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C E</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>糖酵解在细胞质中进行，不直接需要O₂；净生成2 ATP、2 NADH、2丙酮酸。无氧时乳酸脱氢酶使丙酮酸还原为乳酸，同时再生NAD⁺。D错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q9 · 酮体</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于酮体的生成与利用，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>包括乙酰乙酸、β-羟丁酸和丙酮</span></div><div class="option"><span class="letter">B</span><span>主要在肝细胞线粒体合成</span></div><div class="option"><span class="letter">C</span><span>心肌、骨骼肌和长期饥饿时的脑组织可利用酮体</span></div><div class="option"><span class="letter">D</span><span>肝细胞富含琥珀酰CoA转硫酶，能大量利用酮体</span></div><div class="option"><span class="letter">E</span><span>长期饥饿时酮体生成增加</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C E</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>肝脏缺乏琥珀酰CoA转硫酶，不能大量利用酮体；酮体在肝内合成、肝外利用。因此D错。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">多选 · Q10 · 原核生物转录</span><span class="q-tags"><span class="badge hot">多选</span></span></div>
+    <div class="q-stem">关于原核生物转录，下列叙述正确的有（ ）</div>
+    <div class="options"><div class="option"><span class="letter">A</span><span>σ因子参与识别启动子</span></div><div class="option"><span class="letter">B</span><span>-10区又称Pribnow盒，-35区也是启动子元件</span></div><div class="option"><span class="letter">C</span><span>RNA按5′→3′方向合成</span></div><div class="option"><span class="letter">D</span><span>转录与翻译可以偶联</span></div><div class="option"><span class="letter">E</span><span>ρ因子参与转录起始</span></div></div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>A B C D</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>σ因子识别启动子并参与起始；ρ因子参与依赖ρ因子的转录终止，不参与起始，E错。</div>
+  </article>
+  <section class="section-title"><h2>10 道易考判断</h2><span>绝对化表述要当心</span></section>
+  <article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q1 · β-氧化</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">脂肪酸β-氧化的四步顺序为脱氢、加水、再脱氢、硫解。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>正确</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>正确。这是β-氧化每一轮的四个连续步骤；脱氢以FAD为受氢体，加水、再脱氢以NAD⁺为受氢体，最后硫解。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q2 · 核苷酸代谢</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">体内所有脱氧核苷酸都由核糖核苷酸还原酶在二磷酸核苷水平还原生成，dTMP也不例外。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>错误</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>错误。dTMP是例外：它由dUMP经胸苷酸合酶甲基化生成，不是由核糖核苷酸还原酶直接还原。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q3 · 维生素与辅酶</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">辅酶A、NAD⁺、NADP⁺和FAD中都含有AMP结构。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>正确</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>正确。这四种辅酶都含腺苷酸（AMP）部分；FAD还含核黄素磷酸，NAD⁺/NADP⁺含烟酰胺单核苷酸。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q4 · 酶</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">Km是酶的特征性常数，只与酶浓度有关，与底物种类无关。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>错误</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>错误。Km与酶浓度无关，但对特定酶—底物对而言是特征常数，可受底物种类、温度、pH、离子强度等影响。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q5 · 酶</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">竞争性抑制使表观Km增大、Vmax不变，增加底物浓度可以减轻抑制。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>正确</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>正确。竞争性抑制剂与底物争夺同一活性中心，Km表观增大而Vmax不变；提高[S]可使抑制减轻。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q6 · 蛋白质结构</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">维持蛋白质二级结构稳定的主要化学键是氢键。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>正确</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>正确。α-螺旋、β-折叠等二级结构主要由主链之间的氢键维持；侧链间的疏水作用、离子键等也参与整体构象稳定。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q7 · 生物氧化</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">胞质中生成的NADH可直接穿过线粒体内膜进入呼吸链。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>错误</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>错误。NADH不能直接透过线粒体内膜，需经苹果酸-天冬氨酸穿梭或甘油-3-磷酸穿梭将还原当量转入线粒体。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q8 · 酶</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">结合酶中，酶蛋白主要决定反应特异性，辅助因子直接参与电子、原子或基团传递。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>正确</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>正确。全酶=酶蛋白+辅助因子；酶蛋白决定底物和反应特异性，辅酶/辅基常参与催化基团传递。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q9 · 氨基酸代谢</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">氨在血液中主要以尿素的形式运输。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>错误</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>错误。氨在血液中主要以丙氨酸和谷氨酰胺两种形式运输；尿素是体内的解毒排泄形式，不是主要运输形式。</div>
+  </article><article class="q-block">
+    <div class="q-head"><span class="q-id">判断 · Q10 · 转录</span><span class="q-tags"><span class="badge">判断</span></span></div>
+    <div class="q-stem">对某个特定基因而言，DNA的两条链可以同时作为转录模板。</div>
+    <div class="q-answer"><span class="answer-label">答案</span><strong>错误</strong></div>
+    <div class="q-exp"><span class="exp-label">解析</span>错误。对某一基因而言只有一条链作为模板（模板链/反义链），另一条是编码链；但不同基因可使用不同链作为模板。</div>
+  </article>
+
+  <section class="part-head">
+    <div class="eyebrow">APPENDIX / NOTES & ERRATA</div>
+    <h2>题库勘误与整理说明</h2>
+    <p>保留原题，标注争议；不把“刷题”当成“理解”的替代品。</p>
+  </section>
+  <div class="erratum"><strong>第4章第8题 · NO / PKA 的归类</strong><p>学习通原题标B（NO）。但按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶而不是第二信使。本题科学上更应选C；做题请以任课教师口径为准。</p></div><div class="erratum"><strong>第4章第5题 · 甲状腺激素与糖代谢</strong><p>原题按课堂口径将D（调节糖类的代谢）作为“不正确”项。严格地说甲状腺激素也参与糖代谢调节，本题表述有争议，建议向老师确认。</p></div><div class="erratum"><strong>第2章第7题 · Km表述不严谨</strong><p>题库选C。更严谨的表述是：Km与酶浓度无关；对特定酶—底物对及固定条件而言是特征常数，但会受底物种类、温度、pH、离子强度等影响。</p></div><div class="erratum"><strong>第12章第5题 · 模板链方向</strong><p>原“我的答案”为B，已按碱基互补配对校正为C：产物5′-GGAACGU-3′的反向互补模板为3′-CCTTGCA-5′，写成5′→3′是5′-ACGTTCC-3′。</p></div><div class="erratum"><strong>第10章第8题 · 补救合成主要器官</strong><p>原题无正确答案记录。脑、骨髓等从头合成能力低、主要依赖补救合成；选项中选C（脑）。</p></div>
+  <div class="overview">
+    <h3>数据与整理说明</h3>
+    <ul class="method-list"><li>120道单选全部保留，统一编号、清洗空格与格式残留。</li><li>原题库80道带“正确答案”的题目按原答案录入；40道只有“我的答案”的题目已根据教材与复习提纲补全。</li><li>修正原题中明显的OCR/笔误（如“岗崎→冈崎”“已糖→己糖”“DNAH→NADH”“黄嘌呤氧化物→黄嘌呤氧化酶”等）。</li><li>依据复习提纲整理25条应会知识点、十大专题、18个必背数字、两道综合论述和12道基础例题。</li><li>10道多选、10道判断为根据提纲改编，用于覆盖考试题型；并非学习通原题。</li><li>对3道表述不严谨/有争议的原题做了显式标注。</li></ul>
+  </div>
+  <div class="final-note"><strong>最后提醒：</strong>考试时一律用黑色水笔答题。选择题先圈出题干里的“正确/错误”“不属于”“最”等限定词；填空题注意专有名词、方向符号和数字单位；论述题先写因果链，再补机制和例子。生物化学论述题最重要的，是把代谢物之间的联系写出来。</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+let html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'assets/styles.css'), 'utf8');
+const data = fs.readFileSync(path.join(root, 'assets/data.js'), 'utf8');
+const app = fs.readFileSync(path.join(root, 'assets/app.js'), 'utf8');
+const favicon = fs.readFileSync(path.join(root, 'favicon.svg')).toString('base64');
+html = html.replace('<link rel="icon" href="favicon.svg" type="image/svg+xml">', `<link rel="icon" href="data:image/svg+xml;base64,${favicon}" type="image/svg+xml">`);
+html = html.replace('<link rel="stylesheet" href="assets/styles.css">', `<style>${css}</style>`);
+html = html.replace('<script src="assets/data.js"></script>', `<script>${data}</script>`);
+html = html.replace('<script src="assets/app.js"></script>', `<script>${app}</script>`);
+fs.writeFileSync(path.join(root, '生化闯关.html'), html);
+console.log('single file written', html.length);

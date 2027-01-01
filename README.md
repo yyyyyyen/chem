@@ -1,77 +1,85 @@
-# 史纲闯关 · 期末考点自测
+# 生化航线 · 期末闯关
 
-一个 Duolingo 风格的中国近现代史纲要期末自测网站，纯静态、零依赖、零构建，可直接部署到 GitHub Pages。
+25 级生物化学期末复习网页：把学习通题库和复习提纲整理成可刷题、可复习、可背大题的静态站点。
 
-## 内容规模
+**在线地址：https://yyyyyyen.github.io/chem/**
 
-- 24 组挖空 · 113 个空（每组 4—7 空，少数挖不了的知识点保留 3 空）
-- 77 道选择/多选（67 单选 + 10 多选）
-- 36 道判断
-- 8 道事件排序
-- 8 道对应关系配对
-- 10 道关键词填空
-- 合计 **163 道自测题**
-- 6 个单元，18 节课，6 个单元挑战，另有 20 题综合挑战
+## 内容
 
-## 功能
+- 120 道学习通单选原题（80 道原答案 + 40 道补全答案）
+- 37 道高频标记
+- 10 道高分多选（从提纲十大专题改编）
+- 10 道易考判断
+- 2 道综合论述（8 个小问）
+- 12 道基础例题
+- 25 条应会知识点、18 个必背数字、27 条易混辨析
+- 5 条题库勘误/说明
 
-- Duolingo 风格学习路径：单元、关卡、单元挑战
-- 5 颗爱心、XP、连续学习天数、每日目标
-- 错题自动进入错题本，复习做对后自动移除
-- 掌握度：最近一次答对 + 连续答对次数
-- 综合挑战随机抽 20 题，答后按薄弱单元给报告
-- 学习记录保存在浏览器 `localStorage`，可导出 JSON
+## 网页功能
+
+- 每日 10 题、章节刷题、随机 20 题、限时 15 题
+- 40 分制客观题模拟（20 单选 + 5 多选 + 10 判断，35 分钟）
+- 多选专项、判断专项、错题重练、收藏夹
+- 错题本自动记录；答对后标记为已掌握
+- 考点室可遮住关键词自测
+- 综合论述可展开参考答案并自评
+- 每日任务、连续学习、实验积分、研究徽章
+- 学习记录保存在浏览器 `localStorage`，不上传网络
+
+## 文件
+
+```text
+index.html                         # 网页入口
+assets/                            # 样式、题库数据、交互脚本
+handbook.html                      # 打印版手册 HTML
+生物化学期末冲刺手册.pdf            # 52 页 A4 手册
+生物化学题库_含答案.csv              # 140 道题的可编辑题库
+生化闯关.html                      # 单文件离线版
+scripts/                           # 手册与单文件版生成脚本
+.github/workflows/pages.yml        # GitHub Pages 自动部署
+.nojekyll                          # 关闭 Jekyll 处理
+```
+
+
+## 上传到 `yyyyyyen/chem`
+
+目标仓库目前是旧版“史纲闯关”站点。上传前请先删除仓库根目录的旧文件：
+
+- `app.js`
+- `data.js`
+- `styles.css`
+- `.github/workflows/jekyll-gh-pages.yml`
+- `.github/workflows/static.yml`
+
+然后把本文件夹里的**全部内容**放到仓库根目录：`index.html` 必须在最外层，不要套一层 `chem-github-upload` 文件夹。上传完成后，GitHub Actions 里的 **Deploy static site to Pages** 会自动运行；等它变绿后访问：
+
+**https://yyyyyyen.github.io/chem/**
+
+如果浏览器仍显示旧页面，先 `Cmd/Ctrl + Shift + R` 强制刷新，等 1—2 分钟再刷新。
 
 ## 本地预览
 
-在本目录执行：
-
 ```bash
-python3 -m http.server 4173 --bind 127.0.0.1
+python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-打开：
+打开 <http://127.0.0.1:8765/>。
 
-**http://127.0.0.1:4173/**
+## 题库说明
 
-## 部署到你的 GitHub Pages
+- 原题库 80 道带“正确答案”的题保留原答案；40 道只有“我的答案”的题已依据教材和提纲补全。
+- 已修正明显的 OCR/笔误，例如“岗崎→冈崎”“已糖→己糖”“DNAH→NADH”“黄嘌呤氧化物→黄嘌呤氧化酶”。
+- 第 4 章第 8 题（NO/PKA 第二信使）、第 4 章第 5 题（甲状腺激素与糖代谢）、第 2 章第 7 题（Km 表述）存在表述争议，网页保留了学习通原答案并加了提示，**考试请优先向任课教师确认口径**。
+- 第 12 章第 5 题模板链方向原作答 B，已按碱基互补配对校正为 C。
+- 多选、判断、例题和大题为依据提纲整理的题型补充，并非学习通原题。
 
-目标仓库：`https://github.com/yyyyyyen/chem`  
-目标网址：**https://yyyyyyen.github.io/chem/**
+## 重新生成
 
-1. 打开仓库 `chem`。
-2. 把本文件夹里的**全部文件**上传到仓库根目录：
-   - `index.html`
-   - `styles.css`
-   - `data.js`
-   - `app.js`
-   - `favicon.svg`
-   - `.nojekyll`
-   - `README.md`
-3. 注意：上传文件，不要把整个 `史纲闯关` 文件夹再套一层；`index.html` 必须在仓库最外层。
-4. 进入仓库 **Settings → Pages**：
-   - Source：`Deploy from a branch`
-   - Branch：`main`
-   - 目录：`/ (root)`
-5. 保存，等待 1—2 分钟，打开 https://yyyyyyen.github.io/chem/ 。
+修改 `assets/data.json` 后：
 
-网站全部使用相对路径，放在仓库子路径下也能正常工作。`.nojekyll` 可以避免 GitHub Pages 用 Jekyll 处理静态文件。
+```bash
+node scripts/generate_handbook.js
+node scripts/bundle_single_file.js
+```
 
-## 更新后如果页面没变
-
-- 先强制刷新：`Ctrl/Cmd + Shift + R`
-- 或者把 `index.html` 里 `styles.css?v=...`、`data.js?v=...`、`app.js?v=...` 后面的版本号改大一点再上传
-- 检查是否把文件上传到了仓库根目录，而不是子文件夹
-
-## 文件说明
-
-- `index.html`：页面骨架
-- `styles.css`：Duolingo 风格样式与新增题型样式
-- `data.js`：完整题库
-- `app.js`：学习路径、答题、掌握度、错题本、综合挑战
-- `favicon.svg`：红色“史”字图标
-- `.nojekyll`：GitHub Pages 静态部署标记
-
-## 说明
-
-内容依据三份复习材料与昨天的 71 题选择题版整理、扩展；挖空和判断题按“期末高频 + 易混点”重写。考试范围以老师课件和指定教材为准。
+然后用 Chrome 将 `handbook.html` 打印为 PDF 即可。

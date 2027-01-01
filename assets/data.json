@@ -1,0 +1,3772 @@
+{
+  "meta": {
+    "appName": "生化航线",
+    "title": "生化航线 · 期末闯关",
+    "subtitle": "25级生物化学期末复习题库",
+    "version": "1.0",
+    "dataNote": {
+      "singleTotal": 120,
+      "officialAnswerCount": 80,
+      "filledAnswerCount": 40,
+      "multiTotal": 10,
+      "judgmentTotal": 10,
+      "hotTotal": 37,
+      "source": "生物化学学习通题库.rtf + 25级生物复习提纲.doc",
+      "methods": [
+        "120道单选全部保留，统一编号、清洗空格与格式残留。",
+        "原题库80道带“正确答案”的题目按原答案录入；40道只有“我的答案”的题目已根据教材与复习提纲补全。",
+        "修正原题中明显的OCR/笔误（如“岗崎→冈崎”“已糖→己糖”“DNAH→NADH”“黄嘌呤氧化物→黄嘌呤氧化酶”等）。",
+        "依据复习提纲整理25条应会知识点、十大专题、18个必背数字、两道综合论述和12道基础例题。",
+        "10道多选、10道判断为根据提纲改编，用于覆盖考试题型；并非学习通原题。",
+        "对3道表述不严谨/有争议的原题做了显式标注。"
+      ],
+      "essayTotal": 2,
+      "exampleTotal": 12,
+      "singleHot": 37
+    },
+    "stats": {
+      "single": 120,
+      "multi": 10,
+      "judgment": 10,
+      "singleHot": 37,
+      "chapters": 12,
+      "essays": 2,
+      "examples": 12,
+      "knowledge": 25,
+      "numbers": 18,
+      "hotTotal": 47
+    }
+  },
+  "chapters": [
+    {
+      "id": "ch2",
+      "num": "02",
+      "label": "第二章",
+      "title": "酶",
+      "short": "酶",
+      "accent": "#E76F51",
+      "blurb": "诱导契合、Km、抑制类型",
+      "questions": [
+        "ch2q1",
+        "ch2q2",
+        "ch2q3",
+        "ch2q4",
+        "ch2q5",
+        "ch2q6",
+        "ch2q7",
+        "ch2q8",
+        "ch2q9",
+        "ch2q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch3",
+      "num": "03",
+      "label": "第三章",
+      "title": "维生素与辅酶",
+      "short": "维生素",
+      "accent": "#D9A441",
+      "blurb": "B族辅酶、脂溶性维生素、缺乏症",
+      "questions": [
+        "ch3q1",
+        "ch3q2",
+        "ch3q3",
+        "ch3q4",
+        "ch3q5",
+        "ch3q6",
+        "ch3q7",
+        "ch3q8",
+        "ch3q9",
+        "ch3q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch4",
+      "num": "04",
+      "label": "第四章",
+      "title": "激素",
+      "short": "激素",
+      "accent": "#8D7AA8",
+      "blurb": "信息传递、第二信使、内分泌",
+      "questions": [
+        "ch4q1",
+        "ch4q2",
+        "ch4q3",
+        "ch4q4",
+        "ch4q5",
+        "ch4q6",
+        "ch4q7",
+        "ch4q8",
+        "ch4q9",
+        "ch4q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch5",
+      "num": "05",
+      "label": "第五章",
+      "title": "核酸的化学",
+      "short": "核酸",
+      "accent": "#3D8B87",
+      "blurb": "DNA/RNA结构、Tm、稀有碱基",
+      "questions": [
+        "ch5q1",
+        "ch5q2",
+        "ch5q3",
+        "ch5q4",
+        "ch5q5",
+        "ch5q6",
+        "ch5q7",
+        "ch5q8",
+        "ch5q9",
+        "ch5q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch6",
+      "num": "06",
+      "label": "第六章",
+      "title": "生物氧化",
+      "short": "生物氧化",
+      "accent": "#E28A4C",
+      "blurb": "呼吸链、氧化磷酸化、解偶联",
+      "questions": [
+        "ch6q1",
+        "ch6q2",
+        "ch6q3",
+        "ch6q4",
+        "ch6q5",
+        "ch6q6",
+        "ch6q7",
+        "ch6q8",
+        "ch6q9",
+        "ch6q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch7",
+      "num": "07",
+      "label": "第七章",
+      "title": "糖代谢",
+      "short": "糖代谢",
+      "accent": "#C89B1A",
+      "blurb": "糖酵解、TCA、糖异生、PPP",
+      "questions": [
+        "ch7q1",
+        "ch7q2",
+        "ch7q3",
+        "ch7q4",
+        "ch7q5",
+        "ch7q6",
+        "ch7q7",
+        "ch7q8",
+        "ch7q9",
+        "ch7q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch8",
+      "num": "08",
+      "label": "第八章",
+      "title": "脂代谢",
+      "short": "脂代谢",
+      "accent": "#D96C73",
+      "blurb": "β-氧化、脂肪酸合成、酮体",
+      "questions": [
+        "ch8q1",
+        "ch8q2",
+        "ch8q3",
+        "ch8q4",
+        "ch8q5",
+        "ch8q6",
+        "ch8q7",
+        "ch8q8",
+        "ch8q9",
+        "ch8q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch9",
+      "num": "09",
+      "label": "第九章",
+      "title": "氨基酸代谢",
+      "short": "氨基酸",
+      "accent": "#3B9B7B",
+      "blurb": "脱氨基、血氨、一碳单位",
+      "questions": [
+        "ch9q1",
+        "ch9q2",
+        "ch9q3",
+        "ch9q4",
+        "ch9q5",
+        "ch9q6",
+        "ch9q7",
+        "ch9q8",
+        "ch9q9",
+        "ch9q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch10",
+      "num": "10",
+      "label": "第十章",
+      "title": "核苷酸代谢",
+      "short": "核苷酸",
+      "accent": "#4B7399",
+      "blurb": "嘌呤/嘧啶合成、尿酸",
+      "questions": [
+        "ch10q1",
+        "ch10q2",
+        "ch10q3",
+        "ch10q4",
+        "ch10q5",
+        "ch10q6",
+        "ch10q7",
+        "ch10q8",
+        "ch10q9",
+        "ch10q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch11",
+      "num": "11",
+      "label": "第十一章",
+      "title": "DNA的生物合成",
+      "short": "DNA合成",
+      "accent": "#8B5CB8",
+      "blurb": "复制、冈崎片段、修复",
+      "questions": [
+        "ch11q1",
+        "ch11q2",
+        "ch11q3",
+        "ch11q4",
+        "ch11q5",
+        "ch11q6",
+        "ch11q7",
+        "ch11q8",
+        "ch11q9",
+        "ch11q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch12",
+      "num": "12",
+      "label": "第十二章",
+      "title": "RNA的生物合成",
+      "short": "RNA合成",
+      "accent": "#C05A91",
+      "blurb": "转录、启动子、RNA加工",
+      "questions": [
+        "ch12q1",
+        "ch12q2",
+        "ch12q3",
+        "ch12q4",
+        "ch12q5",
+        "ch12q6",
+        "ch12q7",
+        "ch12q8",
+        "ch12q9",
+        "ch12q10"
+      ],
+      "count": 10
+    },
+    {
+      "id": "ch13",
+      "num": "13",
+      "label": "第十三章",
+      "title": "蛋白质的生物合成",
+      "short": "蛋白质合成",
+      "accent": "#3285A6",
+      "blurb": "密码子、核糖体、翻译抑制剂",
+      "questions": [
+        "ch13q1",
+        "ch13q2",
+        "ch13q3",
+        "ch13q4",
+        "ch13q5",
+        "ch13q6",
+        "ch13q7",
+        "ch13q8",
+        "ch13q9",
+        "ch13q10"
+      ],
+      "count": 10
+    }
+  ],
+  "questions": {
+    "ch2q1": {
+      "id": "ch2q1",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 1,
+      "stem": "酶的诱导契合学说是指（ ）",
+      "options": [
+        "酶改变抑制剂构象",
+        "酶原被其他酶激活",
+        "酶改变底物构象",
+        "底物改变酶构象"
+      ],
+      "answer": "D",
+      "explanation": "诱导契合：底物先与酶结合，诱导酶构象改变，使活性中心更契合底物；不是酶去改变底物。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch2q2": {
+      "id": "ch2q2",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 2,
+      "stem": "某酶有4种底物(S)，其Km值如下，该酶的最适底物为（ ）",
+      "options": [
+        "S1：Km = 5×10⁻⁵ M",
+        "S4：Km = 0.1×10⁻⁵ M",
+        "S3：Km = 10×10⁻⁵ M",
+        "S2：Km = 1×10⁻⁵ M"
+      ],
+      "answer": "B",
+      "explanation": "Km越低，酶对底物的亲和力越高。S4的Km最小（0.1×10⁻⁵ mol/L），故为最适底物。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch2q3": {
+      "id": "ch2q3",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 3,
+      "stem": "L-氨基酸氧化酶只能催化L-氨基酸氧化，此种专一性属于（ ）",
+      "options": [
+        "键专一性",
+        "绝对专一性",
+        "几何异构专一性",
+        "旋光异构专一性"
+      ],
+      "answer": "D",
+      "explanation": "同一分子的L型与D型互为旋光异构体；只催化L-型体现旋光异构专一性。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch2q4": {
+      "id": "ch2q4",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 4,
+      "stem": "酶和一般化学催化剂相比，不具有下列哪项特点（ ）",
+      "options": [
+        "酶不稳定，容易失去它的催化活性",
+        "酶的催化活性与辅酶、辅基和金属离子有关",
+        "高度的专一性",
+        "酶的催化活性在体内无法调节"
+      ],
+      "answer": "D",
+      "explanation": "酶的活性可在体内通过别构调节、共价修饰、酶量调节等改变，D项错误。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch2q5": {
+      "id": "ch2q5",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 5,
+      "stem": "下列有关酶的描述，哪一个是正确的（ ）",
+      "options": [
+        "酶的最适温度与酶的作用时间有关，作用时间长，则最适温度高，作用时间短，则最适温度低。",
+        "组成酶活性中心的各个基团可能来自同一条多肽链，也可能来自不同多肽链。",
+        "酶活性中心一般由在一级结构中相邻的若干氨基酸残基组成。",
+        "酶活力随反应温度升高而不断地加大。"
+      ],
+      "answer": "B",
+      "explanation": "活性中心残基可来自不同肽段甚至不同亚基；A、C、D均错误。A项最适温度随作用时间延长而降低。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch2q6": {
+      "id": "ch2q6",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 6,
+      "stem": "有关Km单位的表示，哪一项是错误的（ ）",
+      "options": [
+        "mol/min",
+        "mol/L",
+        "mmol/L",
+        "nmol/L"
+      ],
+      "answer": "A",
+      "explanation": "Km的单位与浓度相同（mol/L等）；mol/min是酶活力的单位。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch2q7": {
+      "id": "ch2q7",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 7,
+      "stem": "下列有关Km的描述正确的是（ ）",
+      "options": [
+        "Km是酶的特征常数，只与酶的性质有关，与酶的底物无关。",
+        "Km是酶的特征常数，在任何条件下，Km是常数。",
+        "Km是酶的特征常数，只与酶的性质有关，与酶浓度无关。",
+        "Km值高表示酶与底物的亲和力强，Km值低时表示亲和力弱。"
+      ],
+      "answer": "C",
+      "explanation": "题库选C。Km与酶浓度无关；严格地说，它只对特定酶—底物对及固定条件成立，可受底物、温度、pH等影响。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "C",
+      "flag": "表述不严谨：严格说Km只对特定酶—底物对及固定条件成立，会受底物、温度、pH等影响；题库选C。"
+    },
+    "ch2q8": {
+      "id": "ch2q8",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 8,
+      "stem": "酶的非竞争性抑制剂对酶促反应的影响是（ ）",
+      "options": [
+        "Vmax不变，Km增大",
+        "Vmax不变，Km减小",
+        "Vmax增大，Km不变",
+        "Vmax减小，Km不变"
+      ],
+      "answer": "D",
+      "explanation": "非竞争性抑制降低Vmax、Km不变；抑制剂结合活性中心外位点，增加底物不能解除。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch2q9": {
+      "id": "ch2q9",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 9,
+      "stem": "底物浓度达到饱和后，再增加底物浓度时，下列描述正确的是（ ）",
+      "options": [
+        "反应速度随底物浓度增加而增加",
+        "酶的结合部位全部被底物占据，反应速度继续增加",
+        "酶的结合部位全部被底物占据，反应速度不再增加",
+        "随底物浓度的增加酶逐渐失活"
+      ],
+      "answer": "C",
+      "explanation": "底物达到饱和时酶活性中心被占满，反应速率达到Vmax，不再随底物浓度升高而增加。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch2q10": {
+      "id": "ch2q10",
+      "chapterId": "ch2",
+      "chapterLabel": "第二章",
+      "chapterTitle": "酶",
+      "chapterShort": "酶",
+      "num": 10,
+      "stem": "哪一种情况可用增加［S］的方法减轻抑制程度（ ）",
+      "options": [
+        "不可逆抑制作用",
+        "非竞争性可逆抑制作用",
+        "竞争性可逆抑制作用",
+        "反竞争性可逆抑制作用"
+      ],
+      "answer": "C",
+      "explanation": "竞争性抑制剂与底物争夺同一活性中心；增加[S]可竞争性逆转抑制。Km表观增大、Vmax不变。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch3q1": {
+      "id": "ch3q1",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 1,
+      "stem": "儿童缺乏维生素D易患（ ）",
+      "options": [
+        "骨软病",
+        "巨幼红细胞性贫血",
+        "佝偻病",
+        "癞皮病",
+        "坏血病"
+      ],
+      "answer": "C",
+      "explanation": "维生素D促进钙磷吸收；儿童缺乏引起佝偻病，成人缺乏引起骨软化症。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch3q2": {
+      "id": "ch3q2",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 2,
+      "stem": "下列哪个是脂溶性维生素（ ）",
+      "options": [
+        "烟酰胺",
+        "维生素A",
+        "泛酸",
+        "叶酸",
+        "生物素"
+      ],
+      "answer": "B",
+      "explanation": "维生素A、D、E、K为脂溶性；B族和维生素C为水溶性。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch3q3": {
+      "id": "ch3q3",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 3,
+      "stem": "肝脏合成凝血因子是依赖下列成分中的（ ）",
+      "options": [
+        "维生素K",
+        "维生素E",
+        "维生素A",
+        "维生素D",
+        "维生素C"
+      ],
+      "answer": "A",
+      "explanation": "维生素K是γ-谷氨酰羧化酶辅酶，参与凝血因子Ⅱ、Ⅶ、Ⅸ、Ⅹ的羧化成熟。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch3q4": {
+      "id": "ch3q4",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 4,
+      "stem": "维生素B1的活性形式是（ ）",
+      "options": [
+        "FAD",
+        "FMN",
+        "TPP",
+        "CoA",
+        "NAD⁺"
+      ],
+      "answer": "C",
+      "explanation": "维生素B₁的活性形式是焦磷酸硫胺素（TPP），是α-酮酸脱氢酶复合体等的辅酶。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch3q5": {
+      "id": "ch3q5",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 5,
+      "stem": "发生巨幼细胞性贫血的原因是（ ）",
+      "options": [
+        "缺铁",
+        "缺乏维生素B12和叶酸",
+        "缺必需氨基酸",
+        "蛋白质摄入不足",
+        "促红细胞生成素合成不足"
+      ],
+      "answer": "B",
+      "explanation": "叶酸和维生素B₁₂参与一碳单位代谢及dTMP合成；缺乏影响DNA合成，导致巨幼细胞性贫血。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch3q6": {
+      "id": "ch3q6",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 6,
+      "stem": "辅酶A中所含的维生素是（ ）",
+      "options": [
+        "硫氨酸",
+        "谷氨酸",
+        "泛酸",
+        "核黄素",
+        "吡哆酸"
+      ],
+      "answer": "C",
+      "explanation": "辅酶A由泛酸、巯基乙胺和3′-磷酸腺苷二磷酸组成，所含维生素为泛酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch3q7": {
+      "id": "ch3q7",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 7,
+      "stem": "缺乏维生素C可导致（ ）",
+      "options": [
+        "脚气病",
+        "坏血病",
+        "夜盲病",
+        "癞皮病",
+        "贫血"
+      ],
+      "answer": "B",
+      "explanation": "维生素C参与羟化反应和抗氧化；缺乏导致坏血病，表现为牙龈出血、毛细血管脆性增加等。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch3q8": {
+      "id": "ch3q8",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 8,
+      "stem": "下列辅助因子中含维生素PP的是（ ）",
+      "options": [
+        "FAD",
+        "NADP⁺",
+        "辅酶Q",
+        "FH4",
+        "FMN"
+      ],
+      "answer": "B",
+      "explanation": "维生素PP（烟酸/烟酰胺）构成NAD⁺和NADP⁺；NADP⁺是含维生素PP的辅酶。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch3q9": {
+      "id": "ch3q9",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 9,
+      "stem": "关于维生素C的叙述，错误的是（ ）",
+      "options": [
+        "维持谷胱甘肽为氧化性",
+        "参与羟化反应",
+        "保护巯基",
+        "在物质代谢中参与氧化还原反应",
+        "预防和治疗坏血病"
+      ],
+      "answer": "A",
+      "explanation": "维生素C使谷胱甘肽保持还原型（GSH），而不是氧化型；A项错误。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch3q10": {
+      "id": "ch3q10",
+      "chapterId": "ch3",
+      "chapterLabel": "第三章",
+      "chapterTitle": "维生素与辅酶",
+      "chapterShort": "维生素",
+      "num": 10,
+      "stem": "参与构成视紫红质的是（ ）",
+      "options": [
+        "维生素E",
+        "维生素B2",
+        "硫辛酸",
+        "维生素A",
+        "维生素K"
+      ],
+      "answer": "D",
+      "explanation": "视紫红质的辅基是11-顺视黄醛，来源于维生素A；缺乏可致夜盲症。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch4q1": {
+      "id": "ch4q1",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 1,
+      "stem": "脂溶性激素发挥作用不依赖于以下哪项组分（ ）",
+      "options": [
+        "血浆蛋白",
+        "膜受体",
+        "激素应答原件",
+        "细胞内受体"
+      ],
+      "answer": "B",
+      "explanation": "脂溶性激素进入细胞后与胞内/核受体结合，不依赖膜受体；血浆蛋白运输和HRE参与其作用。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch4q2": {
+      "id": "ch4q2",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 2,
+      "stem": "以下哪项物质不是细胞内信息物质（ ）",
+      "options": [
+        "受体",
+        "信号酶",
+        "第二信使",
+        "信号蛋白"
+      ],
+      "answer": "A",
+      "explanation": "受体是信号识别分子；细胞内信息物质包括第二信使、信号蛋白和信号酶等。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch4q3": {
+      "id": "ch4q3",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 3,
+      "stem": "以下哪项不是激素的作用方式（ ）",
+      "options": [
+        "外分泌",
+        "旁分泌",
+        "自分泌",
+        "内分泌"
+      ],
+      "answer": "A",
+      "explanation": "激素作用方式包括内分泌、旁分泌和自分泌；外分泌腺分泌物经导管排出，不属于激素作用方式。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch4q4": {
+      "id": "ch4q4",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 4,
+      "stem": "内分泌系统的作用必须借助哪个系统才能发挥出来（ ）",
+      "options": [
+        "神经系统",
+        "循环系统",
+        "消化系统",
+        "运动系统"
+      ],
+      "answer": "B",
+      "explanation": "内分泌细胞分泌的激素需经血液运输到靶细胞，因此依赖循环系统。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch4q5": {
+      "id": "ch4q5",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 5,
+      "stem": "下列关于甲状腺激素作用的叙述中，不正确的是（ ）",
+      "options": [
+        "促进生长和发育",
+        "促进人体的新陈代谢",
+        "提高神经系统的兴奋性",
+        "调节糖类的代谢"
+      ],
+      "answer": "D",
+      "explanation": "题库按给定答案选D；严格说甲状腺激素也参与糖代谢调节。本题表述有争议，考试先按课堂口径。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D",
+      "flag": "题库按课堂口径选D。严格地说，甲状腺激素也参与糖代谢调节，本题表述有争议。"
+    },
+    "ch4q6": {
+      "id": "ch4q6",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 6,
+      "stem": "以下哪项不是第一信使（ ）",
+      "options": [
+        "神经递质",
+        "细胞因子",
+        "激素",
+        "维生素"
+      ],
+      "answer": "D",
+      "explanation": "第一信使包括激素、神经递质和细胞因子等；维生素不是第一信使。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch4q7": {
+      "id": "ch4q7",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 7,
+      "stem": "以下哪项不是激素的功能（ ）",
+      "options": [
+        "控制和调节组织器官生理功能",
+        "维持免疫系统功能",
+        "促进细胞和组织的生长",
+        "调节代谢途径"
+      ],
+      "answer": "B",
+      "explanation": "激素主要调节代谢、生长和器官功能；“维持免疫系统功能”不是内分泌激素的经典基本功能。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch4q8": {
+      "id": "ch4q8",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 8,
+      "stem": "以下哪项物质不是第二信使（ ）",
+      "options": [
+        "cAMP",
+        "NO",
+        "PKA",
+        "DAG"
+      ],
+      "answer": "B",
+      "explanation": "题库标B（NO）。按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶而非第二信使；此题有争议，建议向老师确认。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B",
+      "flag": "题库标B（NO）。按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶不是第二信使；建议向老师确认。"
+    },
+    "ch4q9": {
+      "id": "ch4q9",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 9,
+      "stem": "分泌生长素的器官是（ ）",
+      "options": [
+        "甲状腺",
+        "肾上腺",
+        "性腺",
+        "垂体"
+      ],
+      "answer": "D",
+      "explanation": "生长素由腺垂体（垂体前叶）分泌；甲状腺、肾上腺、性腺分泌其他激素。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch4q10": {
+      "id": "ch4q10",
+      "chapterId": "ch4",
+      "chapterLabel": "第四章",
+      "chapterTitle": "激素",
+      "chapterShort": "激素",
+      "num": 10,
+      "stem": "下列哪项腺体既有外分泌部分，又有内分泌部分（ ）",
+      "options": [
+        "性腺",
+        "垂体",
+        "唾液腺",
+        "胰腺"
+      ],
+      "answer": "D",
+      "explanation": "胰腺既有外分泌部（分泌胰液）又有内分泌部（胰岛分泌胰岛素、胰高血糖素等）。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch5q1": {
+      "id": "ch5q1",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 1,
+      "stem": "RNA中含稀有碱基最多的是（ ）",
+      "options": [
+        "tRNA",
+        "mRNA",
+        "rRNA",
+        "hnRNA",
+        "SnRNA"
+      ],
+      "answer": "A",
+      "explanation": "tRNA含较多稀有碱基（如DHU、Ψ、I等），是RNA中含稀有碱基最多的一类。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch5q2": {
+      "id": "ch5q2",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 2,
+      "stem": "DNA的解链温度是指（ ）",
+      "options": [
+        "50%核酸双链解开的温度",
+        "退火的最佳温度",
+        "50%核酸复性温度",
+        "100%核酸双链解开的温度",
+        "100%核酸复性温度"
+      ],
+      "answer": "A",
+      "explanation": "解链温度（Tm）是DNA双链解链50%时的温度；与GC含量、长度和离子强度有关。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch5q3": {
+      "id": "ch5q3",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 3,
+      "stem": "下列关于双链DNA碱基含量关系的描述错误的是（ ）",
+      "options": [
+        "A+T=G+C",
+        "A=T,G=C",
+        "A+C=G+T",
+        "A+G=C+T",
+        "G=C"
+      ],
+      "answer": "A",
+      "explanation": "双链DNA中A=T、G=C，因此A+G=C+T、A+C=G+T；但(A+T)/(G+C)不一定相等，A+T=G+C错误。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch5q4": {
+      "id": "ch5q4",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 4,
+      "stem": "细胞内含量最丰富的RNA是（ ）",
+      "options": [
+        "mRNA",
+        "hnRNA",
+        "tRNA",
+        "rRNA",
+        "miRNA"
+      ],
+      "answer": "D",
+      "explanation": "rRNA约占细胞总RNA的80%，含量最丰富；mRNA约占1%—5%。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch5q5": {
+      "id": "ch5q5",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 5,
+      "stem": "自然界游离核苷酸中的磷酸最常连于戊糖的（ ）",
+      "options": [
+        "C-2’上及C-3′上",
+        "C-2’上",
+        "C-2’上及C-5′上",
+        "C-5′上",
+        "C-3′上"
+      ],
+      "answer": "D",
+      "explanation": "游离核苷酸的磷酸基团最常连接在戊糖的C-5′位，形成5′-核苷酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch5q6": {
+      "id": "ch5q6",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 6,
+      "stem": "可承载生物遗传信息分子结构是（ ）",
+      "options": [
+        "脂蛋白的脂质组成",
+        "胆固醇的侧链碳原子",
+        "氨基酸的侧链基团",
+        "核酸的核苷酸序列",
+        "多不饱和脂肪酸的双键位置"
+      ],
+      "answer": "D",
+      "explanation": "核酸的核苷酸序列即碱基排列顺序，可承载遗传信息。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch5q7": {
+      "id": "ch5q7",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 7,
+      "stem": "关于真核生物mRNA结构的描述，错误的是（ ）",
+      "options": [
+        "3′-端有特殊的”尾”结构",
+        "5′-端留有特殊的内含子",
+        "含有开放阅读框架区",
+        "3′-端存在非翻译序列",
+        "5′-端有特殊”帽子”结构"
+      ],
+      "answer": "B",
+      "explanation": "真核mRNA的5′端加帽、3′端加Poly(A)尾，成熟mRNA中内含子已切除；不是5′端保留内含子。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch5q8": {
+      "id": "ch5q8",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 8,
+      "stem": "DNA变性后，下列哪一项变化是正确的（ ）",
+      "options": [
+        "核苷键断裂",
+        "对260nm紫外吸收减少",
+        "溶液黏度下降",
+        "嘌呤环断裂",
+        "磷酸二酯键断裂"
+      ],
+      "answer": "C",
+      "explanation": "DNA变性是双链解开，不破坏磷酸二酯键和嘌呤环；260 nm吸光度升高（增色效应），黏度下降。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch5q9": {
+      "id": "ch5q9",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 9,
+      "stem": "维系DNA双链间碱基配对的化学键是（ ）",
+      "options": [
+        "疏水键",
+        "氢键",
+        "肽键",
+        "糖苷键",
+        "磷酸二酯键"
+      ],
+      "answer": "B",
+      "explanation": "两条DNA链之间靠碱基互补配对的氢键连接；磷酸二酯键连接同一链的核苷酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch5q10": {
+      "id": "ch5q10",
+      "chapterId": "ch5",
+      "chapterLabel": "第五章",
+      "chapterTitle": "核酸的化学",
+      "chapterShort": "核酸",
+      "num": 10,
+      "stem": "决定tRNA携带氨基酸特异性的关键部位是（ ）",
+      "options": [
+        "反密码子环",
+        "3′末端",
+        "TΨC环",
+        "额外环",
+        "二氢尿嘧啶环"
+      ],
+      "answer": "A",
+      "explanation": "反密码子环上的反密码子识别mRNA密码子，是决定tRNA识别密码子特异性的关键部位。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch6q1": {
+      "id": "ch6q1",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 1,
+      "stem": "体内有多种高能磷酸化合物，参与各种供能反应最多的是（ ）",
+      "options": [
+        "磷酸肌酸",
+        "ATP",
+        "GTP",
+        "PEP"
+      ],
+      "answer": "B",
+      "explanation": "ATP是体内最常用的直接供能物质，参与各种供能反应最多。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch6q2": {
+      "id": "ch6q2",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 2,
+      "stem": "下列物质中不含高能磷酸键的是（ ）",
+      "options": [
+        "磷酸烯醇式丙酮酸",
+        "1,3-二磷酸甘油酸",
+        "磷酸肌酸",
+        "6-磷酸葡萄糖"
+      ],
+      "answer": "D",
+      "explanation": "6-磷酸葡萄糖是磷酸酯，不是高能磷酸化合物；PEP、1,3-BPG和磷酸肌酸含高能磷酸键/高能键。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch6q3": {
+      "id": "ch6q3",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 3,
+      "stem": "下列关于化学渗透学说的叙述不正确的是（ ）",
+      "options": [
+        "H+返回膜内时可以驱动ATP的合成",
+        "呼吸链复合体可将H+从线粒体内泵到内膜外侧",
+        "线粒体内膜外侧pH比内膜内侧高",
+        "H+在线粒体内膜两侧形成跨膜梯度"
+      ],
+      "answer": "C",
+      "explanation": "呼吸链将H⁺泵到内膜外侧，外侧H⁺浓度高、pH比内侧低；C项错误。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch6q4": {
+      "id": "ch6q4",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 4,
+      "stem": "下列哪项不是生物氧化的特点（ ）",
+      "options": [
+        "能量以ATP形式利用转换，损失少",
+        "脱氢生水其主要方式",
+        "碳原子和O₂直接化合成CO₂呼出",
+        "在中性、体温、液相条件进行"
+      ],
+      "answer": "C",
+      "explanation": "生物氧化中碳原子经有机酸脱羧生成CO₂，不是碳与O₂直接化合；A、B、D都是特点。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch6q5": {
+      "id": "ch6q5",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 5,
+      "stem": "在呼吸链中，将复合物I、复合物II与细胞色素系统连接起来的物质是（ ）",
+      "options": [
+        "Fe·S",
+        "CoQ",
+        "FMN",
+        "Cytc"
+      ],
+      "answer": "B",
+      "explanation": "泛醌（CoQ）是脂溶性递氢体，连接复合体Ⅰ、Ⅱ与细胞色素系统。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch6q6": {
+      "id": "ch6q6",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 6,
+      "stem": "下列哪种物质是呼吸链的解偶联剂（ ）",
+      "options": [
+        "抗霉素A",
+        "氰化钾(KCN)",
+        "2,4-二硝基苯酚",
+        "鱼藤酮"
+      ],
+      "answer": "C",
+      "explanation": "2,4-二硝基苯酚（DNP）是解偶联剂，破坏质子梯度而不抑制电子传递；抗霉素A、KCN、鱼藤酮抑制呼吸链。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch6q7": {
+      "id": "ch6q7",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 7,
+      "stem": "呼吸链中不是具有质子泵功能的是（ ）",
+      "options": [
+        "复合体Ⅲ",
+        "复合体Ⅳ",
+        "复合体Ⅰ",
+        "复合体ⅠI"
+      ],
+      "answer": "D",
+      "explanation": "复合体Ⅱ（琥珀酸脱氢酶）不泵质子；复合体Ⅰ、Ⅲ、Ⅳ具有质子泵功能。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch6q8": {
+      "id": "ch6q8",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 8,
+      "stem": "下列关于氧化链的叙述，错误的是（ ）",
+      "options": [
+        "CO可使整个呼吸链的功能丧失",
+        "在传递氢和电子过程中，可偶联ADP磷酸化",
+        "解偶联后，呼吸链就不能传电子了",
+        "递氢体同时也是递电子体"
+      ],
+      "answer": "C",
+      "explanation": "解偶联后呼吸链仍能传递电子，只是质子梯度不能被ATP合酶利用；C项错误。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch6q9": {
+      "id": "ch6q9",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 9,
+      "stem": "下列有关氧化磷酸化的叙述，错误的是（ ）",
+      "options": [
+        "氧化磷酸化过程存在于线粒体内",
+        "氧化磷酸化是机体生物氧化的唯一方式",
+        "氧化磷酸化过程涉及两条呼吸链",
+        "是物质在氧化时伴有ADP磷酸化生成ATP的过程"
+      ],
+      "answer": "B",
+      "explanation": "氧化磷酸化是产生ATP的重要方式，但并非唯一方式（底物水平磷酸化也能生成ATP）；B项错误。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch6q10": {
+      "id": "ch6q10",
+      "chapterId": "ch6",
+      "chapterLabel": "第六章",
+      "chapterTitle": "生物氧化",
+      "chapterShort": "生物氧化",
+      "num": 10,
+      "stem": "NADH氧化呼吸链中与磷酸化相偶联的部位有（ ）",
+      "options": [
+        "4个",
+        "2个",
+        "1个",
+        "3个"
+      ],
+      "answer": "D",
+      "explanation": "NADH氧化呼吸链的质子泵出/偶联部位为复合体Ⅰ、Ⅲ、Ⅳ，共3个。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch7q1": {
+      "id": "ch7q1",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 1,
+      "stem": "肌糖原不能直接补充血糖是因为肌肉组织中缺乏（ ）",
+      "options": [
+        "磷酸化酶",
+        "己糖激酶",
+        "乳酸脱氢酶",
+        "葡萄糖-6-磷酸酶",
+        "6-磷酸葡萄糖脱氢酶"
+      ],
+      "answer": "D",
+      "explanation": "肌肉组织缺乏葡萄糖-6-磷酸酶，不能将6-磷酸葡萄糖水解为游离葡萄糖，故肌糖原不能直接补充血糖。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch7q2": {
+      "id": "ch7q2",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 2,
+      "stem": "一摩尔丙酮酸在线粒体内彻底氧化生成CO₂和H₂O可产生多少摩尔ATP（ ）",
+      "options": [
+        "15",
+        "4",
+        "10",
+        "8.5",
+        "12.5"
+      ],
+      "answer": "E",
+      "explanation": "丙酮酸→乙酰CoA：NADH 2.5 ATP；乙酰CoA经TCA：10 ATP；共12.5 ATP。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "E"
+    },
+    "ch7q3": {
+      "id": "ch7q3",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 3,
+      "stem": "关于三羧酸循环，下列的叙述哪一项不正确（ ）",
+      "options": [
+        "有GTP生成",
+        "提供草酰乙酸的合成",
+        "在无氧条件下它不能运转",
+        "产生NADH + H⁺和FADH₂",
+        "把一个乙酰基氧化为CO₂和H₂O"
+      ],
+      "answer": "B",
+      "explanation": "TCA循环本身不净生成草酰乙酸，草酰乙酸只起催化性循环载体的作用；B项错误。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch7q4": {
+      "id": "ch7q4",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 4,
+      "stem": "一分子乳酸完全氧化分解获得多少ATP（ ）",
+      "options": [
+        "4",
+        "15",
+        "8.5",
+        "12.5",
+        "10"
+      ],
+      "answer": "B",
+      "explanation": "乳酸→丙酮酸产生NADH（2.5 ATP），丙酮酸彻底氧化产生12.5 ATP，共15 ATP。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch7q5": {
+      "id": "ch7q5",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 5,
+      "stem": "位于糖酵解、糖异生、磷酸戊糖途径、糖原合成和糖原分解各条代谢途经交汇点的化合物是（ ）",
+      "options": [
+        "3-磷酸甘油醛",
+        "6-磷酸葡萄糖",
+        "6-磷酸果糖",
+        "1-磷酸葡萄糖",
+        "1,6-二磷酸果糖"
+      ],
+      "answer": "B",
+      "explanation": "6-磷酸葡萄糖处于糖酵解、糖异生、磷酸戊糖途径、糖原合成与分解的交汇点。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch7q6": {
+      "id": "ch7q6",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 6,
+      "stem": "不能升高血糖的激素是（ ）",
+      "options": [
+        "胰高血糖素",
+        "糖皮质激素",
+        "胰岛素",
+        "生长激素",
+        "肾上腺素"
+      ],
+      "answer": "C",
+      "explanation": "胰岛素是唯一降低血糖的激素；肾上腺素、胰高血糖素、糖皮质激素、生长激素均升高血糖。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch7q7": {
+      "id": "ch7q7",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 7,
+      "stem": "丙酮酸脱氢酶系是个复杂的结构，包括多种酶和辅助因子。下列化合物中那个不是丙酮酸脱氢酶组分？（ ）",
+      "options": [
+        "硫辛酸",
+        "TPP",
+        "FMN",
+        "FAD",
+        "NAD⁺"
+      ],
+      "answer": "C",
+      "explanation": "丙酮酸脱氢酶复合体的辅因子包括TPP、硫辛酸、CoA、FAD、NAD⁺；FMN不是其组分。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch7q8": {
+      "id": "ch7q8",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 8,
+      "stem": "无氧条件下生成乳酸的生理意义主要是（ ）",
+      "options": [
+        "防止丙酮酸堆积",
+        "为糖异生提供原料",
+        "防治碱中毒",
+        "使糖酵解产生的NADH再氧化，以维持酵解速度",
+        "在肌肉等组织内氧化供能"
+      ],
+      "answer": "D",
+      "explanation": "无氧时乳酸脱氢酶将丙酮酸还原为乳酸，同时NADH再氧化为NAD⁺，使糖酵解持续进行。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch7q9": {
+      "id": "ch7q9",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 9,
+      "stem": "糖原的1个葡萄糖残基无氧分解时净生成几个ATP（ ）",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": "糖原1个葡萄糖残基从1-磷酸葡萄糖进入糖酵解，少消耗1个ATP；无氧分解净生成3 ATP。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch7q10": {
+      "id": "ch7q10",
+      "chapterId": "ch7",
+      "chapterLabel": "第七章",
+      "chapterTitle": "糖代谢",
+      "chapterShort": "糖代谢",
+      "num": 10,
+      "stem": "磷酸戊糖途径主要是（ ）",
+      "options": [
+        "生成NADPH+H+",
+        "葡萄糖氧化供能的途径",
+        "提供磷酸核糖和还原当量NADPH+H+",
+        "释放葡萄糖补充血糖",
+        "以上都不是"
+      ],
+      "answer": "C",
+      "explanation": "磷酸戊糖途径的主要功能是提供NADPH + H⁺和5-磷酸核糖，前者用于还原合成，后者用于核苷酸合成。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch8q1": {
+      "id": "ch8q1",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 1,
+      "stem": "在脂肪酸合成中，将乙酰CoA从线粒体内转移到细胞质中的化合物是（ ）",
+      "options": [
+        "柠檬酸",
+        "乙酰CoA",
+        "琥珀酸",
+        "草酰乙酸"
+      ],
+      "answer": "A",
+      "explanation": "乙酰CoA不能直接通过线粒体内膜，需与草酰乙酸缩合成柠檬酸，经柠檬酸穿梭进入胞质后再裂解。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch8q2": {
+      "id": "ch8q2",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 2,
+      "stem": "胞浆中合成脂肪酸的限速酶是（ ）",
+      "options": [
+        "水化酶",
+        "β-酮酯酰CoA合成酶",
+        "酯酰转移酶",
+        "乙酰CoA羧化酶"
+      ],
+      "answer": "D",
+      "explanation": "乙酰CoA羧化酶催化乙酰CoA生成丙二酰CoA，是脂肪酸合成的限速酶；柠檬酸可激活，胰高血糖素可抑制。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch8q3": {
+      "id": "ch8q3",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 3,
+      "stem": "葡萄糖和脂肪酸代谢的共同代谢中间物是（ ）",
+      "options": [
+        "乳酸",
+        "乙醇",
+        "乙酰CoA",
+        "草酰乙酸"
+      ],
+      "answer": "C",
+      "explanation": "葡萄糖有氧氧化和脂肪酸β-氧化均可生成乙酰CoA，它是糖脂代谢的共同中间物。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch8q4": {
+      "id": "ch8q4",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 4,
+      "stem": "在脂肪酸的合成中，每次碳链的延长都需要什么直接参加？（ ）",
+      "options": [
+        "甲硫氨酸",
+        "丙二酸单酰CoA",
+        "草酰乙酸",
+        "乙酰CoA"
+      ],
+      "answer": "B",
+      "explanation": "脂肪酸合成每延长2个碳，需1分子丙二酰CoA提供二碳单位；乙酰CoA用于起始/部分延伸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch8q5": {
+      "id": "ch8q5",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 5,
+      "stem": "合成脂肪酸所需要的氢由下列哪一种递氢体提供？",
+      "options": [
+        "NADP⁺",
+        "FADH₂",
+        "NADH + H⁺",
+        "NADPH+H+"
+      ],
+      "answer": "D",
+      "explanation": "脂肪酸合成所需还原当量由NADPH + H⁺提供，主要来自磷酸戊糖途径和苹果酸酶等。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch8q6": {
+      "id": "ch8q6",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 6,
+      "stem": "脂肪大量动员肝内生成的乙酰CoA主要转变为：（ ）",
+      "options": [
+        "胆固醇",
+        "葡萄糖",
+        "草酰乙酸",
+        "酮体"
+      ],
+      "answer": "D",
+      "explanation": "脂肪动员时肝内β-氧化产生大量乙酰CoA，超过TCA处理能力则转向酮体生成。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch8q7": {
+      "id": "ch8q7",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 7,
+      "stem": "﻿酮体生成过多主要见于（ ）",
+      "options": [
+        "糖供不足或利用障碍",
+        "摄入脂肪过多",
+        "脂肪运转障碍",
+        "肝内脂肪代谢紊乱"
+      ],
+      "answer": "A",
+      "explanation": "糖供应不足或糖利用障碍时，脂肪分解增强、β-氧化增强，酮体生成过多。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch8q8": {
+      "id": "ch8q8",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 8,
+      "stem": "哺乳动物不能从脂肪酸净合成葡萄糖是因为缺乏转换（ ）的能力",
+      "options": [
+        "乙酰CoA到丙二酰CoA",
+        "草酰乙酸到丙酮酸",
+        "乙酰CoA到丙酮酸",
+        "乙酰CoA到乙酰乙酸"
+      ],
+      "answer": "C",
+      "explanation": "哺乳动物缺乏从乙酰CoA净合成丙酮酸/葡萄糖的途径；乙酰CoA不能净转化为葡萄糖。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch8q9": {
+      "id": "ch8q9",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 9,
+      "stem": "生成甘油的前体是（ ）",
+      "options": [
+        "丙酮酸",
+        "磷酸二羟丙酮",
+        "乙酰CoA",
+        "乙醛"
+      ],
+      "answer": "B",
+      "explanation": "糖代谢产生的磷酸二羟丙酮可还原为3-磷酸甘油，是甘油合成的直接前体。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch8q10": {
+      "id": "ch8q10",
+      "chapterId": "ch8",
+      "chapterLabel": "第八章",
+      "chapterTitle": "脂代谢",
+      "chapterShort": "脂代谢",
+      "num": 10,
+      "stem": "β-氧化的酶促反应顺序：（ ）",
+      "options": [
+        "加水、脱氢、硫解、再脱氢",
+        "脱氢、脱水、再脱氢、硫解",
+        "脱氢、加水、再脱氢、硫解",
+        "脱氢、再脱氢、加水、硫解"
+      ],
+      "answer": "C",
+      "explanation": "β-氧化顺序：脱氢（FAD）、加水、再脱氢（NAD⁺）、硫解；每轮缩短2个碳。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch9q1": {
+      "id": "ch9q1",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 1,
+      "stem": "从氨基酸生成糖的途径是（ ）",
+      "options": [
+        "糖无氧分解途径",
+        "糖原分解途径",
+        "糖原合成途径",
+        "糖异生途径"
+      ],
+      "answer": "D",
+      "explanation": "氨基酸脱氨基后生成的生糖α-酮酸经糖异生途径生成葡萄糖；生酮氨基酸则不能。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch9q2": {
+      "id": "ch9q2",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 2,
+      "stem": "含AST最多的组织是（ ）",
+      "options": [
+        "心肌",
+        "肾",
+        "肝",
+        "脑"
+      ],
+      "answer": "A",
+      "explanation": "AST（天冬氨酸氨基转移酶/GOT）在心肌中活性最高，其次为肝；ALT在肝中最高。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch9q3": {
+      "id": "ch9q3",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 3,
+      "stem": "脑中氨的主要去路是（ ）",
+      "options": [
+        "合成谷氨酰胺",
+        "合成尿素",
+        "合成核苷酸",
+        "合成激素"
+      ],
+      "answer": "A",
+      "explanation": "脑组织中氨的主要去路是合成谷氨酰胺：谷氨酸 + NH₃ → 谷氨酰胺，由谷氨酰胺合成酶催化。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch9q4": {
+      "id": "ch9q4",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 4,
+      "stem": "生成γ-氨基丁酸的物质是（ ）",
+      "options": [
+        "草酰乙酸",
+        "天冬氨酸",
+        "谷氨酸",
+        "α-酮戊二酸"
+      ],
+      "answer": "C",
+      "explanation": "谷氨酸经谷氨酸脱羧酶脱羧生成γ-氨基丁酸（GABA），是抑制性神经递质。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch9q5": {
+      "id": "ch9q5",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 5,
+      "stem": "哪一种不属于一碳单位（ ）",
+      "options": [
+        "-CH₃",
+        "=CH₂",
+        "-CHO",
+        "—COOH"
+      ],
+      "answer": "D",
+      "explanation": "一碳单位包括-CH₃、-CH₂-、-CHO、-CH=NH等；-COOH不是一碳单位。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "D"
+    },
+    "ch9q6": {
+      "id": "ch9q6",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 6,
+      "stem": "不是人体营养必需氨基酸是( )",
+      "options": [
+        "苯丙氨酸",
+        "亮氨酸",
+        "甘氨酸",
+        "甲硫氨酸"
+      ],
+      "answer": "C",
+      "explanation": "人体必需氨基酸有8种；甘氨酸为非必需氨基酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch9q7": {
+      "id": "ch9q7",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 7,
+      "stem": "影响一碳单位代谢的维生素（ ）",
+      "options": [
+        "维生素B12和叶酸",
+        "维生素B12和四氢叶酸",
+        "叶酸和泛酸",
+        "维生素B6和四氢叶酸"
+      ],
+      "answer": "A",
+      "explanation": "叶酸和维生素B₁₂参与一碳单位代谢；叶酸缺乏影响一碳单位转移，B₁₂缺乏使叶酸不能再生，二者均可致巨幼贫。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch9q8": {
+      "id": "ch9q8",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 8,
+      "stem": "以下不能生产一碳单位的氨基酸（ ）",
+      "options": [
+        "色氨酸",
+        "甘氨酸",
+        "谷氨酸",
+        "丝氨酸"
+      ],
+      "answer": "C",
+      "explanation": "谷氨酸不能直接提供一碳单位；一碳单位主要来自丝氨酸、甘氨酸、组氨酸和色氨酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "C"
+    },
+    "ch9q9": {
+      "id": "ch9q9",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 9,
+      "stem": "血氨的主要来源是（ ）",
+      "options": [
+        "氨基酸脱氨基作用",
+        "肾脏中谷氨酰胺分解",
+        "蛋白质腐败作用",
+        "体内胺类代谢"
+      ],
+      "answer": "A",
+      "explanation": "血氨的主要来源是氨基酸脱氨基作用，其次是肠道吸收的氨等。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": "A"
+    },
+    "ch9q10": {
+      "id": "ch9q10",
+      "chapterId": "ch9",
+      "chapterLabel": "第九章",
+      "chapterTitle": "氨基酸代谢",
+      "chapterShort": "氨基酸",
+      "num": 10,
+      "stem": "心肌中氨基酸主要脱氨的主要方式（ ）",
+      "options": [
+        "鸟氨酸循环",
+        "嘌呤核苷酸循环",
+        "氧化脱氨作用",
+        "转氨基作用"
+      ],
+      "answer": "B",
+      "explanation": "心肌中谷氨酸脱氢酶活性低，主要通过嘌呤核苷酸循环脱去氨基。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": "B"
+    },
+    "ch10q1": {
+      "id": "ch10q1",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 1,
+      "stem": "生成脱氧核苷酸时，核糖转变为脱氧核糖发生在（ ）",
+      "options": [
+        "1-焦磷酸-5-磷酸核糖水平",
+        "三磷酸核苷水平",
+        "一磷酸核苷水平",
+        "二磷酸核苷水平"
+      ],
+      "answer": "D",
+      "explanation": "核糖核苷酸还原酶在二磷酸核苷（NDP）水平将核糖的2′-OH还原为脱氧核糖，生成dNDP。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q2": {
+      "id": "ch10q2",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 2,
+      "stem": "合成嘌呤和嘧啶核苷酸所需要的5-磷酸核糖来自（ ）",
+      "options": [
+        "糖的有氧氧化",
+        "糖酵解",
+        "磷酸戊糖途径",
+        "从头合成途径"
+      ],
+      "answer": "C",
+      "explanation": "5-磷酸核糖由磷酸戊糖途径提供，是嘌呤、嘧啶合成的共同原料。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q3": {
+      "id": "ch10q3",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 3,
+      "stem": "合成嘧啶和嘌呤环的共同原料是（ ）",
+      "options": [
+        "一碳单位",
+        "甘氨酸",
+        "天冬氨酸",
+        "谷氨酸"
+      ],
+      "answer": "C",
+      "explanation": "嘌呤环和嘧啶环的合成都需要天冬氨酸提供氮原子；嘌呤还需要甘氨酸、谷氨酰胺、CO₂、一碳单位。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q4": {
+      "id": "ch10q4",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 4,
+      "stem": "临床常用别嘌呤醇治疗痛风症，主要通过抑制下列酶活性而减少尿酸的生成（ ）",
+      "options": [
+        "磷酸酶",
+        "转氨酶",
+        "黄嘌呤氧化酶",
+        "合成酶"
+      ],
+      "answer": "C",
+      "explanation": "别嘌呤醇是黄嘌呤氧化酶抑制剂，减少次黄嘌呤、黄嘌呤向尿酸转化，用于治疗痛风。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q5": {
+      "id": "ch10q5",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 5,
+      "stem": "嘌呤分解代谢的最终产物是（ ）",
+      "options": [
+        "β-丙氨酸",
+        "尿酸",
+        "肌酸",
+        "尿素"
+      ],
+      "answer": "B",
+      "explanation": "嘌呤核苷酸分解的最终产物是尿酸；嘧啶分解产物为β-丙氨酸/β-氨基异丁酸、CO₂和NH₃。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q6": {
+      "id": "ch10q6",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 6,
+      "stem": "嘧啶核苷酸从头合成途径先合成（ ）",
+      "options": [
+        "UMP",
+        "UDP",
+        "TMP",
+        "CMP"
+      ],
+      "answer": "A",
+      "explanation": "嘧啶核苷酸从头合成先合成尿苷酸（UMP），再转化为UDP、UTP、CTP和dTMP。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q7": {
+      "id": "ch10q7",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 7,
+      "stem": "﻿体内生成dTMP的直接前体是（ ）",
+      "options": [
+        "dUDP",
+        "TMP",
+        "dCMP",
+        "dUMP"
+      ],
+      "answer": "D",
+      "explanation": "dTMP的直接前体是dUMP，由胸苷酸合酶催化dUMP甲基化生成dTMP。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q8": {
+      "id": "ch10q8",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 8,
+      "stem": "嘌呤核苷酸补救合成的主要器官是（ ）",
+      "options": [
+        "肾脏",
+        "小肠粘膜",
+        "脑",
+        "肝脏"
+      ],
+      "answer": "C",
+      "explanation": "脑、骨髓等组织从头合成嘌呤能力低，主要依赖补救合成；本题选项中以脑最符合。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q9": {
+      "id": "ch10q9",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 9,
+      "stem": "在体内能分解为β-氨基异丁酸的核苷酸是（ ）",
+      "options": [
+        "AMP",
+        "TMP",
+        "CMP",
+        "UMP"
+      ],
+      "answer": "B",
+      "explanation": "胸腺嘧啶（来自dTMP）分解生成β-氨基异丁酸；尿嘧啶/胞嘧啶分解生成β-丙氨酸。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch10q10": {
+      "id": "ch10q10",
+      "chapterId": "ch10",
+      "chapterLabel": "第十章",
+      "chapterTitle": "核苷酸代谢",
+      "chapterShort": "核苷酸",
+      "num": 10,
+      "stem": "合成嘌呤环的氨基酸为（ ）",
+      "options": [
+        "蛋氨酸、天冬酰胺、谷氨酸",
+        "甘氨酸、天冬氨酸、谷氨酰胺",
+        "甘氨酸、天冬氨酸、谷氨酸",
+        "甘氨酸、天冬酰胺、谷氨酰胺"
+      ],
+      "answer": "B",
+      "explanation": "嘌呤环的氨基酸前体是甘氨酸、天冬氨酸和谷氨酰胺，另外还需CO₂和一碳单位。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q1": {
+      "id": "ch11q1",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 1,
+      "stem": "冈崎片段是指（ ）",
+      "options": [
+        "DNA模板上的DNA片段",
+        "引物酶催化合成的RNA片段",
+        "前导链上合成的DNA片段",
+        "随从链上合成的DNA片段"
+      ],
+      "answer": "D",
+      "explanation": "冈崎片段是随从链（滞后链）上不连续合成的DNA片段，之后由DNA连接酶连接。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q2": {
+      "id": "ch11q2",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 2,
+      "stem": "如果子代DNA分子中新合成的链为5′ACGTACG3′,其模板链序列是（ ）",
+      "options": [
+        "3′-TGCATGC-5′",
+        "3′-ACGTACG-5′",
+        "5′-CGTACGT-3′",
+        "5′-UGCAUGC-3′"
+      ],
+      "answer": "A",
+      "explanation": "子链5′-ACGTACG-3′与模板链反向平行互补，模板为3′-TGCATGC-5′。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q3": {
+      "id": "ch11q3",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 3,
+      "stem": "紫外下对DNA的损伤主要是（ ）",
+      "options": [
+        "形成嘧啶二聚体",
+        "引起碱基置换",
+        "发生碱基插入",
+        "导致碱基缺失"
+      ],
+      "answer": "A",
+      "explanation": "紫外线主要引起相邻嘧啶形成嘧啶二聚体（如T-T），造成复制障碍。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q4": {
+      "id": "ch11q4",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 4,
+      "stem": "下列有关大肠杆菌DNA聚合酶Ⅰ的描述不正确的是（ ）",
+      "options": [
+        "具有5′→3′核酸外切酶活力",
+        "能够切掉RNA引物，并填补其留下的空隙",
+        "具有3′→5′核酸外切酶活力",
+        "是唯一参与大肠杆菌DNA复制的聚合酶"
+      ],
+      "answer": "D",
+      "explanation": "大肠杆菌DNA聚合酶Ⅰ参与引物切除和缺口填补，但复制的主要聚合酶是DNA聚合酶Ⅲ；D项错误。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q5": {
+      "id": "ch11q5",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 5,
+      "stem": "DNA复制时，子链的合成方向是（ ）",
+      "options": [
+        "方向随机",
+        "两条均为5′→3′",
+        "一条链5′→3′，另一条3′→5′",
+        "两条均为3′→5′"
+      ],
+      "answer": "B",
+      "explanation": "DNA复制的两条子链均按5′→3′方向合成，一条连续，一条不连续。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q6": {
+      "id": "ch11q6",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 6,
+      "stem": "DNA拓扑异构酶的作用是（ ）",
+      "options": [
+        "消除DNA解链过程中产生的正超螺旋",
+        "解开DNA双螺旋，便于复制",
+        "辨认复制起始点",
+        "把DNA异构为RNA作为引物"
+      ],
+      "answer": "A",
+      "explanation": "DNA拓扑异构酶消除复制解链产生的正超螺旋/超螺旋张力，保证复制叉前进。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q7": {
+      "id": "ch11q7",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 7,
+      "stem": "DNA连接酶的作用是（ ）",
+      "options": [
+        "合成RNA引物",
+        "将双螺旋解链",
+        "连接DNA双链中的单链切口",
+        "催化DNA合成"
+      ],
+      "answer": "C",
+      "explanation": "DNA连接酶催化相邻DNA片段的3′-OH与5′-磷酸形成磷酸二酯键，连接单链切口。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q8": {
+      "id": "ch11q8",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 8,
+      "stem": "冈崎片段产生的原因是（ ）",
+      "options": [
+        "复制中DNA有缠绕打结现象",
+        "复制延长与解链方向不同",
+        "复制速度太快",
+        "复制速度太慢"
+      ],
+      "answer": "B",
+      "explanation": "随从链合成方向与解链方向相反，只能分段合成，产生冈崎片段。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q9": {
+      "id": "ch11q9",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 9,
+      "stem": "基因表达是指（ ）",
+      "options": [
+        "复制+转录",
+        "转录+转录后加工",
+        "转录+翻译",
+        "复制+转录+翻译"
+      ],
+      "answer": "C",
+      "explanation": "基因表达是基因转录生成RNA并翻译为蛋白质的过程（部分RNA基因只转录不翻译）。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch11q10": {
+      "id": "ch11q10",
+      "chapterId": "ch11",
+      "chapterLabel": "第十一章",
+      "chapterTitle": "DNA的生物合成",
+      "chapterShort": "DNA合成",
+      "num": 10,
+      "stem": "与DNA修复过程缺陷有关的疾病是（ ）",
+      "options": [
+        "着色性干皮病",
+        "黄疸",
+        "痛风",
+        "黄嘌呤尿症"
+      ],
+      "answer": "A",
+      "explanation": "着色性干皮病由核苷酸切除修复缺陷引起，紫外线损伤不能修复，易发生皮肤癌。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q1": {
+      "id": "ch12q1",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 1,
+      "stem": "mRNA转录后的加工不包括（ ）",
+      "options": [
+        "3′端加CCA-OH",
+        "3′端加Poly(A)尾",
+        "核苷甲基化反应",
+        "5′端加7-甲基鸟嘌吟核苷三磷酸"
+      ],
+      "answer": "A",
+      "explanation": "mRNA加工包括5′加帽、3′加Poly(A)尾、剪接和碱基修饰；3′加CCA-OH是tRNA的加工，不属于mRNA加工。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q2": {
+      "id": "ch12q2",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 2,
+      "stem": "真核生物RNA聚合酶Ⅱ在核内转录的产物是（ ）",
+      "options": [
+        "U6 snRNA前体、5S rRNA前体",
+        "hnRNA",
+        "5.8S、28S rRNA前体",
+        "线粒体RNA"
+      ],
+      "answer": "B",
+      "explanation": "真核RNA聚合酶Ⅱ在核内转录生成hnRNA（mRNA前体），再加工为成熟mRNA。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q3": {
+      "id": "ch12q3",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 3,
+      "stem": "催化真核生物mRNA生物合成的RNA聚合酶II对α-鹅膏蕈碱的反应为（ ）",
+      "options": [
+        "低度敏感",
+        "不敏感",
+        "高度敏感",
+        "敏感"
+      ],
+      "answer": "C",
+      "explanation": "真核RNA聚合酶Ⅱ对α-鹅膏蕈碱高度敏感；RNA聚合酶Ⅰ不敏感。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q4": {
+      "id": "ch12q4",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 4,
+      "stem": "原核生物中的RNA聚合酶在整个RNA合成过程中核心酶与σ因子的关系是（ ）",
+      "options": [
+        "始终分离",
+        "先结合后分离",
+        "先分离后结合",
+        "始终结合"
+      ],
+      "answer": "B",
+      "explanation": "σ因子参与启动子识别；转录起始完成后与核心酶分离，核心酶继续延长。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q5": {
+      "id": "ch12q5",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 5,
+      "stem": "一转录产物为5′-GGAACGU-3′，其模板是（ ）",
+      "options": [
+        "5′-ACGUUCC-3′",
+        "5′-CCUUGCA-3′",
+        "5′-ACGTTCC-3′",
+        "5′-CCTTGCA-3′"
+      ],
+      "answer": "C",
+      "explanation": "产物5′-GGAACGU-3′与模板反向平行互补；模板3′-CCTTGCA-5′，写成5′→3′为5′-ACGTTCC-3′，选C。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q6": {
+      "id": "ch12q6",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 6,
+      "stem": "ρ因子的功能是（ ）",
+      "options": [
+        "参与转录的启动过程",
+        "参与转录的延伸过程",
+        "参与转录的终止过程",
+        "对错配的核苷酸有效读作用"
+      ],
+      "answer": "C",
+      "explanation": "ρ因子参与依赖ρ因子的转录终止；σ因子参与起始。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q7": {
+      "id": "ch12q7",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 7,
+      "stem": "下列关于σ因子的叙述正确的是（ ）",
+      "options": [
+        "催化RNA链的双向聚合反应",
+        "参与识别DNA模板上的终止信号",
+        "参与识别DNA模板上转录RNA的特殊起始点",
+        "是一种小分子的有机化合物"
+      ],
+      "answer": "C",
+      "explanation": "σ因子识别启动子，帮助RNA聚合酶定位转录起始位点。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q8": {
+      "id": "ch12q8",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 8,
+      "stem": "转录需要的原料是（ ）",
+      "options": [
+        "四种dNTP",
+        "四种NMP",
+        "四种NTP",
+        "四种NDP"
+      ],
+      "answer": "C",
+      "explanation": "RNA合成以四种NTP（ATP、UTP、CTP、GTP）为原料；dNTP用于DNA合成。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q9": {
+      "id": "ch12q9",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 9,
+      "stem": "下列关于启动子的描绘哪一项是正确的？（ ）",
+      "options": [
+        "调节基因结合的部位",
+        "RNA聚合酶最初与DNA结合的那段DNA顺序",
+        "mRNA开始被翻译的那段DNA顺序",
+        "开始转录生成mRNA的那段DNA顺序"
+      ],
+      "answer": "B",
+      "explanation": "启动子是RNA聚合酶识别并结合的DNA序列，决定转录起始位点。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch12q10": {
+      "id": "ch12q10",
+      "chapterId": "ch12",
+      "chapterLabel": "第十二章",
+      "chapterTitle": "RNA的生物合成",
+      "chapterShort": "RNA合成",
+      "num": 10,
+      "stem": "原核生物mRNA转录常是（ ）",
+      "options": [
+        "多顺反子",
+        "多顺反子和单顺反子",
+        "单顺反子",
+        "单顺反子或多顺反子"
+      ],
+      "answer": "A",
+      "explanation": "原核生物mRNA常为多顺反子，可同时编码多种蛋白质；真核mRNA多为单顺反子。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q1": {
+      "id": "ch13q1",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 1,
+      "stem": "肽链延长所需的转肽酶位于（ ）",
+      "options": [
+        "细胞浆",
+        "线粒体",
+        "核糖体小亚基",
+        "核糖体大亚基"
+      ],
+      "answer": "D",
+      "explanation": "肽酰转移酶位于核糖体大亚基的肽酰转移酶中心，催化肽键形成。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q2": {
+      "id": "ch13q2",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 2,
+      "stem": "蛋白质生物合成部位可以在（ ）",
+      "options": [
+        "细胞核内",
+        "线粒体膜",
+        "滑面内质网",
+        "粗面内质网"
+      ],
+      "answer": "D",
+      "explanation": "粗面内质网膜上有核糖体，可进行分泌蛋白/膜蛋白的翻译；滑面内质网无核糖体，不合成蛋白质。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q3": {
+      "id": "ch13q3",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 3,
+      "stem": "下列关于氨基酸密码的描述哪一项是错误的（ ）",
+      "options": [
+        "密码阅读有方向性，5′端起始，3′端终止",
+        "密码有种属特异性",
+        "一种氨基酸可有一组以上的密码",
+        "一组密码只代表一种氨基酸"
+      ],
+      "answer": "B",
+      "explanation": "遗传密码具有通用性，基本无种属特异性；密码子简并性、连续性和方向性等。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q4": {
+      "id": "ch13q4",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 4,
+      "stem": "蛋白质合成时能使多肽链从核糖体上释出的物质为（ ）",
+      "options": [
+        "核糖体解聚",
+        "终止密码子",
+        "释放因子",
+        "转肽酶"
+      ],
+      "answer": "C",
+      "explanation": "释放因子识别终止密码子，促使肽链释放、核糖体解聚。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q5": {
+      "id": "ch13q5",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 5,
+      "stem": "原核生物蛋白质翻译过程中，翻译起始复合物的组成是（ ）",
+      "options": [
+        "翻译起始因子+核糖体",
+        "核糖体+蛋氨酰-tRNA+mRNA",
+        "DNA模板+RNA+RNA聚合酶",
+        "核糖体+起始-tRNA"
+      ],
+      "answer": "B",
+      "explanation": "原核翻译起始复合物含核糖体、mRNA和甲酰甲硫氨酰-tRNA（起始tRNA）等；B项是最接近的组成描述。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null,
+      "flag": "严格表述应为“甲酰甲硫氨酰-tRNA（fMet-tRNA）”。"
+    },
+    "ch13q6": {
+      "id": "ch13q6",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 6,
+      "stem": "在蛋白质合成中不消耗高能磷酸键的步骤是（ ）",
+      "options": [
+        "移位",
+        "氨基酸-tRNA进位",
+        "转肽",
+        "氨基酸活化"
+      ],
+      "answer": "C",
+      "explanation": "转肽反应形成肽键，所需能量来自氨基酰-tRNA的活化，不直接消耗ATP/GTP；移位和进位均消耗GTP。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q7": {
+      "id": "ch13q7",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 7,
+      "stem": "翻译过程中的“进位”（ ）",
+      "options": [
+        "也称为转位",
+        "需要EF-G的协助，是消耗能量的步骤",
+        "是指相应氨基酰-tRNA进入氨酰位",
+        "是指翻译起始复合物的生成"
+      ],
+      "answer": "C",
+      "explanation": "进位是氨基酰-tRNA进入核糖体的A位（氨酰位），由EF-Tu/GTP协助；转位是核糖体沿mRNA移动。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q8": {
+      "id": "ch13q8",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 8,
+      "stem": "蛋白质生物合成的方向是（ ）",
+      "options": [
+        "从N端、C端同时进行",
+        "从C→N端",
+        "从N→C端",
+        "定点双向进行"
+      ],
+      "answer": "C",
+      "explanation": "肽链从N端向C端合成，核糖体沿mRNA按5′→3′方向移动。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q9": {
+      "id": "ch13q9",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 9,
+      "stem": "蛋白质合成所需能量来自（ ）",
+      "options": [
+        "ATP、GTP",
+        "GTP",
+        "ATP",
+        "CTP、ATP"
+      ],
+      "answer": "A",
+      "explanation": "蛋白质合成中，氨基酸活化消耗ATP，进位、转位等消耗GTP，故能量来自ATP和GTP。",
+      "hot": false,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    },
+    "ch13q10": {
+      "id": "ch13q10",
+      "chapterId": "ch13",
+      "chapterLabel": "第十三章",
+      "chapterTitle": "蛋白质的生物合成",
+      "chapterShort": "蛋白质合成",
+      "num": 10,
+      "stem": "氯霉素可抑制原核生物的蛋白质合成，其原因是（ ）",
+      "options": [
+        "与核糖体大亚基结合，抑制转肽酶活性",
+        "阻碍氨基酰tRNA与核糖体小亚基的结合",
+        "活化核酸内切酸，降解tRNA",
+        "特异性抑制肽链延长因子的活性"
+      ],
+      "answer": "A",
+      "explanation": "氯霉素与细菌核糖体大亚基结合，抑制肽酰转移酶活性/转肽反应；对人体核糖体影响较小。",
+      "hot": true,
+      "source": "学习通原题",
+      "sourceAnswer": null
+    }
+  },
+  "multi": [
+    {
+      "id": "m1",
+      "topicId": "t1",
+      "topic": "蛋白质 α-螺旋",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "下列关于蛋白质 α-螺旋结构的叙述，正确的有（ ）",
+      "options": [
+        "通常为右手螺旋",
+        "每圈含3.6个氨基酸残基",
+        "螺距为0.54 nm",
+        "氢键形成于第n个残基的C=O与第n+4个残基的N-H之间",
+        "氨基酸侧链伸向螺旋内侧"
+      ],
+      "answer": "ABCD",
+      "explanation": "α-螺旋通常为右手螺旋，每圈3.6个残基、螺距0.54 nm；氢键在n与n+4之间形成，基本平行于螺旋轴。侧链伸向螺旋外侧，故E错。",
+      "hot": true
+    },
+    {
+      "id": "m2",
+      "topicId": "t2",
+      "topic": "tRNA 的结构与功能",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于 tRNA 的结构与功能，下列叙述正确的有（ ）",
+      "options": [
+        "二级结构呈三叶草形",
+        "三级结构呈倒L形",
+        "3′端CCA是氨基酸结合部位",
+        "反密码子环用于识别mRNA上的密码子",
+        "只含A、U、C、G四种碱基"
+      ],
+      "answer": "ABCD",
+      "explanation": "tRNA二级结构为三叶草形，三级结构为倒L形；3′端CCA结合氨基酸，反密码子环识别密码子。tRNA含较多稀有/修饰碱基，E错。",
+      "hot": true
+    },
+    {
+      "id": "m3",
+      "topicId": "t3",
+      "topic": "三羧酸循环",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "下列关于三羧酸循环的叙述，正确的有（ ）",
+      "options": [
+        "真核细胞主要在线粒体基质进行",
+        "琥珀酸脱氢酶位于线粒体内膜",
+        "每轮产生3 NADH、1 FADH₂、1 GTP和2 CO₂",
+        "循环本身直接消耗O₂",
+        "柠檬酸合酶、异柠檬酸脱氢酶和α-酮戊二酸脱氢酶复合体是关键酶"
+      ],
+      "answer": "ABCE",
+      "explanation": "TCA循环本身不直接消耗O₂，O₂是在呼吸链末端接受电子并生成水；NADH/FADH₂经氧化磷酸化再生NAD⁺/FAD。故D错。",
+      "hot": true
+    },
+    {
+      "id": "m4",
+      "topicId": "t4",
+      "topic": "脂肪酸 β-氧化",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "下列关于脂肪酸 β-氧化的叙述，正确的有（ ）",
+      "options": [
+        "主要在线粒体基质中进行",
+        "长链脂酰CoA需经肉碱穿梭进入线粒体",
+        "每轮循环使脂肪酸链缩短2个碳",
+        "第一步脱氢由FAD接受氢",
+        "丙二酰CoA激活CPT-Ⅰ，促进β-氧化"
+      ],
+      "answer": "ABCD",
+      "explanation": "丙二酰CoA抑制CPT-Ⅰ，阻止脂酰CoA进入线粒体，从而抑制β-氧化，E错。β-氧化四步为脱氢、加水、再脱氢、硫解。",
+      "hot": true
+    },
+    {
+      "id": "m5",
+      "topicId": "t5",
+      "topic": "真核生物 mRNA 加工",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于真核生物mRNA转录后加工，下列叙述正确的有（ ）",
+      "options": [
+        "5′端加上7-甲基鸟苷帽",
+        "3′端加上Poly(A)尾",
+        "剪接去除内含子、连接外显子",
+        "可变剪接可产生不同的mRNA和蛋白质",
+        "原核mRNA也进行典型的加帽、加尾和剪接"
+      ],
+      "answer": "ABCD",
+      "explanation": "加帽、加尾和剪接是真核mRNA加工的典型事件；原核mRNA通常不进行这类加工，E错。",
+      "hot": true
+    },
+    {
+      "id": "m6",
+      "topicId": "t6",
+      "topic": "蛋白质变性",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于蛋白质变性，下列叙述正确的有（ ）",
+      "options": [
+        "空间结构改变，生物学活性降低或丧失",
+        "通常不破坏一级结构",
+        "变性一定伴随沉淀",
+        "变性因素去除后，部分蛋白质可以复性",
+        "变性后更容易被蛋白酶水解"
+      ],
+      "answer": "ABDE",
+      "explanation": "变性主要破坏空间结构而保留一级结构；活性丧失、易被蛋白酶水解，部分可复性。变性与沉淀不是同一概念，变性不一定沉淀，C错。",
+      "hot": true
+    },
+    {
+      "id": "m7",
+      "topicId": "t7",
+      "topic": "DNA 双螺旋结构",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于B型DNA双螺旋结构，下列叙述正确的有（ ）",
+      "options": [
+        "两条链反向平行",
+        "通常为右手双螺旋",
+        "每圈约10对碱基，螺距3.4 nm",
+        "A-T之间2个氢键，G-C之间3个氢键",
+        "磷酸和脱氧核糖骨架位于双螺旋内侧"
+      ],
+      "answer": "ABCD",
+      "explanation": "DNA两条链反向平行，形成右手双螺旋；碱基配对A-T（2氢键）、G-C（3氢键）。磷酸-脱氧核糖骨架在外侧，碱基在内侧，E错。",
+      "hot": true
+    },
+    {
+      "id": "m8",
+      "topicId": "t8",
+      "topic": "糖酵解",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于糖酵解，下列叙述正确的有（ ）",
+      "options": [
+        "在细胞质中进行",
+        "净生成2 ATP、2 NADH和2丙酮酸",
+        "PFK-1是重要的限速酶",
+        "糖酵解直接消耗O₂",
+        "无氧时丙酮酸可生成乳酸，使NADH再氧化"
+      ],
+      "answer": "ABCE",
+      "explanation": "糖酵解在细胞质中进行，不直接需要O₂；净生成2 ATP、2 NADH、2丙酮酸。无氧时乳酸脱氢酶使丙酮酸还原为乳酸，同时再生NAD⁺。D错。",
+      "hot": true
+    },
+    {
+      "id": "m9",
+      "topicId": "t9",
+      "topic": "酮体",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于酮体的生成与利用，下列叙述正确的有（ ）",
+      "options": [
+        "包括乙酰乙酸、β-羟丁酸和丙酮",
+        "主要在肝细胞线粒体合成",
+        "心肌、骨骼肌和长期饥饿时的脑组织可利用酮体",
+        "肝细胞富含琥珀酰CoA转硫酶，能大量利用酮体",
+        "长期饥饿时酮体生成增加"
+      ],
+      "answer": "ABCE",
+      "explanation": "肝脏缺乏琥珀酰CoA转硫酶，不能大量利用酮体；酮体在肝内合成、肝外利用。因此D错。",
+      "hot": true
+    },
+    {
+      "id": "m10",
+      "topicId": "t10",
+      "topic": "原核生物转录",
+      "type": "multi",
+      "source": "提纲改编",
+      "stem": "关于原核生物转录，下列叙述正确的有（ ）",
+      "options": [
+        "σ因子参与识别启动子",
+        "-10区又称Pribnow盒，-35区也是启动子元件",
+        "RNA按5′→3′方向合成",
+        "转录与翻译可以偶联",
+        "ρ因子参与转录起始"
+      ],
+      "answer": "ABCD",
+      "explanation": "σ因子识别启动子并参与起始；ρ因子参与依赖ρ因子的转录终止，不参与起始，E错。",
+      "hot": true
+    }
+  ],
+  "judgments": [
+    {
+      "id": "j1",
+      "type": "judgment",
+      "topic": "β-氧化",
+      "source": "提纲改编",
+      "stem": "脂肪酸β-氧化的四步顺序为脱氢、加水、再脱氢、硫解。",
+      "answer": true,
+      "explanation": "正确。这是β-氧化每一轮的四个连续步骤；脱氢以FAD为受氢体，加水、再脱氢以NAD⁺为受氢体，最后硫解。"
+    },
+    {
+      "id": "j2",
+      "type": "judgment",
+      "topic": "核苷酸代谢",
+      "source": "提纲改编",
+      "stem": "体内所有脱氧核苷酸都由核糖核苷酸还原酶在二磷酸核苷水平还原生成，dTMP也不例外。",
+      "answer": false,
+      "explanation": "错误。dTMP是例外：它由dUMP经胸苷酸合酶甲基化生成，不是由核糖核苷酸还原酶直接还原。"
+    },
+    {
+      "id": "j3",
+      "type": "judgment",
+      "topic": "维生素与辅酶",
+      "source": "提纲改编",
+      "stem": "辅酶A、NAD⁺、NADP⁺和FAD中都含有AMP结构。",
+      "answer": true,
+      "explanation": "正确。这四种辅酶都含腺苷酸（AMP）部分；FAD还含核黄素磷酸，NAD⁺/NADP⁺含烟酰胺单核苷酸。"
+    },
+    {
+      "id": "j4",
+      "type": "judgment",
+      "topic": "酶",
+      "source": "提纲改编",
+      "stem": "Km是酶的特征性常数，只与酶浓度有关，与底物种类无关。",
+      "answer": false,
+      "explanation": "错误。Km与酶浓度无关，但对特定酶—底物对而言是特征常数，可受底物种类、温度、pH、离子强度等影响。"
+    },
+    {
+      "id": "j5",
+      "type": "judgment",
+      "topic": "酶",
+      "source": "提纲改编",
+      "stem": "竞争性抑制使表观Km增大、Vmax不变，增加底物浓度可以减轻抑制。",
+      "answer": true,
+      "explanation": "正确。竞争性抑制剂与底物争夺同一活性中心，Km表观增大而Vmax不变；提高[S]可使抑制减轻。"
+    },
+    {
+      "id": "j6",
+      "type": "judgment",
+      "topic": "蛋白质结构",
+      "source": "提纲改编",
+      "stem": "维持蛋白质二级结构稳定的主要化学键是氢键。",
+      "answer": true,
+      "explanation": "正确。α-螺旋、β-折叠等二级结构主要由主链之间的氢键维持；侧链间的疏水作用、离子键等也参与整体构象稳定。"
+    },
+    {
+      "id": "j7",
+      "type": "judgment",
+      "topic": "生物氧化",
+      "source": "提纲改编",
+      "stem": "胞质中生成的NADH可直接穿过线粒体内膜进入呼吸链。",
+      "answer": false,
+      "explanation": "错误。NADH不能直接透过线粒体内膜，需经苹果酸-天冬氨酸穿梭或甘油-3-磷酸穿梭将还原当量转入线粒体。"
+    },
+    {
+      "id": "j8",
+      "type": "judgment",
+      "topic": "酶",
+      "source": "提纲改编",
+      "stem": "结合酶中，酶蛋白主要决定反应特异性，辅助因子直接参与电子、原子或基团传递。",
+      "answer": true,
+      "explanation": "正确。全酶=酶蛋白+辅助因子；酶蛋白决定底物和反应特异性，辅酶/辅基常参与催化基团传递。"
+    },
+    {
+      "id": "j9",
+      "type": "judgment",
+      "topic": "氨基酸代谢",
+      "source": "提纲改编",
+      "stem": "氨在血液中主要以尿素的形式运输。",
+      "answer": false,
+      "explanation": "错误。氨在血液中主要以丙氨酸和谷氨酰胺两种形式运输；尿素是体内的解毒排泄形式，不是主要运输形式。"
+    },
+    {
+      "id": "j10",
+      "type": "judgment",
+      "topic": "转录",
+      "source": "提纲改编",
+      "stem": "对某个特定基因而言，DNA的两条链可以同时作为转录模板。",
+      "answer": false,
+      "explanation": "错误。对某一基因而言只有一条链作为模板（模板链/反义链），另一条是编码链；但不同基因可使用不同链作为模板。"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "gp1",
+      "title": "酶与蛋白质",
+      "subtitle": "结构、Km与酶活性调节",
+      "items": [
+        {
+          "n": "06",
+          "text": "米氏常数 Km 是酶的特征性常数，与酶的浓度无关，只取决于酶的结构、底物种类及温度、pH 等反应条件。"
+        },
+        {
+          "n": "07",
+          "text": "竞争性抑制中，表观 Km 增大（酶对底物的表观亲和力下降），Vmax 不变；增加底物浓度可减轻抑制。"
+        },
+        {
+          "n": "09",
+          "text": "维持蛋白质二级结构稳定的主要化学键是氢键。"
+        },
+        {
+          "n": "12",
+          "text": "变性后的蛋白质在适宜条件下部分可复性；若变性程度较轻、一级结构未破坏，可能恢复天然构象与活性，但多数蛋白质变性不可逆。"
+        },
+        {
+          "n": "13",
+          "text": "结合酶（全酶）= 酶蛋白 + 辅助因子（辅酶或辅基）；辅酶/辅基常参与活性中心组成并直接参与催化，酶蛋白主要决定反应特异性。"
+        },
+        {
+          "n": "14",
+          "text": "酶活性中心内的必需基团按功能分为结合基团和催化基团。"
+        },
+        {
+          "n": "22",
+          "text": "酶的共价修饰调节（最常见如磷酸化与去磷酸化）一般是可逆的，通过修饰基团的加入或去除来切换酶活性。"
+        }
+      ]
+    },
+    {
+      "id": "gp2",
+      "title": "糖代谢与能量",
+      "subtitle": "糖原、穿梭系统与氧化磷酸化",
+      "items": [
+        {
+          "n": "10",
+          "text": "糖原为多聚葡萄糖，是体内糖的储存形式，主要储存于肝和肌肉。"
+        },
+        {
+          "n": "11",
+          "text": "胞质中生成的 NADH 不能直接透过线粒体内膜，需经苹果酸-天冬氨酸穿梭或甘油-3-磷酸穿梭将还原当量转入线粒体，再经呼吸链氧化。"
+        },
+        {
+          "n": "19",
+          "text": "三羧酸循环提供的 ATP 主要通过氧化磷酸化方式形成。"
+        },
+        {
+          "n": "21",
+          "text": "葡萄糖不能直接作为多糖合成的前体，需先活化为糖核苷酸（如 UDP-葡萄糖）后才能作为糖基供体参与糖原合成。"
+        }
+      ]
+    },
+    {
+      "id": "gp3",
+      "title": "脂质代谢",
+      "subtitle": "β-氧化、磷脂、脂蛋白与酮体",
+      "items": [
+        {
+          "n": "01",
+          "text": "每一轮脂肪酸 β-氧化包括四步连续反应：脱氢、加水、再脱氢、硫解。"
+        },
+        {
+          "n": "05",
+          "text": "体内含量最丰富的磷脂是磷脂酰胆碱（卵磷脂）。"
+        },
+        {
+          "n": "08",
+          "text": "高密度脂蛋白（HDL）具有清除胆固醇的作用（逆向转运胆固醇回肝代谢排泄）；低密度脂蛋白（LDL）主要负责把肝内源性胆固醇运送到外周组织，LDL 升高易致动脉粥样硬化。"
+        },
+        {
+          "n": "15",
+          "text": "酮体是一类物质的总称，包括乙酰乙酸、β-羟丁酸和丙酮。"
+        },
+        {
+          "n": "20",
+          "text": "脂肪酸的 β-氧化需要先活化形成脂酰 CoA。"
+        }
+      ]
+    },
+    {
+      "id": "gp4",
+      "title": "氨基酸与核苷酸",
+      "subtitle": "脱氧核苷酸、辅酶与氨的运输",
+      "items": [
+        {
+          "n": "02",
+          "text": "脱氧核苷酸由核糖核苷酸还原酶催化，在二磷酸核苷水平直接还原而成，但 dTMP 除外。"
+        },
+        {
+          "n": "03",
+          "text": "B族维生素构成的辅酶中，辅酶A、NAD⁺、NADP⁺和FAD均含有AMP结构。"
+        },
+        {
+          "n": "16",
+          "text": "氨在体内以丙氨酸和谷氨酰胺两种形式进行运输。"
+        },
+        {
+          "n": "25",
+          "text": "体内核苷酸主要来源于自身从头合成（以氨基酸、磷酸核糖、CO₂、一碳单位等小分子为原料）；食物中的嘌呤、嘧啶经消化吸收后主要通过补救途径再利用，属次要来源。"
+        }
+      ]
+    },
+    {
+      "id": "gp5",
+      "title": "分子生物学基础",
+      "subtitle": "基因表达、密码子与模板链",
+      "items": [
+        {
+          "n": "04",
+          "text": "基因表达就是基因转录和翻译的过程。"
+        },
+        {
+          "n": "17",
+          "text": "肽链延长每轮包括进位、成肽、转位三个步骤；成肽即形成肽键。"
+        },
+        {
+          "n": "18",
+          "text": "自然界中DNA通常为双链，RNA通常为单链；但存在例外：某些病毒含单链DNA，某些病毒含双链RNA；tRNA、rRNA等RNA分子内部也存在局部双链（茎环）结构。"
+        },
+        {
+          "n": "23",
+          "text": "对某一特定基因而言，双链DNA中只有一条链作为转录模板（模板链/反义链），另一条为编码链；但基因组中不同基因可分别以不同的链作为模板。"
+        },
+        {
+          "n": "24",
+          "text": "密码子（位于mRNA上）由A、U、C、G四种碱基构成；反密码子（位于tRNA上）通常也由A、U、C、G构成，但常含次黄嘌呤（I）等修饰碱基，因此并非绝对只由这四种碱基组成。"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "t1",
+      "no": "01",
+      "title": "蛋白质 α-螺旋",
+      "tag": "结构参数",
+      "summary": "右手螺旋；3.6残基/圈；螺距0.54 nm；n与n+4氢键；侧链朝外。",
+      "points": [
+        "蛋白质二级结构的常见类型，通常为右手螺旋。",
+        "每圈3.6个残基，螺距0.54 nm，每个残基沿轴上升0.15 nm。",
+        "氢键在n与n+4之间形成，基本平行于螺旋轴。",
+        "脯氨酸、甘氨酸、同种电荷侧链和过大侧链会降低稳定性。"
+      ],
+      "multiId": "m1"
+    },
+    {
+      "id": "t2",
+      "no": "02",
+      "title": "tRNA 的结构与功能",
+      "tag": "结构—功能",
+      "summary": "三叶草二级、倒L三级；3′端CCA；反密码子认密码子；氨基酰-tRNA合成酶有底物特异性。",
+      "points": [
+        "稀有碱基多；二级结构三叶草形，三级结构倒L形。",
+        "3′端CCA-OH结合氨基酸；反密码子环识别mRNA密码子。",
+        "D环、TΨC环和可变环参与识别、构象稳定或核糖体结合。",
+        "氨基酰-tRNA合成酶催化氨基酸活化，消耗ATP，具有底物特异性。"
+      ],
+      "multiId": "m2"
+    },
+    {
+      "id": "t3",
+      "no": "03",
+      "title": "三羧酸循环",
+      "tag": "代谢枢纽",
+      "summary": "线粒体基质；3 NADH + 1 FADH₂ + 1 GTP + 2 CO₂；不直接耗氧。",
+      "points": [
+        "乙酰CoA与草酰乙酸缩合成柠檬酸，经循环重新生成草酰乙酸。",
+        "3次生成NADH、1次生成FADH₂（琥珀酸脱氢酶位于内膜）、1次底物水平磷酸化生成GTP、2次脱羧。",
+        "关键酶：柠檬酸合酶、异柠檬酸脱氢酶、α-酮戊二酸脱氢酶复合体。",
+        "循环本身不直接耗氧，但需呼吸链再生NAD⁺和FAD。"
+      ],
+      "multiId": "m3"
+    },
+    {
+      "id": "t4",
+      "no": "04",
+      "title": "脂肪酸 β-氧化",
+      "tag": "反应顺序",
+      "summary": "肉碱穿梭；脱氢—加水—再脱氢—硫解；每轮缩短2碳；软脂酸7轮、106 ATP。",
+      "points": [
+        "主要在线粒体基质；长链脂酰CoA需肉碱穿梭。",
+        "丙二酰CoA抑制CPT-Ⅰ，是脂肪酸合成的“交叉刹车”。",
+        "四步：FAD脱氢、加水、NAD⁺再脱氢、硫解。",
+        "16碳软脂酸：β-氧化7轮，生成8乙酰CoA、7NADH、7FADH₂，净106 ATP（现代算法）。"
+      ],
+      "multiId": "m4"
+    },
+    {
+      "id": "t5",
+      "no": "05",
+      "title": "真核 mRNA 加工",
+      "tag": "RNA加工",
+      "summary": "加5′帽、加3′ Poly(A)尾、剪接；可变剪接；原核通常无此加工。",
+      "points": [
+        "5′端加7-甲基鸟苷帽，保护mRNA并促进翻译起始。",
+        "3′端加Poly(A)尾，提高稳定性并促进运输。",
+        "剪接去除内含子、连接外显子；剪接体参与剪接。",
+        "可变剪接可产生不同的mRNA和蛋白质产物。"
+      ],
+      "multiId": "m5"
+    },
+    {
+      "id": "t6",
+      "no": "06",
+      "title": "蛋白质变性",
+      "tag": "概念辨析",
+      "summary": "空间结构破坏、一级结构通常保留；活性丧失；可复性；不一定沉淀。",
+      "points": [
+        "高温、强酸强碱、重金属、有机溶剂、变性剂等可致变性。",
+        "主要破坏二级、三级结构，四级结构可解离；肽键通常不破坏。",
+        "生物活性丧失、溶解度下降、黏度增加、易被蛋白酶水解。",
+        "变性不一定沉淀；去除变性因素后部分蛋白质可复性。"
+      ],
+      "multiId": "m6"
+    },
+    {
+      "id": "t7",
+      "no": "07",
+      "title": "DNA 双螺旋结构",
+      "tag": "结构参数",
+      "summary": "反向平行右手双螺旋；A-T 2氢键、G-C 3氢键；10 / 3.4 / 0.34 / 2。",
+      "points": [
+        "两条链反向平行，磷酸-脱氧核糖骨架在外侧，碱基在内侧。",
+        "每圈约10对碱基，螺距3.4 nm，相邻碱基对上升0.34 nm，直径2 nm。",
+        "A-T之间2个氢键，G-C之间3个氢键。",
+        "稳定因素：氢键、碱基堆积、疏水作用等。"
+      ],
+      "multiId": "m7"
+    },
+    {
+      "id": "t8",
+      "no": "08",
+      "title": "糖酵解",
+      "tag": "关键酶",
+      "summary": "细胞质；净2 ATP + 2 NADH + 2丙酮酸；PFK-1限速；无氧生成乳酸。",
+      "points": [
+        "细胞质中葡萄糖→丙酮酸；投资阶段消耗2 ATP，产能阶段产生4 ATP和2 NADH。",
+        "三个关键酶：己糖激酶/葡萄糖激酶、PFK-1、丙酮酸激酶。",
+        "PFK-1是重要限速酶；AMP、ADP、果糖-2,6-二磷酸激活，ATP、柠檬酸抑制。",
+        "无氧时乳酸脱氢酶使丙酮酸生成乳酸，同时再生NAD⁺。"
+      ],
+      "multiId": "m8"
+    },
+    {
+      "id": "t9",
+      "no": "09",
+      "title": "酮体",
+      "tag": "器官分工",
+      "summary": "肝线粒体合成、肝外利用；肝缺琥珀酰CoA转硫酶；红细胞不能利用。",
+      "points": [
+        "酮体包括乙酰乙酸、β-羟丁酸和丙酮。",
+        "肝细胞线粒体以乙酰CoA为原料合成酮体。",
+        "心肌、骨骼肌、长期饥饿的脑可利用；肝缺乏琥珀酰CoA转硫酶，不能大量利用；红细胞无线粒体。",
+        "长期饥饿、糖尿病控制不佳等情况酮体生成增加，过多可致酮症。"
+      ],
+      "multiId": "m9"
+    },
+    {
+      "id": "t10",
+      "no": "10",
+      "title": "原核生物转录",
+      "tag": "起始与终止",
+      "summary": "σ因子识别启动子；-10/-35区；RNA 5′→3′；ρ依赖/非依赖终止；转录翻译偶联。",
+      "points": [
+        "RNA聚合酶全酶=核心酶（α₂ββ′ω）+ σ因子。",
+        "σ因子参与启动子识别和转录起始，起始后与核心酶分离。",
+        "RNA按5′→3′合成，模板链按3′→5′读取；RNA序列与编码链基本相同（T→U）。",
+        "终止分ρ依赖和非ρ依赖；原核mRNA常为多顺反子，转录与翻译可偶联。"
+      ],
+      "multiId": "m10"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "α-螺旋每圈残基",
+      "value": "3.6",
+      "unit": "个",
+      "note": "每圈3.6个氨基酸残基"
+    },
+    {
+      "label": "α-螺旋螺距",
+      "value": "0.54",
+      "unit": "nm",
+      "note": "螺距0.54 nm"
+    },
+    {
+      "label": "α-螺旋每残基上升",
+      "value": "0.15",
+      "unit": "nm",
+      "note": "每个残基沿轴上升0.15 nm"
+    },
+    {
+      "label": "DNA每圈碱基对",
+      "value": "10",
+      "unit": "对",
+      "note": "B型DNA约10 bp/圈"
+    },
+    {
+      "label": "DNA螺距",
+      "value": "3.4",
+      "unit": "nm",
+      "note": "螺距3.4 nm"
+    },
+    {
+      "label": "相邻碱基对距离",
+      "value": "0.34",
+      "unit": "nm",
+      "note": "0.34 nm"
+    },
+    {
+      "label": "DNA直径",
+      "value": "2",
+      "unit": "nm",
+      "note": "直径2 nm"
+    },
+    {
+      "label": "A-T氢键",
+      "value": "2",
+      "unit": "个",
+      "note": "A与T之间2个氢键"
+    },
+    {
+      "label": "G-C氢键",
+      "value": "3",
+      "unit": "个",
+      "note": "G与C之间3个氢键"
+    },
+    {
+      "label": "TCA每轮NADH",
+      "value": "3",
+      "unit": "个",
+      "note": "3 NADH"
+    },
+    {
+      "label": "TCA每轮FADH₂",
+      "value": "1",
+      "unit": "个",
+      "note": "1 FADH₂"
+    },
+    {
+      "label": "TCA每轮GTP",
+      "value": "1",
+      "unit": "个",
+      "note": "1 GTP"
+    },
+    {
+      "label": "TCA每轮CO₂",
+      "value": "2",
+      "unit": "个",
+      "note": "2 CO₂"
+    },
+    {
+      "label": "糖酵解净ATP",
+      "value": "2",
+      "unit": "个",
+      "note": "净生成2 ATP"
+    },
+    {
+      "label": "糖酵解净NADH",
+      "value": "2",
+      "unit": "个",
+      "note": "净生成2 NADH"
+    },
+    {
+      "label": "软脂酸β-氧化次数",
+      "value": "7",
+      "unit": "次",
+      "note": "16/2 − 1 = 7轮"
+    },
+    {
+      "label": "软脂酸生成乙酰CoA",
+      "value": "8",
+      "unit": "个",
+      "note": "16/2 = 8个"
+    },
+    {
+      "label": "软脂酸净ATP",
+      "value": "106",
+      "unit": "ATP",
+      "note": "8×10 + 7×2.5 + 7×1.5 − 2"
+    }
+  ],
+  "confusions": [
+    {
+      "group": "结构与分子生物学",
+      "items": [
+        {
+          "topic": "α-螺旋",
+          "fact": "通常为右手螺旋"
+        },
+        {
+          "topic": "α-螺旋氢键",
+          "fact": "n与n+4之间"
+        },
+        {
+          "topic": "tRNA",
+          "fact": "3′端具有CCA"
+        },
+        {
+          "topic": "tRNA三级结构",
+          "fact": "倒L形"
+        },
+        {
+          "topic": "DNA双螺旋",
+          "fact": "两条链反向平行"
+        },
+        {
+          "topic": "A-T配对",
+          "fact": "2个氢键"
+        },
+        {
+          "topic": "G-C配对",
+          "fact": "3个氢键"
+        },
+        {
+          "topic": "蛋白质变性",
+          "fact": "通常不破坏一级结构"
+        },
+        {
+          "topic": "真核mRNA加工",
+          "fact": "加帽、加尾、剪接"
+        },
+        {
+          "topic": "mRNA剪接",
+          "fact": "去除内含子，连接外显子"
+        },
+        {
+          "topic": "原核转录",
+          "fact": "σ因子识别启动子"
+        },
+        {
+          "topic": "原核转录方向",
+          "fact": "RNA按5′→3′合成"
+        }
+      ]
+    },
+    {
+      "group": "物质代谢与临床生化",
+      "items": [
+        {
+          "topic": "三羧酸循环",
+          "fact": "主要在线粒体基质"
+        },
+        {
+          "topic": "琥珀酸脱氢酶",
+          "fact": "在线粒体内膜"
+        },
+        {
+          "topic": "三羧酸循环",
+          "fact": "本身不直接消耗氧气"
+        },
+        {
+          "topic": "β-氧化",
+          "fact": "每轮缩短两个碳"
+        },
+        {
+          "topic": "β-氧化第一步",
+          "fact": "FAD接受氢"
+        },
+        {
+          "topic": "β-氧化第三步",
+          "fact": "NAD⁺接受氢"
+        },
+        {
+          "topic": "丙二酰CoA",
+          "fact": "抑制CPT-Ⅰ"
+        },
+        {
+          "topic": "糖酵解",
+          "fact": "发生在细胞质"
+        },
+        {
+          "topic": "糖酵解净产物",
+          "fact": "2 ATP、2 NADH、2丙酮酸"
+        },
+        {
+          "topic": "糖酵解限速酶",
+          "fact": "PFK-1"
+        },
+        {
+          "topic": "酮体生成",
+          "fact": "肝脏线粒体"
+        },
+        {
+          "topic": "酮体利用",
+          "fact": "主要由肝外组织完成"
+        },
+        {
+          "topic": "HGPRT",
+          "fact": "参与嘌呤补救合成"
+        },
+        {
+          "topic": "HGPRT缺失",
+          "fact": "尿酸生成增加"
+        },
+        {
+          "topic": "果糖代谢",
+          "fact": "ATP消耗增加，促进尿酸生成"
+        }
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "title": "第一优先级 · 重点背诵",
+      "level": "能默写/复述",
+      "items": [
+        "三羧酸循环的反应过程及产物",
+        "脂肪酸β-氧化的四个步骤",
+        "糖酵解的产物及关键调节酶",
+        "酮体的生成与利用",
+        "HGPRT缺失的代谢机制",
+        "饥饿与再喂养综合征"
+      ]
+    },
+    {
+      "title": "第二优先级 · 结构与功能",
+      "level": "能辨析",
+      "items": [
+        "α-螺旋结构参数",
+        "tRNA五个结构区域",
+        "DNA双螺旋结构参数",
+        "真核mRNA加工过程",
+        "蛋白质变性特点",
+        "原核生物转录过程"
+      ]
+    },
+    {
+      "title": "第三优先级 · 论述题",
+      "level": "能写因果链",
+      "items": [
+        "短期饥饿与长期饥饿的区别",
+        "酮症形成机制",
+        "再喂养综合征",
+        "HGPRT缺失与尿酸代谢",
+        "痛风的饮食管理依据",
+        "科学思维与长征精神"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "ch4q8",
+      "title": "第4章第8题 · NO / PKA 的归类",
+      "body": "学习通原题标B（NO）。但按常见信号转导分类，NO是气体信使/第二信使，PKA是蛋白激酶而不是第二信使。本题科学上更应选C；做题请以任课教师口径为准。"
+    },
+    {
+      "id": "ch4q5",
+      "title": "第4章第5题 · 甲状腺激素与糖代谢",
+      "body": "原题按课堂口径将D（调节糖类的代谢）作为“不正确”项。严格地说甲状腺激素也参与糖代谢调节，本题表述有争议，建议向老师确认。"
+    },
+    {
+      "id": "ch2q7",
+      "title": "第2章第7题 · Km表述不严谨",
+      "body": "题库选C。更严谨的表述是：Km与酶浓度无关；对特定酶—底物对及固定条件而言是特征常数，但会受底物种类、温度、pH、离子强度等影响。"
+    },
+    {
+      "id": "ch12q5",
+      "title": "第12章第5题 · 模板链方向",
+      "body": "原“我的答案”为B，已按碱基互补配对校正为C：产物5′-GGAACGU-3′的反向互补模板为3′-CCTTGCA-5′，写成5′→3′是5′-ACGTTCC-3′。"
+    },
+    {
+      "id": "ch10q8",
+      "title": "第10章第8题 · 补救合成主要器官",
+      "body": "原题无正确答案记录。脑、骨髓等从头合成能力低、主要依赖补救合成；选项中选C（脑）。"
+    }
+  ],
+  "essays": [
+    {
+      "id": "essay1",
+      "kicker": "论述题一",
+      "title": "饥饿代谢、酮症与再喂养综合征",
+      "tag": "代谢调节 + 临床生化",
+      "points": "15分 · 二选一",
+      "prompt": "请简述人体在短期饥饿和长期饥饿状态下，代谢有什么变化？请解释为什么较长时间的饥饿会引发酮症。若长期饥饿的人突然大量进食高热量的碳水化合物，临床上易发生“再喂养综合征”，请从生化角度解释其发生机制。攀登科研的高峰从来都不是一帆风顺的，需要付出很多耐心和坚持，请结合本专业或本课程谈一谈伟大的长征精神给你的启发。",
+      "memory": "长期饥饿 → 胰岛素↓、胰高血糖素↑ → 脂肪分解↑ → β-氧化↑ → 乙酰CoA↑ + 草酰乙酸用于糖异生 → 酮体↑；再喂养 → 胰岛素↑ → 磷/钾/镁内流 → 低磷、低钾、低镁 + 硫胺素缺乏。",
+      "parts": [
+        {
+          "id": "essay1p1",
+          "title": "第1问 · 短期饥饿与长期饥饿的代谢变化",
+          "question": "短期和长期饥饿时，机体的燃料选择有什么不同？",
+          "answer": "人体饥饿时，为维持血糖稳定和组织能量供应，会发生一系列代谢适应。\n\n**短期饥饿**\n- 肝糖原分解增加，释放葡萄糖入血；随后肝糖异生逐渐增强。\n- 胰岛素分泌减少，胰高血糖素分泌增加。\n- 脂肪组织脂肪分解增强，释放游离脂肪酸和甘油。\n- 肝脏利用乳酸、甘油和生糖氨基酸进行糖异生。\n- 外周组织逐渐增加脂肪酸氧化供能。\n\n**长期饥饿**\n- 肝糖原基本耗尽，机体主要依靠糖异生和脂肪酸氧化供能。\n- 脂肪组织大量分解甘油三酯，释放脂肪酸。\n- 肝脏β-氧化增强，产生大量乙酰CoA，酮体生成增加。\n- 脑组织逐渐利用酮体供能，减少对葡萄糖的依赖。\n- 骨骼肌减少蛋白质分解，以节约肌肉蛋白质。\n- 红细胞仍主要依靠葡萄糖进行无氧糖酵解。\n\n**一句话对比**\n短期靠肝糖原，长期靠糖异生+脂肪/酮体；红细胞始终主要靠糖酵解。"
+        },
+        {
+          "id": "essay1p2",
+          "title": "第2问 · 为什么较长时间饥饿会引发酮症",
+          "question": "从脂肪动员到酮体生成，写出完整因果链。",
+          "answer": "长期饥饿时，胰岛素降低、胰高血糖素升高，促进脂肪组织甘油三酯分解，大量游离脂肪酸进入肝脏。肝脏β-氧化增强，产生大量乙酰CoA；同时糖异生增强，草酰乙酸大量用于合成葡萄糖，三羧酸循环利用乙酰CoA的能力下降。过剩的乙酰CoA进入酮体生成途径，形成乙酰乙酸、β-羟丁酸和丙酮。当酮体生成速度超过外周组织利用速度时，血中酮体升高，形成酮症；大量积累可导致代谢性酸中毒。\n\n**核心因果链**\n- 长期饥饿 → 胰岛素↓ / 胰高血糖素↑\n- → 脂肪分解↑ → 脂肪酸β-氧化↑\n- → 乙酰CoA大量生成；草酰乙酸用于糖异生\n- → 三羧酸循环利用乙酰CoA减少\n- → 酮体生成增加 → 酮症（严重时酮症酸中毒）"
+        },
+        {
+          "id": "essay1p3",
+          "title": "第3问 · 再喂养综合征的生化机制",
+          "question": "为什么突然大量进食高热量碳水化合物会出问题？",
+          "answer": "长期饥饿时，机体处于低胰岛素、高胰高血糖素状态，主要依靠脂肪酸氧化和酮体供能，同时磷、钾、镁等电解质储备可能已经明显不足。突然大量摄入碳水化合物后，血糖迅速升高，刺激胰岛素大量分泌，使机体转向以糖代谢为主的状态。\n\n- 胰岛素促进葡萄糖进入细胞，增强糖酵解、糖原合成和脂肪合成。\n- 磷酸化反应增强，大量消耗磷酸盐，使血磷下降。\n- 胰岛素促进钾、镁进入细胞，引起低钾血症和低镁血症。\n- 磷、钾、镁缺乏影响ATP合成、神经肌肉功能和心肌活动。\n- 硫胺素需求增加，缺乏时可能影响丙酮酸脱氢酶等酶的功能。\n\n因此，再喂养综合征主要表现为低磷血症，还可伴低钾血症、低镁血症、维生素B₁缺乏及液体潴留；严重时可致心律失常、心力衰竭和神经系统损害。\n\n**核心考点**\n低磷血症、低钾血症、低镁血症、硫胺素缺乏、胰岛素升高。"
+        },
+        {
+          "id": "essay1p4",
+          "title": "第4问 · 长征精神对科研学习的启发",
+          "question": "结合本专业或本课程，谈一谈长征精神给你的启发。",
+          "answer": "长征精神体现了坚定的理想信念、艰苦奋斗的精神和坚持不懈的意志品质。作为生物工程专业的学生，科研工作与长征精神有相通之处：生物化学涉及大量复杂的代谢途径和生物分子反应，需要不断学习理论知识，并通过实验验证科学假设；实验中可能遇到结果不理想、操作失误和研究进展缓慢等问题。\n\n这要求我们保持耐心，坚持科学求实的态度，认真分析实验数据，寻找问题产生的原因；同时具备团队合作精神，在交流与协作中共同解决科研难题。长征精神启发我在今后的专业学习和科研实践中坚定目标、脚踏实地、勇于探索，以严谨的科学态度面对困难，为未来从事生物工程及相关科研工作打下基础。"
+        }
+      ]
+    },
+    {
+      "id": "essay2",
+      "kicker": "论述题二",
+      "title": "HGPRT 缺失、痛风及科学审慎思维",
+      "tag": "核苷酸代谢 + 临床生化",
+      "points": "15分 · 二选一",
+      "prompt": "请介绍次黄嘌呤—鸟嘌呤磷酸核糖转移酶（HGPRT）缺失时体内代谢过程的变化并解释其生化机制。请从生化角度解释临床对痛风或高尿酸血症患者建议“碱化尿液、限酒、限制高果糖饮食”的依据。请从生化专业角度谈一谈，当遇到某些新型保健品时，一般应从哪些角度去考察其可靠性；以及当我们对待新鲜事物时，如何科学审慎地进行思考。",
+      "memory": "HGPRT缺失 → 补救合成↓ → PRPP↑ → 嘌呤从头合成↑ → 尿酸↑；痛风管理：碱化尿液、限酒、限高果糖；保健品：成分、机制、证据、安全、宣传。",
+      "parts": [
+        {
+          "id": "essay2p1",
+          "title": "第1问 · HGPRT 缺失的代谢变化与生化机制",
+          "question": "HGPRT 缺失为什么会造成高尿酸血症？",
+          "answer": "**HGPRT 的基本作用**\nHGPRT即次黄嘌呤—鸟嘌呤磷酸核糖转移酶，参与嘌呤核苷酸补救合成途径，催化：\n- 次黄嘌呤 + PRPP → IMP\n- 鸟嘌呤 + PRPP → GMP\nPRPP为磷酸核糖焦磷酸。\n\n**HGPRT 缺失后的代谢变化**\n- 次黄嘌呤和鸟嘌呤不能正常通过补救途径合成IMP和GMP。\n- PRPP消耗减少，导致PRPP水平升高。\n- IMP、GMP生成减少，对嘌呤从头合成的负反馈抑制作用减弱。\n- 嘌呤从头合成途径增强。\n- 嘌呤核苷酸分解增加，最终形成更多尿酸。\n- 血尿酸水平升高，容易出现高尿酸血症和痛风。\n\n**临床意义**\nHGPRT严重缺乏可导致莱施—尼汉综合征（Lesch-Nyhan综合征），表现为高尿酸血症、神经系统异常及自伤行为等。\n\n**核心因果链**\nHGPRT缺失 → 嘌呤补救合成障碍 → PRPP增加 → 嘌呤从头合成增强 → 嘌呤分解增加 → 尿酸生成增加 → 高尿酸血症。"
+        },
+        {
+          "id": "essay2p2",
+          "title": "第2问 · 碱化尿液、限酒、限高果糖的生化依据",
+          "question": "痛风的三个饮食/生活建议，分别对应哪条生化机制？",
+          "answer": "**1. 碱化尿液**\n尿酸在酸性环境中的溶解度较低，容易形成尿酸结晶；碱化尿液可以提高尿酸盐的溶解度，促进尿酸排泄，减少尿酸结石形成的风险。\n\n**2. 限酒**\n- 酒精代谢过程中，NADH/NAD⁺比值升高，影响肝脏代谢。\n- 酒精代谢可促进ATP消耗和AMP分解，增加尿酸生成。\n- 部分酒类还含有较多嘌呤，可能进一步增加尿酸负担。\n- 酒精还可能影响肾脏尿酸排泄，导致血尿酸升高。\n\n**3. 限制高果糖饮食**\n果糖在肝脏中快速磷酸化，消耗ATP，导致AMP增加；AMP进一步分解，产生次黄嘌呤、黄嘌呤，最终生成尿酸。因此，长期大量摄入高果糖饮料或食物可能促进尿酸生成，增加高尿酸血症和痛风风险。\n\n**一句话对应**\n碱化尿液——提高尿酸盐溶解度；限酒——减少嘌呤负担、影响尿酸生成与排泄；限高果糖——ATP消耗↑、AMP分解↑、尿酸生成↑。\n\n补充：尿液碱化需要根据尿液pH和结石风险进行指导，不能自行大量服用碱性药物。"
+        },
+        {
+          "id": "essay2p3",
+          "title": "第3问 · 如何考察新型保健品的可靠性",
+          "question": "从生化专业角度，看成分、机制、证据还是宣传？",
+          "answer": "面对新型保健品，应当从科学证据和生化机制两个方面进行分析。\n\n- **成分分析**：了解产品中具体含有哪些物质，是否存在成分不明、虚假标注或非法添加。\n- **作用机制**：分析其有效成分是否具有合理的生化作用机制，是否有相关科学研究支持。\n- **实验依据**：查看是否具有可靠的细胞实验、动物实验和人体临床研究数据。\n- **安全性评价**：考察是否存在毒副作用、过敏反应及与药物之间的相互作用。\n- **科学证据**：关注研究是否经过同行评议，样本量是否合理，实验结果能否重复。\n- **宣传真实性**：警惕夸大功效、宣称包治百病或利用虚假专家背书的宣传方式。"
+        },
+        {
+          "id": "essay2p4",
+          "title": "第4问 · 面对新鲜事物，如何科学审慎地思考",
+          "question": "开放态度和批判性思维如何同时成立？",
+          "answer": "面对新鲜事物，应当保持开放的学习态度，同时具备独立思考和科学判断能力。首先，主动了解新事物的基本原理，通过教材、文献和权威资料获取可靠信息；其次，运用所学专业知识分析其作用机制，通过实验数据和客观证据判断其科学性；同时认识到任何科学结论都需要经过实践检验，不能仅凭个人经验或网络宣传作出判断。\n\n作为生物工程专业的学生，应该坚持实事求是的科学态度，尊重客观规律，培养批判性思维和创新意识，在学习和科研过程中不断提高发现问题、分析问题和解决问题的能力。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex1",
+      "no": "01",
+      "title": "人体 DNA 的总长度",
+      "tag": "计算题",
+      "must": false,
+      "prompt": "如果人体有10¹⁴个细胞，每个细胞的DNA含有6.4×10⁹对核苷酸，试计算人体DNA的总长度为多少米？这个长度相当于地球与太阳之间距离（2.2×10⁹ m）的多少倍？碱基对彼此之间的距离为0.34 nm。",
+      "answer": "按线性DNA的间隔数计算：0.34 × (6.4×10⁹ − 1) × 10¹⁴ = 2.176×10²³ nm = 2.176×10¹⁴ m ≈ 2.18×10¹⁴ m。\n\n相当于地球到太阳距离的倍数：2.176×10¹⁴ ÷ 2.2×10⁹ ≈ 9.9×10⁴ ≈ 1.0×10⁵倍，即约10万倍。\n\n**数量级检查**\n10²³ nm = 10¹⁴ m；再除以10⁹ m，结果应为10⁵量级。"
+    },
+    {
+      "id": "ex2",
+      "no": "02",
+      "title": "胰岛素的两条链是亚基吗",
+      "tag": "概念题",
+      "must": false,
+      "prompt": "胰岛素分子中包含A链和B链，是否代表有两个亚基？为什么？",
+      "answer": "不代表。亚基最重要的特征是本身具有特定的空间构象；胰岛素单独的A链或B链都不具有完整的特定空间构象。A、B两链通过二硫键连接，共同构成一个具有生物活性的胰岛素分子。"
+    },
+    {
+      "id": "ex3",
+      "no": "03",
+      "title": "α-螺旋与β-折叠的比例",
+      "tag": "计算题",
+      "must": false,
+      "prompt": "某蛋白质多肽链有α-螺旋和β-折叠两种构象，该蛋白质相对分子量为280000，多肽外形总长为5.9×10⁻⁵ cm，试述该蛋白质分子中α-螺旋和β-折叠两种构象各占多少，并说明原因。（氨基酸平均分子量以100计）",
+      "answer": "在α-螺旋和β-折叠中，相邻氨基酸残基沿链轴的距离分别为0.15 nm和0.35 nm。\n\n氨基酸总数：280000 ÷ 100 = 2800个。设X个残基形成了α-螺旋，则：\n0.15X + (2800 − X) × 0.35 = 5.9×10⁻⁵ × 10⁷ nm = 590 nm，解得X = 1950。\n\n因此，α-螺旋含1950个残基，β-折叠含2800 − 1950 = 850个残基。\nα-螺旋占：1950 × 0.15 ÷ 590 ≈ 49.6%；β-折叠占：850 × 0.35 ÷ 590 ≈ 50.4%。"
+    },
+    {
+      "id": "ex4",
+      "no": "04",
+      "title": "蛋白质末端 pK 值的变化",
+      "tag": "结构题",
+      "must": false,
+      "prompt": "蛋白质C端的pK值约为3.8，而其N端的pK值约为7.8，试分析这些pK值为什么会与游离氨基酸的α-氨基和α-羧基不同。",
+      "answer": "游离氨基酸中，α-羧基和α-氨基直接相邻，彼此可通过静电作用和诱导效应相互影响：α-NH₃⁺的正电荷可稳定α-COO⁻，使羧基更易解离、pK降低；α-COO⁻也可稳定质子化的氨基。\n\n形成肽后，N端残基的α-氨基仍是游离的，但其相邻的α-羧基已参与肽键；C端残基的α-羧基仍是游离的，但其相邻的α-氨基已参与肽键。末端基团不再与另一个游离的可电离基团直接相邻，原有的相互影响减弱。\n\n同时，相邻肽键的羰基具有吸电子作用，会使N端氨基的pK降低；C端羧基则因缺少邻近正电荷的稳定作用，pK升高。因此蛋白质N端pK约为7.8、C端pK约为3.8，与游离氨基酸的相应基团不同。"
+    },
+    {
+      "id": "ex5",
+      "no": "05",
+      "title": "DNA 稳定而 RNA 不稳定",
+      "tag": "概念题",
+      "must": false,
+      "prompt": "一般来说DNA稳定，而RNA不稳定，请解释其生物学意义。",
+      "answer": "DNA是遗传信息的长期储存者，需要稳定保留并从亲代传给子代；RNA（尤其是mRNA）主要是信息载体和调控分子，只在需要时合成，完成任务后可迅速降解。\n\nmRNA寿命短（很多为分钟级），使细胞能根据环境变化快速调整蛋白质合成，避免不需要的蛋白质持续产生，从而节约物质和能量，也可减少异常表达带来的风险；需要更多蛋白质时，再合成更多mRNA即可。"
+    },
+    {
+      "id": "ex6",
+      "no": "06",
+      "title": "癌细胞为什么偏爱糖酵解",
+      "tag": "代谢题",
+      "must": false,
+      "prompt": "癌细胞往往缺乏广泛的微血管网络，因此缺乏充足的氧气供应。试述为什么癌细胞需要消耗大量的葡萄糖并含有大量的糖酵解酶类？",
+      "answer": "由于微血管网络不完善、氧供不足，癌细胞更依赖糖酵解获取ATP。糖酵解在细胞质中进行，无氧和有氧条件下都能运行；在缺氧时，葡萄糖经糖酵解生成丙酮酸，再还原为乳酸，同时将NADH重新氧化为NAD⁺，使糖酵解能持续进行。\n\n此外，肿瘤细胞即使有氧也倾向于增强糖酵解（Warburg效应），糖酵解的中间产物还可分流进入磷酸戊糖途径、脂类和氨基酸合成，为快速增殖提供原料。因此癌细胞上调糖酵解相关酶，葡萄糖消耗量增加。"
+    },
+    {
+      "id": "ex7",
+      "no": "07",
+      "title": "高糖膳食为什么会导致发胖",
+      "tag": "糖脂联系",
+      "must": false,
+      "prompt": "请从糖与脂肪代谢角度说明，为什么摄取不含脂肪的高糖膳食容易导致人发胖？",
+      "answer": "糖类在体内水解成葡萄糖后，除供能、合成糖原外，过剩部分可经糖酵解和有氧氧化生成乙酰CoA；乙酰CoA是脂肪酸合成的原料。糖代谢产生的磷酸二羟丙酮还可转化为3-磷酸甘油，为脂肪合成提供甘油骨架。\n\n当脂肪酸合成速度超过β-氧化速度时，脂肪在体内积累，体重增加。因此，即使膳食不含脂肪，高糖膳食也可通过“糖→乙酰CoA→脂肪酸”和“糖→磷酸甘油”两条途径合成脂肪。"
+    },
+    {
+      "id": "ex8",
+      "no": "08",
+      "title": "奇数碳与偶数碳脂肪酸",
+      "tag": "代谢题",
+      "must": false,
+      "prompt": "一只老鼠只吃奇数碳脂肪酸，非常茁壮，体重增加；另外一只只吃偶数碳脂肪酸，却奄奄一息，请解释为什么。",
+      "answer": "偶数碳脂肪酸β-氧化最终生成乙酰CoA；乙酰CoA不能净生成葡萄糖（不能作为糖异生的净前体），进入三羧酸循环后最终氧化为CO₂。若只吃偶数碳脂肪酸，不能依靠脂肪酸净合成葡萄糖。\n\n奇数碳脂肪酸β-氧化最后生成丙酰CoA（3碳）。丙酰CoA经羧化、变位后生成琥珀酰CoA，进入三羧酸循环，可作为糖异生前体生成葡萄糖；生成的糖又可转化为脂肪储存。因此，只吃奇数碳脂肪酸的老鼠能维持血糖并增重，而只吃偶数碳脂肪酸的老鼠容易出现能量和糖供应不足。"
+    },
+    {
+      "id": "ex9",
+      "no": "09",
+      "title": "B族维生素在糖代谢中的作用",
+      "tag": "总结题",
+      "must": false,
+      "prompt": "概述B族维生素在糖代谢中的重要作用。",
+      "answer": "B族维生素主要以辅酶或辅基的形式参与糖代谢的酶促反应；缺乏时会导致相应代谢环节受阻。\n\n- **糖酵解**：甘油醛-3-磷酸脱氢酶需要维生素PP（NAD⁺）参与。\n- **糖有氧氧化**：丙酮酸脱氢酶复合体和α-酮戊二酸脱氢酶复合体需要维生素B₁（TPP）、维生素B₂（FAD）、维生素PP（NAD⁺）、泛酸（CoA）和硫辛酸；琥珀酸脱氢酶需要维生素B₂（FAD）。\n- **磷酸戊糖途径**：葡萄糖-6-磷酸脱氢酶和6-磷酸葡萄糖酸脱氢酶需要维生素PP（NADP⁺）参与。\n- **糖异生**：需要维生素PP（NADH）和生物素（CO₂羧化）参与。\n\n注意：硫辛酸不属于B族维生素，但它是上述脱氢酶复合体必需的辅因子。"
+    },
+    {
+      "id": "ex10",
+      "no": "10",
+      "title": "乳酸循环（Cori 循环）",
+      "tag": "生理意义",
+      "must": false,
+      "prompt": "简述乳酸循环形成的原因及其生理意义。",
+      "answer": "乳酸循环（Cori循环）是指肌肉中生成的乳酸经血液运至肝脏，在肝内异生为葡萄糖，葡萄糖再经血液运回肌肉利用。\n\n**形成原因**\n肝内糖异生活跃，且富含葡萄糖-6-磷酸酶，可水解6-磷酸葡萄糖释放葡萄糖；肌肉组织糖异生能力很低，也缺乏葡萄糖-6-磷酸酶，不能将糖异生中间产物转化为游离葡萄糖。因此肌肉产生的乳酸必须经肝转化。\n\n**生理意义**\n回收乳酸中的碳骨架，避免乳酸损失；防止乳酸大量堆积引起酸中毒；在肌肉与肝脏之间形成代谢协作。"
+    },
+    {
+      "id": "ex11",
+      "no": "11",
+      "title": "素食者为什么会得脂肪肝",
+      "tag": "临床案例分析",
+      "must": true,
+      "prompt": "39岁的张女士身材清瘦，身高153 cm，体重42 kg，是坚持十多年的素食主义者，不抽烟也不喝酒，但最近体检发现脂肪肝。她平时早餐多是馒头、白粥，中晚餐是米饭或面条配蔬菜，每餐主食约2两，爱吃青菜，且以叶菜类为主，一天可吃到一斤多蔬菜。试从糖、脂代谢角度，探讨张女士脂肪肝的成因。",
+      "answer": "**糖代谢方面**\n主食以精制碳水化合物为主，消化吸收快，餐后血糖升高明显；过剩葡萄糖除氧化供能和合成糖原外，还可转变为脂肪。血糖快速升高刺激胰岛素大量分泌，胰岛素促进脂肪酸合成和脂肪储存、抑制脂肪分解，进一步促进肝脏脂肪沉积。\n\n**脂代谢方面**\n长期素食、尤其肉蛋奶摄入不足，可能导致优质蛋白质、胆碱等不足。载脂蛋白的合成需要氨基酸；胆碱等是合成磷脂的原料，而磷脂是血浆脂蛋白的重要组成，能稳定脂蛋白结构并帮助甘油三酯运出肝脏。载脂蛋白或磷脂合成不足时，甘油三酯不能顺利组装成VLDL输出，便在肝内堆积，形成脂肪肝。\n\n**结论**\n因此，张女士的脂肪肝并非“吃油太多”，而是高糖主食、蛋白质和磷脂原料不足、胰岛素促进脂肪合成等多因素共同作用的结果。"
+    },
+    {
+      "id": "ex12",
+      "no": "12",
+      "title": "肝性脑病的发生机制",
+      "tag": "临床案例分析",
+      "must": true,
+      "prompt": "患者A，女性，47岁，农民。发作性昏迷半年，今发病7小时后入院。患者来自血吸虫病疫区，3年前因脾脏肿大行脾切除；每次发病前均有进食高蛋白食物。肝功能检查：血氨150 μmol/L，GPT升高。诊断为血吸虫性肝纤维化并发肝性脑病。请分析该患者发生肝性脑病的机制。",
+      "answer": "肝功能严重损伤时，尿素循环障碍，氨不能有效转化为尿素，血氨升高（高氨血症）。氨进入脑组织后，与α-酮戊二酸经还原氨基化生成谷氨酸，并可进一步与谷氨酸结合生成谷氨酰胺；这两步消耗NADH + H⁺和ATP。α-酮戊二酸被消耗、三羧酸循环和氧化磷酸化减弱，脑组织ATP生成减少，导致大脑功能障碍，严重时昏迷。\n\n另一方面，酪氨酸脱羧生成酪胺，苯丙氨酸脱羧生成苯乙胺；它们若不能在肝内分解而进入脑组织，可分别经β-羟化生成β-羟酪胺和苯乙醇胺。这些物质的化学结构与儿茶酚胺类似，称为假神经递质，可取代正常神经递质儿茶酚胺，使神经冲动传递受阻，大脑出现异常抑制。\n\n高蛋白饮食会增加氨的生成，因此成为该患者每次发病的诱因。"
+    }
+  ]
+}

@@ -1,79 +1,18 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#B63A2F" />
-  <meta name="description" content="中国近现代史纲要期末考点自测：24组挖空、77道选择/多选、36道判断、8道排序、8道配对、10道填空，共163题。" />
-  <meta property="og:title" content="史纲闯关 · 期末考点自测" />
-  <meta property="og:description" content="把考点，练成你的本能。挖空、选择、判断、排序、配对、填空全覆盖。" />
-  <title>史纲闯关 · 期末考点自测</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=20261232" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18362d">
+  <meta name="description" content="生化航线：25级生物化学期末闯关。120道学习通单选原题、40道补全答案、10个高分多选专题、2道综合论述。">
+  <title>生化航线 · 期末闯关</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <div id="app" class="app">
-    <aside class="sidebar">
-      <a class="brand" href="#" onclick="setView('home');return false;">
-        <span class="brand-badge seal-badge">史</span>
-        <span class="brand-copy">
-          <strong>史纲闯关</strong>
-          <small>期末考点自测</small>
-        </span>
-      </a>
-
-      <nav class="side-nav" aria-label="主导航">
-        <button class="nav-item" data-view="home" onclick="setView('home')"><span class="nav-icon">🏠</span><span>学习</span></button>
-        <button class="nav-item" data-view="mastery" onclick="setView('mastery')"><span class="nav-icon">📊</span><span>掌握度</span></button>
-        <button class="nav-item" data-view="mistakes" onclick="setView('mistakes')"><span class="nav-icon">📕</span><span>错题本</span></button>
-        <button class="nav-item" data-view="exam" onclick="setView('exam')"><span class="nav-icon">🏆</span><span>挑战</span></button>
-      </nav>
-
-      <div class="sidebar-card">
-        <div id="sidebarGoal"></div>
-      </div>
-
-      <div class="profile" onclick="openSettings()" role="button" tabindex="0">
-        <div class="avatar">C</div>
-        <div class="profile-copy">
-          <strong id="profileName">同学</strong>
-          <small id="levelText">Lv.1 · 史纲萌新</small>
-        </div>
-        <span class="gear">⚙︎</span>
-      </div>
-      <button class="sidebar-settings" onclick="openSettings()">设置 / 导出</button>
-    </aside>
-
-    <div class="main">
-      <header class="topbar">
-        <div class="topbar-brand-mobile">📜 史纲闯关</div>
-        <div class="topbar-title" id="topbarTitle">学习路径</div>
-        <div class="topbar-actions">
-          <button class="topbar-settings" aria-label="设置" onclick="openSettings()">⚙︎</button>
-          <div class="topbar-stats">
-            <span class="stat-chip stat-streak">🔥 <b id="streakVal">0</b></span>
-            <span class="stat-chip stat-xp">⚡ <b id="xpVal">0</b></span>
-            <span class="stat-chip stat-hearts" id="heartVal">❤️❤️❤️❤️❤️</span>
-          </div>
-        </div>
-      </header>
-
-      <main id="screen" class="screen"></main>
-
-      <nav class="bottom-nav" aria-label="底部导航">
-        <button class="bottom-item" data-view="home" onclick="setView('home')"><span>🏠</span><small>学习</small></button>
-        <button class="bottom-item" data-view="mastery" onclick="setView('mastery')"><span>📊</span><small>掌握度</small></button>
-        <button class="bottom-item" data-view="mistakes" onclick="setView('mistakes')"><span>📕</span><small>错题本</small></button>
-        <button class="bottom-item" data-view="exam" onclick="setView('exam')"><span>🏆</span><small>挑战</small></button>
-      </nav>
-    </div>
-
-    <div id="modalRoot"></div>
-    <div id="toastRoot"></div>
-    <div id="confettiRoot"></div>
-  </div>
-
-  <script src="data.js?v=20261232"></script>
-  <script src="app.js?v=20261232"></script>
+  <div id="app"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

@@ -1,95 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>这一格书架是空的 · 拾卷</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/base.css">
-<style>
-  .lost {
-    min-height: 100dvh;
-    display: grid;
-    place-items: center;
-    text-align: center;
-    padding: 2rem 1.25rem;
-  }
-  .lost__mark {
-    font-family: var(--font-mono);
-    font-size: 0.688rem;
-    letter-spacing: 0.32em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-  .lost h1 {
-    margin: 1.1rem 0 0.9rem;
-    font-family: var(--font-serif);
-    font-size: clamp(1.6rem, 5vw, 2.4rem);
-    font-weight: 500;
-    letter-spacing: 0.06em;
-  }
-  .lost p {
-    max-width: 42ch;
-    margin: 0 auto 2rem;
-    color: var(--ink-2);
-    font-size: 0.938rem;
-    line-height: 1.9;
-  }
-  .lost__shelf {
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    gap: 6px;
-    height: 74px;
-    margin-bottom: 2rem;
-  }
-  .lost__shelf i {
-    width: 12px;
-    border: 1px solid var(--line-2);
-    border-radius: 2px 2px 0 0;
-    background: linear-gradient(180deg, var(--paper-2), var(--paper-3));
-  }
-  .lost__shelf i:nth-child(1) { height: 100%; }
-  .lost__shelf i:nth-child(2) { height: 78%; }
-  .lost__shelf i:nth-child(3) { height: 92%; }
-  .lost__shelf i:nth-child(4) { height: 60%; opacity: .35; }
-  .lost__shelf i:nth-child(5) { height: 84%; }
-  .lost__actions { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>页面不存在 · 生化航线</title>
+  <meta http-equiv="refresh" content="0; url=/chem/">
+  <style>
+    body { margin:0; min-height:100vh; display:grid; place-items:center; background:#18362d; color:#f5efe2; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+    a { color:#f4c64e; }
+  </style>
 </head>
 <body>
-<main class="lost">
-  <div>
-    <p class="lost__mark">404 · Shelf Not Found</p>
-    <h1>这一格书架是空的</h1>
-    <p>你要找的页面不在馆藏里。可能是链接过期，也可能是馆长手滑改了文件名——他没有恶意，只是手快。</p>
-    <div class="lost__shelf" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="lost__actions">
-      <a class="btn btn--solid" href="index.html" data-root-link="index.html">回到资料馆</a>
-      <a class="btn" href="index.html#library" data-root-link="index.html#library">浏览全部书架</a>
-      <a class="btn btn--ghost" href="thanks.html" data-root-link="thanks.html">版权页与致谢</a>
-    </div>
-  </div>
-</main>
-<script>
-  /* 静态托管的 404 可能出现在任意深度的地址上（/repo/a/b/c），
-     相对链接会算错。这里用 manifest 反查站点根目录再把链接修正过来。 */
-  (async () => {
-    const segs = location.pathname.split('/').filter(Boolean);
-    for (let i = segs.length; i >= 0; i--) {
-      const base = '/' + segs.slice(0, i).join('/') + (i ? '/' : '');
-      try {
-        const res = await fetch(base + 'manifest.webmanifest', { method: 'HEAD' });
-        if (!res.ok) continue;
-        document.querySelectorAll('[data-root-link]').forEach((a) => {
-          a.setAttribute('href', base + a.dataset.rootLink);
-        });
-        return;
-      } catch { /* 继续往上一层试 */ }
-    }
-  })();
-</script>
-
+  <p>这里没有题目。正在返回 <a href="/chem/">生化航线首页</a>…</p>
 </body>
 </html>
